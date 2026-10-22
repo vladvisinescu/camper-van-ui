@@ -16,7 +16,9 @@ local function copy(value,depth)
     return out
 end
 local function available(player,vehicle)
-    return vehicle and vehicle:getSquare() and Snapshot.profile(vehicle) and Snapshot.accessible(player,vehicle)
+    return vehicle and vehicle:getSquare()
+        and (not vehicle.getMovingObjectIndex or vehicle:getMovingObjectIndex()~=-1)
+        and Snapshot.profile(vehicle) and Snapshot.accessible(player,vehicle)
 end
 function API.getTelemetry(player,vehicle)
     vehicle=vehicle or (player and player:getVehicle())

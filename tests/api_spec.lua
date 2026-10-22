@@ -5,6 +5,7 @@ local API=require "CamperVanUI_API"
 local Definitions=require "CamperVanUI/Definitions"
 local Equipment=require "CamperVanUI/Equipment"
 local missing,container,door=false,true,true
+local hooks,nativeSeat=true,2
 local script={getModel=function() return {} end,getAreaById=function() return {} end,
     getPartById=function(_,id) return not (missing and id=="CVUIWater") and {} or nil end,
     getPassengerIndex=function(_,id) return id=="Back" and 2 or -1 end,
@@ -12,7 +13,7 @@ local script={getModel=function() return {} end,getAreaById=function() return {}
     getFullName=function() return "Example.Camper" end}
 local itemType={}
 local template={getItemType=function() return itemType end,getConditionMax=function() return 100 end}
-getScriptManager=function() return {getVehicle=function(_,name) return name=="Example.Camper" and script end,
+getScriptManager=function() return {getVehicle=function(_,name) return (name=="Example.Camper" or name=="Example.BedCamper") and script end,
     FindItem=function(_,name) return name~="Missing.Item" and template or nil end} end
 local definition={name="Example Camper",cargoPart="Trunk",area="Back",door="RearDoor",rear={"Back"}}
 missing=true
@@ -25,7 +26,9 @@ definition.rear[1]="Driver"
 assert(Definitions.getProfile("Example.Camper").rear[1]=="Back", "copy registration inputs")
 local vehicle={getScript=function() return script end,
     getPartById=function() return {getItemContainer=function() return container and {} end,
-        getDoor=function() return door and {} end} end,
+        getDoor=function() return door and {} end,
+        getContainerSeatNumber=function() return nativeSeat end,
+        getLuaFunction=function(_,name) return hooks and "CamperVanUIParts."..name or "Unwired" end} end,
     getSquare=function() return {} end,getId=function() return 8 end}
 assert(Definitions.profile(vehicle))
 container=false
@@ -33,6 +36,18 @@ assert(not Definitions.profile(vehicle), "a named cargo part alone is not storag
 container,door=true,false
 assert(not Definitions.profile(vehicle), "a named door part alone is not a real access door")
 door=true
+hooks=false
+assert(not Definitions.profile(vehicle), "named mounts without owning lifecycle hooks cannot enable a vehicle")
+hooks=true
+assert(Definitions.profile(vehicle))
+local bedDefinition={name="Example Bed Camper",cargoPart="Trunk",area="Back",door="RearDoor",rear={"Back"},nativeBeds={"BedOne"}}
+assert(API.registerProfile("Example.bedProfile","Example.BedCamper",bedDefinition))
+script.getFullName=function() return "Example.BedCamper" end
+nativeSeat=0
+assert(not Definitions.profile(vehicle), "a bed cannot use the driver or an undeclared passenger")
+nativeSeat=2
+assert(Definitions.profile(vehicle))
+script.getFullName=function() return "Example.Camper" end
 instanceItem=function() return {getCurrentUsesFloat=function() return 1 end} end
 instanceof=function(_,kind) return kind=="DrainableComboItem" end
 assert(not API.registerCompatibleItem("Example.missing","solar","Missing.Item"))
@@ -61,7 +76,11 @@ assert(API.getTelemetry(player).equipment.battery.charge==.7 and source.nativeBe
 assert(API.openDashboard(player) and API.openDashboard(player) and opened==1, "opening is idempotent")
 player.dead=true
 assert(not API.getTelemetry(player) and not API.openDashboard(player))
-player.dead=false;vehicle.getSquare=function() return nil end
+player.dead=false
+vehicle.getMovingObjectIndex=function() return -1 end
+assert(not API.getTelemetry(player), "a removed vehicle with an old square is unavailable")
+vehicle.getMovingObjectIndex=function() return 0 end
+vehicle.getSquare=function() return nil end
 assert(not API.getTelemetry(player), "unloaded telemetry must not fabricate last-known or live data")
 events.close()
 assert(not API.registerCompatibleItem("Example.late","solar","Example.Panel"))

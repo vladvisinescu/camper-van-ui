@@ -43,8 +43,22 @@ function Definitions.profile(vehicle)
         end
         local door=vehicle:getPartById(profile.door)
         if not door or not door:getDoor() then return nil end
+        local rearSeats={}
+        for _,id in ipairs(profile.rear) do rearSeats[script:getPassengerIndex(id)]=true end
         for _,id in ipairs(profile.nativeBeds or {}) do
-            if not vehicle:getPartById(id) then return nil end
+            local bed=vehicle:getPartById(id)
+            if not bed or not rearSeats[bed:getContainerSeatNumber()] then return nil end
+        end
+        local equipment=require "CamperVanUI/Equipment"
+        for _,key in ipairs(equipment.order) do
+            if not (key=="bed" and profile.nativeBeds) then
+                local mount=vehicle:getPartById(equipment.modules[key].part)
+                if not mount or mount:getLuaFunction("create")~="CamperVanUIParts.create"
+                    or mount:getLuaFunction("init")~="CamperVanUIParts.init"
+                    or (key=="generator" and mount:getLuaFunction("update")~="CamperVanUIParts.update") then
+                    return nil
+                end
+            end
         end
     end
     return profile

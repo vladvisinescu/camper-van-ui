@@ -47,7 +47,11 @@ copied. The named script/model, access area/door, cargo/native-bed parts, rear
 inside/outside positions (index > 0 preserves driver), and every existing module
 mount must already exist. The addon must supply needed vehicle-script assets;
 registration alone never supplies a vehicle, seats or absent mounts. On live
-vehicles, external profiles additionally require real cargo containers and door.
+vehicles, external profiles additionally require real cargo containers and door, native
+bed parts whose container seat is a declared rear passenger, and module mounts
+wired to CamperVanUIParts.create/init (generator also CamperVanUIParts.update).
+These native script callback names are the equipment-asset contract; a named
+empty part without wiring cannot enable a profile.
 Existing native occupancy, bed eligibility, mass, cargo and server paths remain.
 Asset presence is not native gameplay certification: verify actual cargo/door,
 seating/native-bed behavior and save reload in game before shipping an addon.
