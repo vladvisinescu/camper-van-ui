@@ -35,7 +35,19 @@ for _, row in ipairs(campers) do
 end
 function Definitions.profile(vehicle)
     local script = vehicle and vehicle:getScript()
-    return script and Definitions.profiles[script:getFullName()]
+    local profile = script and Definitions.profiles[script:getFullName()]
+    if profile and profile.externalAPI then
+        for _,id in ipairs(profile.cargoParts) do
+            local part=vehicle:getPartById(id)
+            if not part or not part:getItemContainer() then return nil end
+        end
+        local door=vehicle:getPartById(profile.door)
+        if not door or not door:getDoor() then return nil end
+        for _,id in ipairs(profile.nativeBeds or {}) do
+            if not vehicle:getPartById(id) then return nil end
+        end
+    end
+    return profile
 end
 
 Definitions.sections = {

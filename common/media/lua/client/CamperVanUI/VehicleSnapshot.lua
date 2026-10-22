@@ -10,7 +10,7 @@ local Snapshot = {}
 
 function Snapshot.profile(vehicle)
     local script = vehicle and vehicle:getScript()
-    return script and Definitions.getProfile(script:getFullName()) or nil
+    return script and Definitions.profile(vehicle) or nil
 end
 
 function Snapshot.accessible(player, vehicle)
@@ -18,7 +18,7 @@ function Snapshot.accessible(player, vehicle)
         (player:getVehicle() == vehicle or (not player:getVehicle() and Access.near(player, vehicle)))
 end
 
-function Snapshot.read(player, vehicle)
+function Snapshot.read(player, vehicle, readOnly)
     if not Snapshot.accessible(player, vehicle) then
         return nil
     end
@@ -43,7 +43,7 @@ function Snapshot.read(player, vehicle)
     end
     result.generalCondition = count > 0 and total / count or nil
     -- Client presentation applies server-published capacity/temperature only.
-    if isClient() then Service.reconcile(vehicle); Service.temperature(vehicle) end
+    if not readOnly and isClient() then Service.reconcile(vehicle); Service.temperature(vehicle) end
     for _, key in ipairs(Equipment.order) do
         local equipmentPart = Equipment.part(vehicle, key)
         local item = equipmentPart and equipmentPart:getInventoryItem()

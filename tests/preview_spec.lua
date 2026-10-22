@@ -28,6 +28,14 @@ local player = {
     isDead = function() return false end,
     getPlayerNum = function() return 0 end,
 }
+local Service = require 'CamperVanUI/Service'
+local reconcile,temperature=Service.reconcile,Service.temperature
+Service.reconcile=function() error('public read reconciled cargo') end
+Service.temperature=function() error('public read changed temperature') end
+isClient=function() return true end
+assert(Snapshot.read(player,vehicle,true))
+isClient=function() return false end
+Service.reconcile,Service.temperature=reconcile,temperature
 local data = assert(Snapshot.read(player, vehicle))
 assert(data.generalCondition==60, "general condition matches mechanics and excludes hidden camper mounts")
 assert(data.used == 23.5 and data.capacity == 97 and data.moving)
