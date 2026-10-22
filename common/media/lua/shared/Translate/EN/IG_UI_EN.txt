@@ -1,0 +1,4 @@
+IG_UI_EN = {
+    IGUI_SeatCVUICamperRear = "Camper rear",
+    IGUI_VehiclePartCVUICamperPlace = "Camper space",
+}

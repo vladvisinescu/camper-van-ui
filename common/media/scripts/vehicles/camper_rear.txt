@@ -1,0 +1,67 @@
+module CamperVanUI
+{
+    item CamperSpace
+    {
+        ItemType = base:normal,
+        DisplayName = Camper space,
+        Icon = Mattress,
+        Weight = 0,
+        ConditionMax = 100,
+    }
+}
+
+module Base
+{
+    /* B42 Vehicle scripts merge bodies before Loaded(). Add only the rear
+       position; preserve the original body, parts, skins and two cab seats. */
+    vehicle 76chevyK20brickingIt
+    {
+        seats = 3,
+        /* Passenger IDs merge in place, but new IDs append in load order.
+           Reserve the native cab order even if this body loads first:
+           index 0 must remain the driver. Empty blocks preserve all settings
+           supplied by the original vehicle and its templates. */
+        passenger FrontLeft { }
+        passenger FrontRight { }
+        passenger CVUICamperRear
+        {
+            door = TrunkDoor,
+            area = TruckBed,
+            hasRoof = true,
+            showPassenger = false,
+            position inside
+            {
+                offset = 0.0 0.10 -1.65,
+                rotate = 0.0 0.0 0.0,
+            }
+            position outside
+            {
+                offset = 0.0 -0.9556 -3.0778,
+                rotate = 0.0 180.0 0.0,
+                area = TruckBed,
+            }
+            anim enter { anim = Climb_WindowA, rate = 0.33, }
+            anim idle { anim = Idle, rate = 1.0, }
+            anim exit { anim = Climb_WindowB, rate = 0.23, }
+            anim openDoor { anim = WindowOpenSuccess, rate = 0.3, }
+            anim closeDoor { anim = Attack_Shove, rate = 0.3, }
+        }
+        part CVUICamperPlace
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = CamperVanUI.CamperSpace,
+            container
+            {
+                capacity = 0,
+                seat = CVUICamperRear,
+                test = CamperVanUIRear.noStorage,
+            }
+            lua
+            {
+                create = CamperVanUIRear.createPlace,
+                init = CamperVanUIRear.initPlace,
+            }
+        }
+    }
+}

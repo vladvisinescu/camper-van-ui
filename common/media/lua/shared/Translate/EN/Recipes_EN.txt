@@ -1,0 +1,5 @@
+Recipes_EN = {
+    Recipe_WeldCamperWaterTank = "Weld Camper Water Tank",
+    Recipe_AssembleCamperSolarCharger = "Assemble Camper Solar Charger",
+    Recipe_AssembleCamperRainCollector = "Assemble Camper Rain Collection Kit",
+}

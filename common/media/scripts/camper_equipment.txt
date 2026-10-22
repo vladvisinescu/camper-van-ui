@@ -1,0 +1,70 @@
+module CamperVanUI
+{
+    item WaterTank
+    {
+        ItemType = base:normal,
+        DisplayCategory = VehicleMaintenance,
+        DisplayName = Camper Water Tank (40 L),
+        Icon = CarGastank,
+        Weight = 8,
+        ConditionMax = 100,
+        component FluidContainer
+        {
+            ContainerName = Camper Water Tank,
+            Capacity = 40,
+            RainFactor = 0,
+            TransferRate = 2,
+        }
+    }
+    /* Legacy item retained only so older saves can recover/remove it.
+       Not craftable or accepted as a functional solar panel. */
+    item SolarCharger
+    {
+        ItemType = base:normal,
+        DisplayCategory = VehicleMaintenance,
+        DisplayName = Camper Solar Charger,
+        Icon = ElectronicsScrap,
+        Weight = 5,
+        ConditionMax = 100,
+    }
+    item RainCollector
+    {
+        ItemType = base:normal,
+        DisplayCategory = VehicleMaintenance,
+        DisplayName = Camper Rain Collection Kit,
+        Icon = Tarp,
+        Weight = 2,
+        ConditionMax = 100,
+    }
+    craftRecipe WeldCamperWaterTank
+    {
+        timedAction = Welding,
+        time = 500,
+        SkillRequired = MetalWelding:3,
+        Tags = InHandCraft;Welding,
+        category = Metalworking,
+        xpAward = MetalWelding:25,
+        inputs
+        {
+            item 3 [Base.SheetMetal],
+            item 2 [Base.MetalPipe],
+            item 4 [Base.BlowTorch],
+            item 1 tags[base:weldingmask] mode:keep,
+        }
+        outputs { item 1 CamperVanUI.WaterTank, }
+    }
+    craftRecipe AssembleCamperRainCollector
+    {
+        timedAction = Making,
+        time = 200,
+        Tags = InHandCraft,
+        category = Survivalist,
+        inputs
+        {
+            item 1 [Base.Tarp],
+            item 2 [Base.MetalPipe],
+            item 4 [Base.DuctTape],
+        }
+        outputs { item 1 CamperVanUI.RainCollector, }
+    }
+}
