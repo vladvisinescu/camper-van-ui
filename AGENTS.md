@@ -1,5 +1,20 @@
 # AGENTS.md
 
+## Parked — 2026-10-23
+
+The user has parked this project everywhere until explicitly resumed. Do not
+implement, test, deploy, synchronize previews, or schedule follow-up work for
+Camper Van UI, its public APIs, compatibility addons, or consumers/integrations
+in other mods. Exclude it from single-player, multiplayer, combined-mod,
+provider/API, and release-acceptance test sets. Preserve existing code and
+completed work; pending acceptance is deferred, not passed.
+
+This decision supersedes the development priorities, validation requirements,
+and automatic Mac/Steam Deck preview-deployment instructions retained below.
+Jira COD-33, COD-41, COD-46, and COD-47 are parked in Backlog; COD-49 explicitly
+excludes this mod. Documentation and Jira updates that record the parking
+decision are permitted and do not resume development or deployment.
+
 ## Project
 
 Camper Van UI is the temporary name of a Project Zomboid Build 42 mod that
