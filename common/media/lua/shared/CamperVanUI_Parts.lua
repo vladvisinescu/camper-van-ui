@@ -4,6 +4,7 @@ local Cargo = require "CamperVanUI/Cargo"
 local Fluids = require "CamperVanUI/Fluids"
 local Service = require "CamperVanUI/Service"
 local Rain = require "CamperVanUI/Rain"
+local Updates = require "CamperVanUI/Updates"
 CamperVanUIParts = CamperVanUIParts or {}
 
 function CamperVanUIParts.create(vehicle, part)
@@ -34,6 +35,7 @@ function CamperVanUIParts.init(vehicle, part)
     Service.reconcile(vehicle)
     Service.temperature(vehicle)
     Service.publish(vehicle)
+    Updates.wake(vehicle)
 end
 
 function CamperVanUIParts.access(vehicle, part, player)

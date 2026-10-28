@@ -7,6 +7,8 @@ isServer = function() return false end
 sendRemoveItemFromContainer = function() end
 sendAddItemToContainer = function() end
 addSound = function() end
+local age = 100
+getGameTime = function() return {getWorldAgeHours=function() return age end} end
 local function approx(a,b) assert(math.abs(a-b)<0.000001, tostring(a)..' ~= '..tostring(b)) end
 local function container(capacity, initialWeight)
     local o={capacity=capacity, weight=initialWeight or 0, items={}}
@@ -44,6 +46,8 @@ local function item(fullType,weight)
 end
 local function part(original, contents)
     local o={item=original,container=contents,md={CamperVanUIInstalled=true},amount=0}
+    function o:getLastUpdated() return self.updated or 0 end
+    function o:setLastUpdated(value) self.updated=value end
     function o:getInventoryItem() return self.item end
     function o:setInventoryItem(value) self.item=value end
     function o:getItemContainer() return self.container end
@@ -64,6 +68,8 @@ local function world()
     local vehicle={parts=parts,stopped=true,near=true}
     function vehicle:getScript() return {getFullName=function() return 'Base.76chevyK20brickingIt' end} end
     function vehicle:getPartById(id) return parts[id] end
+    function vehicle:needPartsUpdate() return self.updates==true end
+    function vehicle:setNeedPartsUpdate(value) self.updates=value end
     function vehicle:isStopped() return self.stopped end
     function vehicle:isInArea() return self.near end
     function vehicle:transmitPartModData() end
@@ -571,3 +577,59 @@ do
     instanceof,getSprite=oldInstanceof,oldGetSprite
 end
 print('movable microwave: passed (sprite identity, reload, reinstall, preservation and unrelated furniture rejection)')
+
+-- Native parked-engine scheduling must not starve camper callbacks.
+do
+    local player, vehicle, inventory, storage, mounts=world()
+    player.vehicle=vehicle
+    mounts.CVUIBattery=part(battery(1))
+    mounts.CVUIMicrowave.item=item('Base.Mov_Microwave',5)
+    mounts.CVUIMicrowave.container.weight=1
+    mounts.CVUIGenerator.updated=age-30 -- stale clock from a cold parked vehicle
+    assert(not vehicle:needPartsUpdate())
+    assert(Service.apply(player,vehicle,'microwave','start'))
+    assert(vehicle:needPartsUpdate(),'starting a camper must wake native part callbacks')
+    approx(mounts.CVUIGenerator.updated,age)
+    local Updates=require 'CamperVanUI/Updates'
+    local calls=0
+    Vehicles={Update={Engine=function(v) calls=calls+1;v:setNeedPartsUpdate(false);return 'preserved' end}}
+    local original=Vehicles.Update.Engine
+    package.loaded['Vehicles/Vehicles']=true
+    dofile('common/media/lua/server/CamperVanUI_Updates.lua')
+    local wrapper=Vehicles.Update.Engine
+    Updates.installEngineHook();assert(wrapper==Vehicles.Update.Engine,'hook installs once')
+    for _=1,10 do
+        assert(vehicle:needPartsUpdate(),'cold engine cannot starve the next camper minute')
+        assert(Vehicles.Update.Engine(vehicle,mounts.Engine,1)=='preserved')
+        Service.update(vehicle,mounts.CVUIGenerator,1)
+    end
+    assert(calls==10 and not mounts.CVUIMicrowave.md.active)
+    approx(mounts.CVUIMicrowave.md.remaining,0)
+    approx(mounts.CVUIBattery.item:getCurrentUsesFloat(),.95)
+    approx(mounts.CVUIMicrowave.container.temperature,1)
+    Vehicles.Update.Engine(vehicle,nil,1)
+    assert(not vehicle:needPartsUpdate(),'idle camper must allow vanilla engine sleep')
+    -- Empty vehicles retain vanilla behavior; opt-in rain and solar stay awake.
+    mounts.CVUIRain=part(item('CamperVanUI.RainCollector',2))
+    mounts.CVUIRain.md.CamperVanUIRain={version=1,enabled=true}
+    Vehicles.Update.Engine(vehicle,nil,1);assert(vehicle:needPartsUpdate())
+    mounts.CVUIRain.md.CamperVanUIRain.enabled=false
+    mounts.CVUISolar=part(item('PSR.SolarPanel',5))
+    Vehicles.Update.Engine(vehicle,nil,1);assert(vehicle:needPartsUpdate())
+    mounts.CVUISolar.item=nil
+    Vehicles.Update.Engine(vehicle,nil,1);assert(not vehicle:needPartsUpdate())
+    client=true;mounts.CVUIMicrowave.md.active=true
+    Vehicles.Update.Engine(vehicle,nil,1);assert(not vehicle:needPartsUpdate(),'clients cannot own scheduling')
+    client=false
+    Vehicles.Update.Engine=original
+    -- The final partial minute consumes only the remaining cooking duration.
+    mounts.CVUIMicrowave.md.active=true;mounts.CVUIMicrowave.md.remaining=.25
+    local charge=mounts.CVUIBattery.item:getCurrentUsesFloat()
+    Service.update(vehicle,mounts.CVUIGenerator,1)
+    approx(charge-mounts.CVUIBattery.item:getCurrentUsesFloat(),.30*.25/60)
+    assert(not mounts.CVUIMicrowave.md.active)
+    assert(Service.apply(player,vehicle,'microwave','start'))
+    assert(Service.apply(player,vehicle,'microwave','stop'))
+    assert(mounts.CVUIMicrowave.md.remaining==0,'manual stop clears the cycle')
+end
+print('native scheduling: passed (cold engine, battery-only cutoff, idle/client isolation, rain/solar and partial-minute debit)')

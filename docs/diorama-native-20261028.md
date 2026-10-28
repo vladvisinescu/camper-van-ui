@@ -77,6 +77,13 @@ The helper supplies items for reproducibility. Its carried-item boolean does not
 establish inventory identity/count preservation; no native no-duplication claim
 is made from that field. Host tests cover the item-preservation contracts.
 
+## Follow-up resolution
+
+The countdown and raw inventory-key findings below were subsequently fixed and
+verified in the native game. See [microwave countdown and inventory label](microwave-countdown-20261028.md)
+for the root cause, two complete cycles, cold restart and persistence evidence.
+The findings below preserve the initial checkpoint's evidence limits.
+
 ## Open findings and acceptance limits
 
 - In the battery-only fixture, heating and start/stop worked but the ten-minute

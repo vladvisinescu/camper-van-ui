@@ -5,6 +5,7 @@ local Access = require "CamperVanUI/Access"
 local Fluids = require "CamperVanUI/Fluids"
 local Power = require "CamperVanUI/Power"
 local Rain = require "CamperVanUI/Rain"
+local Updates = require "CamperVanUI/Updates"
 local Service = {}
 
 function Service.microwaveAccessible(player, vehicle)
@@ -184,7 +185,9 @@ function Service.apply(player, vehicle, key, operation, item)
         vehicle:transmitPartCondition(part)
     else
         part:getModData().active = operation == "start"
-        if key == "microwave" then part:getModData().remaining = Equipment.microwaveMinutes end
+        if key == "microwave" then
+            part:getModData().remaining = operation == "start" and Equipment.microwaveMinutes or 0
+        end
         if key == "generator" and operation == "stop" then
             local microwave = Equipment.part(vehicle, "microwave")
             if microwave and Power.charge(vehicle) <= 0 then
@@ -198,6 +201,7 @@ function Service.apply(player, vehicle, key, operation, item)
     Service.reconcile(vehicle)
     Service.temperature(vehicle)
     Service.publish(vehicle)
+    Updates.wake(vehicle)
     return true
 end
 
@@ -264,7 +268,8 @@ function Service.update(vehicle, part, elapsedMinutes)
         local md = microwave:getModData()
         if not safe or not Equipment.installed(vehicle, "microwave") or microwave:getInventoryItem():getCondition() <= 0 then md.active = false end
         if md.active and not data.active then
-            local demand = Power.cookingChargePerHour * elapsedMinutes / 60
+            local cookingMinutes = math.min(elapsedMinutes, math.max(0, md.remaining or 0))
+            local demand = Power.cookingChargePerHour * cookingMinutes / 60
             if Power.adjust(vehicle, -demand) + 0.000001 < demand or Power.charge(vehicle) <= 0 then md.active = false end
         end
         if md.active and elapsedMinutes > 0 then

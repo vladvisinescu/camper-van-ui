@@ -6,10 +6,18 @@ local Equipment=require 'CamperVanUI/Equipment'
 local Service=require 'CamperVanUI/Service'
 local Cargo=require 'CamperVanUI/Cargo'
 local Access=require 'CamperVanUI/Access'
-local T={world='CVUIDiorama_20261028_Run2',sequence=''}
+local T={world='CVUIDiorama_20261028_Run2',sequence='',callbacks=0}
+local originalUpdate=CamperVanUIParts.update
+function CamperVanUIParts.update(v,part,minutes)
+    T.callbacks=T.callbacks+1;T.callbackMinutes=minutes
+    return originalUpdate(v,part,minutes)
+end
 local function log(text) print('[CVUI Diorama Native] '..text) end
 local function status()
     local p,v=T.player,T.vehicle
+    local active=Equipment.part(v,'microwave'):getModData().active==true
+    if T.wasActive and not active then setGameSpeed(0);log('Automatic cutoff observed; paused for evidence') end
+    T.wasActive=active
     local part=Equipment.part(v,'microwave')
     local item=part:getInventoryItem()
     local cargo=Cargo.part(v)
@@ -27,6 +35,14 @@ local function status()
         ..' pos='..tostring(p:getX())..','..tostring(p:getY())
         ..' hours='..tostring(p:getHoursSurvived())..' lastSleep='..tostring(p:getLastHourSleeped())
         ..' queue='..tostring(#queue)..' active='..tostring(part:getModData().active)
+        ..' callback='..tostring(Equipment.part(v,'generator'):getLuaFunction('update'))
+        ..' needsUpdate='..tostring(v:needPartsUpdate())
+        ..' callbacks='..tostring(T.callbacks)..' callbackMinutes='..tostring(T.callbackMinutes)
+        ..' age='..tostring(getGameTime():getWorldAgeHours())
+        ..' remaining='..tostring(part:getModData().remaining)
+        ..' temperature='..tostring(container and container:getCustomTemperature())
+        ..' battery='..tostring(Equipment.installed(v,'battery'):getCurrentUsesFloat())
+        ..' translation='..tostring(getText('IGUI_VehiclePartmicrowave'))
         ..' food='..tostring(food and food:getFullType())..' heat='..tostring(food and food:getHeat())
         ..' asleep='..tostring(p:isAsleep())..' modal='..tostring(getPlayerData(0).vehicleSleepModal~=nil)
         ..' sleepView='..tostring(Sleep.instances[0] and Sleep.instances[0].showing==true)

@@ -1,4 +1,5 @@
 IG_UI_EN = {
+    IGUI_VehiclePartmicrowave = "Camper microwave",
     IGUI_SeatCVUICamperRear = "Camper rear",
     IGUI_VehiclePartCVUICamperPlace = "Camper space",
 }

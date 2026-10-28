@@ -1,5 +1,19 @@
 # AGENTS.md
 
+## Microwave follow-up and coordination — 2026-10-28
+
+The user explicitly resumed fixes for the countdown and inventory title. The
+cold/driverless vanilla engine was starving camper part callbacks; the server
+bootstrap now chains its engine callback and wakes native updates for camper
+work. Two battery-only cycles, cold restart, closed-dashboard cutoff and final
+save/reload passed in the private K20 game. JSON translations fix the visible
+Camper microwave inventory title. See `docs/microwave-countdown-20261028.md`.
+The private game is closed; shared files are unchanged. Wider profile/controller/
+multiplayer/Deck runtime acceptance remains separate.
+
+The user revoked earlier requests to notify other chats: send no more completion
+notifications or handoffs unless the user explicitly authorizes a new one.
+
 ## Native diorama follow-up — 2026-10-28
 
 The user subsequently returned desktop focus and authorized the isolated native
