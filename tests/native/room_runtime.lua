@@ -12,7 +12,7 @@ local function status()
     local w=Window.instances[0]
     local view=SleepView.instances[0]
     local modal=getPlayerData(0).vehicleSleepModal
-    local text="window="..tostring(w~=nil).." section="..tostring(w and w.section)
+    local text="window="..tostring(w~=nil).." view="..tostring(w and w.view)
         .." modal="..tostring(modal~=nil).." asleep="..tostring(T.player:isAsleep())
         .." sleepView="..tostring(view and view.showing==true)
         .." scene="..tostring(view and view.scene~=nil)
@@ -62,7 +62,7 @@ end
 local commands={}
 function commands.overview()
     if not Window.instances[0] then Window.toggle(T.player,T.vehicle) end
-    local w=assert(Window.instances[0]);w.section=1;w:refresh()
+    local w=assert(Window.instances[0]);w:overview()
 end
 function commands.bed()
     commands.overview();Window.instances[0]:onRoom("bed")

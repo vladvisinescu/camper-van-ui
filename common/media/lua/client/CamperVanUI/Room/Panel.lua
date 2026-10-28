@@ -1,14 +1,16 @@
 require "ISUI/ISPanel"
 local Scene=require "CamperVanUI/Room/Scene"
 local Panel=ISPanel:derive("CamperVanUIRoomPanel")
+local textures={}
+local retryAfter={}
 function Panel:setSnapshot(snapshot)
     self.scene=Scene.build(snapshot)
     self.sleepingInBed=snapshot.sleepingInBed
 end
 function Panel:viewport()
     if not self.scene then return end
-    local v=Scene.viewport(self.scene,self.width,math.max(0,self.height-92))
-    v.y=v.y+24
+    local v=Scene.viewport(self.scene,self.width,math.max(0,self.height-(self.heading and 28 or 0)))
+    if self.heading then v.y=v.y+28 end
     return v
 end
 function Panel:nodeAt(x,y)
@@ -34,34 +36,40 @@ function Panel:onMouseMove()
     self.hovered=node and node.key
 end
 function Panel:onMouseMoveOutside() self.hovered=nil end
-local function text(panel,value,x,y,width,color)
-    while #value>0 and getTextManager():MeasureStringX(UIFont.Small,value)>width do value=value:sub(1,-2) end
-    panel:drawText(value,x,y,color[1],color[2],color[3],1,UIFont.Small)
-end
 function Panel:prerender()
+    self:drawRect(0,0,self.width,self.height,1,.025,.055,.035)
+    self:drawRectBorder(0,0,self.width,self.height,1,.27,.36,.2)
     if not self.scene then return end
+    if self.heading then self:drawText(self.heading,12,5,.48,.82,.47,1,UIFont.Small) end
     local v=self:viewport()
-    self:drawRect(0,0,self.width,self.height,1,.075,.086,.085)
-    text(self,self.heading or "YOUR CAMPER",12,3,self.width-24,{.85,.82,.73})
+    local missing=false
+    -- Clip low-alpha sprite margins too, preserving the frame gutter.
+    self:setStencilRect(2,2,math.max(0,self.width-4),math.max(0,self.height-4))
     for _,c in ipairs(self.scene.commands) do
-        local color=Scene.colors[c.color]
-        -- Native UI primitives quantize thin lines; preserve empty-slot dashes
-        -- and artwork strokes when the room is scaled below its logical size.
-        self:drawRect(v.x+c.x*v.scale,v.y+c.y*v.scale,math.max(1,c.w*v.scale),math.max(1,c.h*v.scale),
-            1,color[1],color[2],color[3])
-    end
-    local selected
-    for _,n in ipairs(self.scene.nodes) do
-        local active=n.key==(self.hovered or self.selectedKey)
-        if active then
-            self:drawRectBorder(v.x+n.x*v.scale-2,v.y+n.y*v.scale-2,n.w*v.scale+4,n.h*v.scale+4,
-                1,.91,.64,.31)
-            selected=n
+        if c.kind=="image" then
+            if not textures[c.path] and getTimestampMs()>=(retryAfter[c.path] or 0) then
+                textures[c.path]=getTexture(c.path)
+                retryAfter[c.path]=getTimestampMs()+1000
+            end
+            if textures[c.path] then
+                self:drawTextureScaled(textures[c.path],v.x+c.x*v.scale,v.y+c.y*v.scale,
+                    c.w*v.scale,c.h*v.scale,1,1,1,1)
+            else missing=true end
+        else
+            local color=Scene.colors[c.color]
+            self:drawLine2(v.x+c.x*v.scale,v.y+c.y*v.scale,v.x+c.x2*v.scale,v.y+c.y2*v.scale,
+                1,color[1],color[2],color[3])
         end
     end
-    local y=self.height-59
-    text(self,selected and selected.name.." / "..selected.status or "Choose a facility to inspect it.",12,y,self.width-24,{.9,.86,.76})
-    text(self,self.instruction or "Dashed slots: not installed",12,y+19,self.width-24,{.64,.68,.62})
-    text(self,"Concept layout / live equipment",12,y+38,self.width-24,{.53,.58,.52})
+    for _,n in ipairs(self.scene.nodes) do
+        if n.key==(self.hovered or self.selectedKey) then
+            for i,p in ipairs(n.polygon) do
+                local q=n.polygon[i%#n.polygon+1]
+                self:drawLine2(v.x+p[1]*v.scale,v.y+p[2]*v.scale,v.x+q[1]*v.scale,v.y+q[2]*v.scale,1,.85,.55,.24)
+            end
+        end
+    end
+    self:clearStencilRect()
+    if missing then self:drawText("Artwork loading...",12,self.height-24,.48,.82,.47,1,UIFont.Small) end
 end
 return Panel

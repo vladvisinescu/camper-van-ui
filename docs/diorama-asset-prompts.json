@@ -1,0 +1,35 @@
+{
+  "generator": "built-in imagegen",
+  "assets": [
+    {
+      "name": "shell",
+      "prompt": "Production game sprite, precise edit of the approved camper diorama.\nCreate the STATIC SHELL LAYER for a modular 2D game interface, on a GENUINELY TRANSPARENT BACKGROUND.\nPreserve the exact isometric camera, elongated rusty van geometry, colour/pixel-art style, shelves, books, tins, folded clothes, amber utility lamp and loose backpack/boots/book/bottle.\nREMOVE ENTIRELY these changeable elements, repainting their old areas with the real metal wall/floor behind:\n- the whole floor mattress, pillow, blanket and sleeping person: expose uninterrupted ribbed metal floor in that full footprint;\n- the microwave appliance, leaving its empty support tray/shelf;\n- the generator display/keypad and its cable: expose metal wall;\n- the blue water dispenser, cup/tap and roof hose: expose metal wall and roof rim.\nNo wireframes, ghost images, markers or placeholders: the game will draw them.\nKeep the storage box beneath the microwave tray as a decorative prop.\nOutput one coherent cutaway shell sprite. All black/charcoal background outside the cutaway must be actual alpha transparency, not a black fill or checkerboard drawing. Keep the full original framing/proportions and van silhouette, no cropping. No UI, labels, text or extra objects. Pixel-art asset with clean edges, not a new design.",
+      "source": "exec-e329cca3-5a68-4a15-99f4-aaf4945f22dd.png"
+    },
+    {
+      "name": "bed-asleep",
+      "prompt": "Precise production ALPHA EXTRACTION, NOT a new illustration.\nUse the supplied 1492x1054 approved image as a fixed canvas. Retain ONLY the complete existing mattress, blanket, pillow and sleeping person EXACTLY IN THEIR ORIGINAL IMAGE POSITIONS and original scale. The bed stays in the lower-right part of the canvas, approximately bounds x460..1285, y400..860. Do NOT centre, enlarge, rotate, reframe, redraw its outline or change the camera.\nErase EVERYTHING ELSE to genuine alpha transparency: all floor, walls, shelves, appliances, props, lantern, black background. The result is the isolated existing sleeping-bed layer on the SAME full-size transparent canvas, with large transparent top/left margins exactly where the old room was. Mattress long edge must be the exact source geometry, parallel to near wall, feet lower-left and head upper-right.\nNo floor/contact-shadow patch, no glow/fog around silhouette, no extra shadow plane, no caption, no checkerboard pixels. Keep source pixel texture/lighting. Treat it as careful cutout work; only alpha outside the bed changes.",
+      "source": "exec-9e298d3a-3303-4cb3-b78a-16a7bb5f8710.png"
+    },
+    {
+      "name": "bed-awake",
+      "prompt": "Precise sprite edit on a fixed transparent canvas. Use the supplied isolated sleeping-bed layer.\nCreate the AWAKE EMPTY version by removing ONLY the sleeping person's head, hair, skin and shirt, then settling the existing olive blanket into natural empty-bed folds below the same cream pillow. The mattress, pillow, blanket outer silhouette, four corners, perspective and exact position/size on the full transparent canvas must stay the same. Do NOT centre, enlarge, rotate, crop, move or add anything.\nThe bed occupies the lower-right part of the canvas with large alpha margins. Preserve those margins. Keep transparent background genuine alpha, crisp pixel-art edges, amber light and no surrounding fog or shadow plane. Exactly one empty bed, no person and no other objects.",
+      "source": "exec-51edaf0f-994a-4567-94bb-a83ff2b9fc8a.png"
+    },
+    {
+      "name": "microwave",
+      "prompt": "Production pixel-art sprite, extract ONLY the microwave appliance from the supplied camper. Genuine transparent background.\nKeep the small worn off-white/grey microwave with dark glazed door and tiny physical side controls. Preserve the exact isometric camera and front-face direction from the source; its front panel baseline rises to the right at the same angle as its source shelf. Include top and left side depth, light rust and warm amber light. It is installed but SWITCHED OFF: no glowing screen, no food glow, no running lights. Do not include shelves, brackets, floor, surrounding objects, labels, shadows on an external plane or the rest of the van.\nOutput the isolated microwave centred with modest transparent margin. Crisp textured pixel-art edges and grounded proportions, not smooth 3D or voxel/Minecraft. No opaque background or checkerboard drawing.",
+      "source": "exec-b097f5b2-206b-4699-a4f8-b3a6d28ce8c0.png"
+    },
+    {
+      "name": "generator-controls",
+      "prompt": "A small standalone pixel-art electronics sprite on genuine transparent background: an olive rectangular wall-mounted utility control panel, viewed in orthographic isometric perspective. A dark unlit small screen above a 3-by-4 physical numeric keypad, two mounting tabs and a short rubber cable coming from its lower-left edge. Warm amber light from left, muted industrial colours, slightly worn paint and crisp visible pixel clusters. Grounded 1990s game-art style with realistic electronics proportions. Screen is off. Only the control panel, centred with transparent margin. No other objects, people, walls, scene, text labels, background fill or checkerboard pattern.",
+      "source": "exec-b0b6bf5c-4dbd-46c2-96de-1aa94080d8a0.png"
+    },
+    {
+      "name": "water-dispenser",
+      "prompt": "Production game sprite on genuine transparent background, extract ONLY the blue wall-mounted water dispenser from the camper reference. A compact worn blue metal canister with pale metal push tap, small steel cup and simple cup-holder bracket below, and one thin dark rubber hose from its top bending up into a small roof-edge grommet. Preserve the source's isometric end-wall angle: curved canister with top ellipse, tap facing into the room, warm amber illumination and muted textured pixel art. It is installed and idle: no stream or droplets, no implied clean-water glow.\nOnly the dispenser, cup/bracket and short hose. No wall, roof sheet, room, bed, person, background, labels, guides or external collector. Keep objects together as one compact sprite with modest clear transparent margin, no floor/shadow plane. Genuine alpha outside it, no checkerboard drawing or opaque fill.",
+      "source": "exec-8a9e62e4-1c59-4b47-937e-a9878094eeee.png"
+    }
+  ]
+}

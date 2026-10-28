@@ -5,42 +5,52 @@ facilities remain on the actual world vehicle: no interior map or teleportation.
 Only NeatUI is required. Install whichever supported vehicle packs you want;
 Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 
-## Modular room prototype — COD-183
+## Diorama UI — COD-183 / COD-194
 
-The wide panel now keeps a graphical camper scene beside the existing facility
-details and action dock. Installed equipment uses original code-drawn graphics;
-missing equipment is a dashed mounting slot. Select a room object to inspect
-its facility tab. Inspection never installs equipment, starts cooking or sleeps;
-those remain deliberate actions through the existing validated controls.
+The first implementation of the approved pixel-art cutaway uses a persistent
+room and a contextual inspector on the right, with no top tabs. The olive case,
+green terminal text and amber focus/action accents follow the approved design.
+All eight existing equipment types remain available through **Equipment &
+maintenance**, including both batteries and solar which have no visible prop.
 
-On Overview, Up/Down selects room slots and Enter/A inspects. Left/Right changes
-tabs as before; Tab/X selects dock actions. Narrow/split-screen panels retain the
-original full-width facility controls. The layout is a **concept schematic**,
-not a claim of exact factory geometry for every supported vehicle.
+Select a room object to inspect its requirements or controls. A missing bed,
+microwave, generator control panel or collector-linked dispenser is a hollow
+dashed wireframe. Selection itself never installs or uses equipment. Normal
+outside installation/repair/removal and existing server checks still apply.
+Installed-but-off, empty or damaged equipment remains solid. The dispenser art
+follows the roof collection kit; tank contents/usability remain separate.
 
-Room definitions live in `common/media/lua/client/CamperVanUI/Room/`: `Layouts`
-sets mounting coordinates, `Modules` defines local appliance art, `Character`
-defines the schematic occupant, `Scene` binds snapshots to drawing primitives,
-and `Panel` renders and hit-tests those primitives. There is no new persistence
-or public registration API. Reversed layout fixtures reuse all facility art.
+Six transparent sprite layers separate the static shell, awake/sleeping bed,
+microwave, generator controls and dispenser. The figure appears only for actual
+sleep in a usable occupied camper bed. It is schematic artwork, not the player's
+native clothed avatar. Cargo and other values come from current snapshots.
+The T2-inspired floorplan is a generic presentation, not a new supported vehicle
+profile or a measured interior scan.
 
-The occupant is drawn only for actual sleep in a usable installed camper-bed
-position. It is a schematic figure, not the player's native clothed 3D avatar.
-Sleep closes the controls before vanilla confirmation. A passive `SleepView`
-observes the result, shows the room beside the native sleep clock while asleep,
-and restores the facility tab on cancel/wake. It does not own sleep input or
-replace vanilla callbacks. This flow was observed on the isolated Mac K20
-fixture at 1280×800; controller, multiplayer and other profiles remain pending.
+Keyboard: Left selects room focus, Right selects inspector rows, Up/Down moves,
+Tab cycles room/rows/actions, Enter activates the focused selection, E opens
+equipment, Escape returns to Overview then closes. Controller: D-pad navigates,
+A inspects/uses, X opens equipment, RB cycles focus, LB returns to Overview,
+B goes back/closes. Compact windows retain the full inspector without the room.
+The existing passive native-confirmation/sleep observer restores the same view.
 
-The live mod has no fridge facility. The tool-only fridge artwork is a labelled
-design study and never becomes installed equipment or refrigeration gameplay.
+Host Lua checks, asset integrity checks and offline production-UI renders pass.
+**Native acceptance of this new UI is pending.** The user assigned desktop focus
+elsewhere and requested all useful offline work; no game or Blender session was
+controlled during this implementation pass. Contrast tuning is deferred until
+native review. Steam Deck, multiplayer and other-profile acceptance remain open.
 
-See [prototype scope and validation](docs/modular-room-20261028.md). Render five
-offline previews with a Python environment containing Pillow:
+See [implementation and validation](docs/diorama-ui-20261028.md). Render the real
+Lua layout through an explicitly simulated UI/game boundary using Pillow:
 
 ```sh
+python3 tools/room-preview/check-assets.py
 python3 tools/room-preview/render.py /absolute/private/output/folder
 ```
+
+The previous [schematic prototype record](docs/modular-room-20261028.md) describes
+historical stages and their separate native evidence. This pass adds no fridge,
+walkable interior, public scene registration API or runtime dependency.
 
 ## Supported profiles
 
@@ -116,14 +126,9 @@ Batteries/water retain their stored contents.
 
 Vans reserve their main cargo. Campers! allocates generator/bed space to the
 floor, microwave to bottom cabinets, batteries to side cabinets, and
-solar/rain to top cabinets. The Overview shows general vehicle condition and a discreet list of installed
-components with their condition. A discreet remaining-storage total
-stays visible on every tab.
-Facility tabs use equipment tiles with status and progress bars. Missing parts
-are greyed out; click one to install while outside beside the parked vehicle.
-Power puts the generator and two batteries on the first row. Up/Down selects
-tiles, Enter/A activates, and Tab/X selects dock actions. Action buttons stay
-below the scrolling content; only relevant outside installation controls appear.
+solar/rain to top cabinets. The Overview and contextual inspector show real equipment status and cargo use.
+Missing equipment shows its requirements; installed equipment exposes operations
+and outside maintenance. Action buttons remain below the scrolling inspector.
 
 Campers! capacities are treated as the furnished baseline: original installed
 beds are already accounted for; removal releases 25 per original bed and

@@ -1,6 +1,8 @@
 require "ISUI/ISPanel"
 require "neatui_framework/scrollview/niscrollbar"
 require "neatui_framework/scrollview/niscrollview"
+local Theme = require "CamperVanUI/UI/Theme"
+local FONT = Theme.font
 
 -- The NeatUI viewport scrolls tiles independently of the action dock.
 local Content = NIScrollView:derive("CamperVanUIContent")
@@ -9,7 +11,7 @@ local function wrap(text, width)
     local lines, line = {}, ""
     for word in tostring(text):gmatch("%S+") do
         local nextLine = line == "" and word or line .. " " .. word
-        if line ~= "" and getTextManager():MeasureStringX(UIFont.Small, nextLine) > width then
+        if line ~= "" and getTextManager():MeasureStringX(FONT, nextLine) > width then
             lines[#lines + 1], line = line, word
         else line = nextLine end
     end
@@ -44,31 +46,31 @@ function Canvas:onMouseMove() self.hoveredTile = self:tileAt(self:getMouseX(), s
 function Canvas:onMouseMoveOutside() self.hoveredTile = nil end
 
 function Canvas:prerender()
-    local lineHeight = getTextManager():getFontHeight(UIFont.Small) + 4
+    local lineHeight = getTextManager():getFontHeight(FONT) + 4
     for index, tile in ipairs(self.rows or {}) do
         local x, y, w, h = tile.x, tile.y, tile.width, tile.height
         local focused = self.owner.selectedTile == index or self.hoveredTile == index
         local missing = tile.missing
-        local shade = missing and 0.09 or 0.13
         if not tile.discreet then
-        self:drawRect(x, y, w, h, 0.96, shade, shade + 0.01, shade + 0.02)
-        self:drawRectBorder(x, y, w, h, 1, focused and 0.85 or 0.28, focused and 0.62 or 0.30, focused and 0.34 or 0.32)
-        self:drawRect(x, y, w, 3, 1, missing and 0.32 or 0.78, missing and 0.34 or 0.53, missing and 0.36 or 0.28)
+        self:drawRect(x, y, w, h, 1, .025, .055, .035)
+        if focused then self:drawRectBorder(x,y,w,h,1,.85,.55,.24)
+        else
+            for offset=0,w-1,9 do self:drawRect(x+offset,y+h-1,math.min(3,w-offset),1,1,.2,.36,.21) end
+        end
         end
         local textY = y + 14
         for _, line in ipairs(tile.titleLines) do
-            local brightness = missing and 0.68 or 0.95
-            self:drawText(line, x + 12, textY, brightness, brightness, brightness, 1, UIFont.Small)
+            self:drawText(line, x + 12, textY, .48, .82, .47, 1, FONT)
             textY = textY + lineHeight
         end
         textY = textY + 6
         for _, line in ipairs(tile.lines) do
-            self:drawText(line, x + 12, textY, 0.67, 0.72, 0.76, 1, UIFont.Small)
+            self:drawText(line, x + 12, textY, .35, .62, .36, 1, FONT)
             textY = textY + lineHeight
         end
         if tile.fraction then
-            self:drawRect(x + 12, y + h - 16, w - 24, 5, 1, 0.22, 0.25, 0.28)
-            self:drawRect(x + 12, y + h - 16, (w - 24) * math.max(0, math.min(1, tile.fraction)), 5, 1, 0.78, 0.53, 0.28)
+            self:drawRect(x + 12, y + h - 16, w - 24, 5, 1, .08, .14, .09)
+            self:drawRect(x + 12, y + h - 16, (w - 24) * math.max(0, math.min(1, tile.fraction)), 5, 1, .48, .82, .47)
         end
     end
 end
@@ -86,7 +88,7 @@ function Content:setRows(rows, columns)
     columns = columns or 3
     local gap, y = 10, 0
     local width = math.floor((self.canvas.width - (columns - 1) * gap) / columns)
-    local lineHeight = getTextManager():getFontHeight(UIFont.Small) + 4
+    local lineHeight = getTextManager():getFontHeight(FONT) + 4
     local first = 1
     while first <= #rows do
         local index, occupied, height = first, 0, 0

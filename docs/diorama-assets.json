@@ -1,0 +1,62 @@
+{
+  "bed-asleep": {
+    "width": 1492,
+    "height": 1054,
+    "bounds": [
+      463,
+      426,
+      1383,
+      950
+    ]
+  },
+  "bed-awake": {
+    "width": 1492,
+    "height": 1054,
+    "bounds": [
+      464,
+      426,
+      1385,
+      953
+    ]
+  },
+  "generator-controls": {
+    "width": 1200,
+    "height": 1310,
+    "bounds": [
+      227,
+      122,
+      972,
+      1243
+    ]
+  },
+  "microwave": {
+    "width": 1491,
+    "height": 1055,
+    "bounds": [
+      309,
+      174,
+      1202,
+      896
+    ]
+  },
+  "shell": {
+    "width": 1492,
+    "height": 1054,
+    "bounds": [
+      90,
+      19,
+      1401,
+      1015
+    ]
+  },
+  "water-dispenser": {
+    "width": 1312,
+    "height": 1199,
+    "bounds": [
+      453,
+      36,
+      881,
+      1091
+    ]
+  }
+}

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Render the real Lua room draw commands using Pillow, outside the game.
+"""Offline renderer for production Lua draw calls. Not native game evidence.
 
-This is an offline visual fixture, not a native game screenshot. Text uses a
-system font; the room geometry/color/selection comes from Panel:prerender.
+Raw generated PNG sources are read unmodified. This renders the application's
+sprite composition, primitive drawing and clip rectangles through Pillow.
+ISUI/NeatUI and game state are simulated by tests/support/ui_boundary.lua;
+fonts/filtering are approximations and require native review.
 """
 import argparse
 import json
@@ -10,86 +12,51 @@ from pathlib import Path
 import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[2]
+MODES=('home','missing','outside','installed','running','equipment','empty','narrow','sleeping')
 
 
-def font(size):
-    for path in ('/System/Library/Fonts/Supplemental/Arial.ttf',
-                 '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'):
-        if Path(path).exists():
-            return ImageFont.truetype(path, size)
+def font():
+    for name in ('/System/Library/Fonts/Menlo.ttc','/System/Library/Fonts/Supplemental/Courier New.ttf',
+                 '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'):
+        if Path(name).exists():return ImageFont.truetype(name,12)
     return ImageFont.load_default()
 
 
-def color(rgb):
-    return tuple(round(max(0, min(1, v)) * 255) for v in rgb)
-
-
-def render(mode, destination):
-    data = json.loads(subprocess.check_output(
-        ['/opt/homebrew/bin/lua', 'tools/room-preview/export.lua', mode], cwd=ROOT, text=True))
-    image = Image.new('RGB', (1280, 800), '#141b19')
-    draw = ImageDraw.Draw(image)
-    draw.text((52, 34), 'CAMPER VAN UI', font=font(15), fill='#b5c4b4')
-    titles = {
-        'installed': 'A small place of your own', 'sleeping': 'The camper, with someone in it',
-        'empty': 'Build the room one piece at a time', 'reversed': 'Same parts. Another arrangement.',
-        'fridge-study': 'Fridge module / visual study',
-    }
-    draw.text((52, 62), titles[mode], font=font(30), fill='#e9e3d1')
-    draw.text((52, 110), 'OFFLINE UI PREVIEW  /  not an in-game screenshot', font=font(13), fill='#8e9e90')
-    ox, oy = 52, 161
-    draw.rectangle((ox-1,oy-1,ox+617,oy+531), outline='#485447')
-    for cmd in data['commands']:
-        if cmd[0] == 'text':
-            _, x, y, text, alpha, r, g, b = cmd
-            draw.text((ox+x,oy+y), text, font=font(13), fill=color((r,g,b)))
+def render(mode,destination):
+    data=json.loads(subprocess.check_output(['/opt/homebrew/bin/lua','tools/room-preview/export.lua',mode],cwd=ROOT,text=True))
+    w,h=data['width'],data['height']
+    image=Image.new('RGBA',(w,h),'#101810')
+    for c in data['commands']:
+        clip=c.get('clip',[0,0,w,h])
+        l,t,r,b=max(0,int(clip[0])),max(0,int(clip[1])),min(w,int(clip[2])),min(h,int(clip[3]))
+        if r<=l or b<=t:continue
+        layer=Image.new('RGBA',(r-l,b-t))
+        draw=ImageDraw.Draw(layer)
+        x,y=c['ox']+c['x']-l,c['oy']+c['y']-t
+        rgba=tuple(round(max(0,min(1,c.get(k,1)))*255) for k in ('r','g','b','a'))
+        op=c['op']
+        if op=='text':draw.text((x,y),c['text'],font=font(),fill=rgba)
+        elif op=='line':draw.line((x,y,c['ox']+c['x2']-l,c['oy']+c['y2']-t),fill=rgba,width=1)
+        elif op=='image':
+            texture=Image.open(ROOT/'common'/c['path']).convert('RGBA')
+            texture=texture.resize((max(1,round(c['w'])),max(1,round(c['h']))),Image.Resampling.BILINEAR)
+            layer.alpha_composite(texture,(round(x),round(y)))
         else:
-            kind,x,y,w,h,alpha,r,g,b=cmd
-            bounds=(ox+x,oy+y,ox+x+w,oy+y+h)
-            if kind == 'rect':
-                draw.rectangle(bounds, fill=color((r,g,b)))
-            else:
-                draw.rectangle(bounds, outline=color((r,g,b)), width=2)
-    x, y = 724, 174
-    draw.text((x,y), 'A room made of modules', font=font(23), fill='#e9e3d1')
-    lines = [
-        'BED / independently anchored character pose',
-        'COOKING / existing microwave and controls',
-        'UTILITIES / generator and two batteries',
-        'ROOF / solar panel and fixed rain collection',
-        'UNDERBODY / existing water tank',
-    ]
-    for i, line in enumerate(lines):
-        draw.text((x,y+57+i*33), line, font=font(14), fill='#aebeae')
-    draw.line((x,y+252,1215,y+252), fill='#405044')
-    notes = ['Select a module to open its existing controls.',
-             'Selection alone never installs or uses equipment.',
-             'Layout, artwork and hit areas move together.']
-    if mode == 'sleeping':
-        notes += ['Figure: schematic sleeping-pose fixture.',
-                  'Actual worn clothes / native sleep flow not verified.']
-    elif mode == 'fridge-study':
-        notes += ['Fridge is an OFFLINE design module only.',
-                  'The live mod has no fridge facility or cooling logic.']
-    elif mode == 'empty':
-        notes += ['All equipment is absent in this fixture.',
-                  'Dashed slots do not imply installed appliances.']
-    elif mode == 'reversed':
-        notes += ['The same Lua module definitions are reused.',
-                  'Only slot coordinates changed.']
-    for i, line in enumerate(notes):
-        draw.text((x,y+279+i*28), line, font=font(14), fill='#aebeae')
-    draw.text((52, 748), 'COD-183 / COD-192    •    Layout and art direction awaiting review', font=font(14), fill='#8e9e90')
-    destination.mkdir(parents=True, exist_ok=True)
-    image.save(destination / f'{mode}.png')
-    (destination / f'{mode}.json').write_text(json.dumps(data, indent=2)+'\n')
+            box=(round(x),round(y),round(x+c['w']-1),round(y+c['h']-1))
+            if op=='border':draw.rectangle(box,outline=rgba,width=1)
+            else:draw.rectangle(box,fill=rgba)
+        image.alpha_composite(layer,(l,t))
+    draw=ImageDraw.Draw(image)
+    draw.text((12,0),'OFFLINE UI RENDER / production Lua + simulated game boundary',font=font(),fill='#a0b29c')
+    destination.mkdir(parents=True,exist_ok=True)
+    image.convert('RGB').save(destination/(mode+'.png'))
+    (destination/(mode+'.json')).write_text(json.dumps(data,indent=2)+'\n')
+    return image
 
 
-if __name__ == '__main__':
-    parser=argparse.ArgumentParser()
-    parser.add_argument('destination', type=Path)
-    args=parser.parse_args()
-    for mode in ('installed', 'sleeping', 'empty', 'reversed', 'fridge-study'):
-        render(mode, args.destination)
-    print(f'Five offline visual fixtures rendered in {args.destination}')
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('destination',type=Path);p.add_argument('--mode',choices=MODES)
+    args=p.parse_args()
+    for mode in ((args.mode,) if args.mode else MODES):render(mode,args.destination)
+    print('Offline production-UI fixtures rendered:',args.mode or ', '.join(MODES))

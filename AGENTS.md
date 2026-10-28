@@ -1,5 +1,21 @@
 # AGENTS.md
 
+## Approved diorama implementation — 2026-10-28
+
+The user approved the v12 room and v18 contained olive/green UI, then explicitly
+said to proceed. The current direction supersedes the older schematic layout,
+top tabs and distinct-from-ZomBoy visual guidance below. Use the approved
+pixel-art diorama, shared padded draw/hit transform, hollow wireframes without
+badges/captions, and one contextual inspector with access to all eight modules.
+The user expressly requested ZomBoy-like aesthetics; keep Camper Van UI naming
+and avoid a new ZomBoy runtime dependency. Defer contrast tuning until native
+review. The user assigned desktop focus elsewhere for this pass: complete the
+offline assets/code/checks and defer native desktop acceptance. Blender was
+allowed if needed but was not required for this 2D-sprite implementation.
+Tracking: COD-183 / COD-194. Unrelated parked work remains parked. This is an
+experimental Mac implementation slice; keep Deck disabled and defer syncing it
+until its native UI acceptance, without touching the normal game or other chats.
+
 ## Scoped resumption — 2026-10-28
 
 The user explicitly instructed the Cortado session to notify this session to
