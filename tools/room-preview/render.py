@@ -13,7 +13,8 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT=Path(__file__).resolve().parents[2]
-MODES=('home','missing','outside','installed','running','equipment','empty','narrow','sleeping')
+MODES=('home','missing','outside','installed','running','equipment','empty','narrow','sleeping',
+       'compact-details','compact-scrolled')
 
 
 def font():

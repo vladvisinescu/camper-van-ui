@@ -116,16 +116,31 @@ function Content:setRows(rows, columns)
     self:updateScroll()
 end
 
-function Content:selectTile(index)
+function Content:selectTile(index, fromBottom)
     self.selectedTile = index
     local tile = index and self.canvas.rows[index]
     if not tile then return end
     self.smoothScrollY, self.smoothScrollTargetY = nil, nil
     local scroll = self:getYScroll()
-    if tile.y + scroll < 0 then scroll = -tile.y
+    if tile.height > self.height then
+        scroll = fromBottom and self.height - tile.y - tile.height or -tile.y
+    elseif tile.y + scroll < 0 then scroll = -tile.y
     elseif tile.y + tile.height + scroll > self.height then scroll = self.height - tile.y - tile.height end
     self:setYScroll(math.min(0, math.max(self.height - self:getScrollHeight(), scroll)))
     self:updateScroll()
+end
+
+-- Read an oversized row in bounded steps before navigation leaves it.
+function Content:scrollTile(delta)
+    local tile = self.selectedTile and self.canvas.rows[self.selectedTile]
+    if not tile or tile.height <= self.height then return false end
+    local scroll = self:getYScroll()
+    local top, bottom = -tile.y, self.height - tile.y - tile.height
+    if (delta > 0 and scroll <= bottom) or (delta < 0 and scroll >= top) then return false end
+    self.smoothScrollY, self.smoothScrollTargetY = nil, nil
+    self:setYScroll(math.max(bottom, math.min(top, scroll - delta * math.min(48, self.height))))
+    self:updateScroll()
+    return true
 end
 
 return Content

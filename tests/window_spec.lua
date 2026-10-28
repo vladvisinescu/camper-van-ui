@@ -49,6 +49,32 @@ for _,size in ipairs({{1280,800},{1024,768},{800,600},{640,480}}) do
     end
     assert((w.roomPanel~=nil)==(w.width>=850),'narrow fallback retains controls')
 end
+-- Long inspector rows must be fully readable using only arrows / D-pad.
+H.snapshot.inside=false;H.snapshot.source='No power'
+H.snapshot.equipment.microwave.condition=50
+H.snapshot.equipment.microwave.conditionPercent=50
+H.width,H.height=640,480;w=open();w:inspect('microwave');w.focusArea='rows'
+w:onKeyRelease(Keyboard.KEY_DOWN)
+local first=w.body.canvas.rows[1]
+assert(first.height>w.body.height,'fixture must overflow the compact inspector')
+assert(first.y+w.body:getYScroll()==0,'enter a tall row at its title, not its footer')
+local visited,previous=1,w.body:getYScroll()
+while first.y+first.height+w.body:getYScroll()>w.body.height do
+    w:onJoypadDirDown()
+    assert(w.focusedTile==1,'read the rest of a tall row before moving to the next')
+    local current=w.body:getYScroll()
+    assert(current<previous and previous-current<=48,'bounded reading step without skipped text')
+    previous=current;visited=visited+1
+    assert(visited<30,'navigation must make progress')
+end
+w:onJoypadDirDown();assert(w.focusedTile==2,'continue to the requirements after reading details')
+w:onJoypadDirUp();assert(w.focusedTile==1)
+assert(first.y+first.height+w.body:getYScroll()==w.body.height,'enter a tall row from below at its footer')
+while first.y+w.body:getYScroll()<0 do
+    previous=w.body:getYScroll();w:onKeyRelease(Keyboard.KEY_UP)
+    assert(w.focusedTile==1 and w.body:getYScroll()>previous,'up reads back toward the title')
+end
+H.snapshot.inside=true
 H.width,H.height=1280,800;w=open();w:inspect('bed')
 local view=w.view
 w:onAction(w.actionButtons[1]);assert(not Window.instances[0] and H.modal)

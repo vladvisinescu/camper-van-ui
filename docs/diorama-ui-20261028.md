@@ -106,6 +106,29 @@ They establish neither Kahlua behavior nor native focus, timing or persistence.
 
 ## Next native pass when desktop focus is available
 
+### Focus-free follow-up: compact inspector navigation
+
+The user explicitly retained the desktop-focus restriction. Read-only comparison
+with the installed B42.21 `ISUIElement` / `ISPanelJoypad` and NeatUI scroll source
+confirmed the methods used here. A compact 640x480 damaged-microwave case exposed
+an offline navigation defect: selecting a details row taller than the viewport
+aligned its footer, and the next Down press skipped its unread contents.
+
+Oversized rows now enter at the title when navigating down, or the footer when
+navigating up. Further arrow/D-pad presses read the row in at most 48-pixel steps
+before selecting the next row. Mouse scrolling and the separate action dock are
+unchanged. The focused regression failed before the fix and passes afterward.
+
+`tools/room-preview/check-framework.lua /path/to/niscrollview.lua` additionally
+loads the installed NeatUI implementation read-only, using a simulated ISUI
+boundary. It verifies actual framework child-scroll deltas, forward/back reading
+and offset preservation across the periodic row refresh. It does not validate
+Java, Kahlua, actual device focus or native rendering. The normal portable suite
+needs no installed Workshop framework. `compact-details` / `compact-scrolled`
+offline render modes show the title and the next reading step respectively.
+
+### Pending game checks
+
 1. Verify current launcher/runtime ownership and the named isolated fixture;
    do not assume another chat's handoff grants exclusive desktop use.
 2. Load this payload in a separate copied/owned test world, inspect all sprite

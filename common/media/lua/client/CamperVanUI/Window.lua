@@ -148,10 +148,11 @@ function Window:cycleTile(delta)
     elseif self.focusArea=="actions" then
         if self.actionCount>0 then self.selectedAction=((self.selectedAction-1+delta)%self.actionCount)+1 end
     else
+        if self.focusedTile and self.body:scrollTile(delta) then return end
         local count=#self.tileRows
         if count>0 then
             self.focusedTile=((self.focusedTile or (delta>0 and 0 or count+1))-1+delta)%count+1
-            self.body:selectTile(self.focusedTile)
+            self.body:selectTile(self.focusedTile,delta<0)
         end
     end
 end
