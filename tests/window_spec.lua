@@ -22,6 +22,8 @@ function Panel:setVisible(value) self.visible=value end
 function Panel:update() end
 function Panel:setWantKeyEvents() end
 ISPanelJoypad = Panel
+ISPanel = Panel
+package.loaded['ISUI/ISPanel'] = true
 ISButton = Panel:derive()
 function ISButton:setTitle(value) self.title=value end
 function ISButton:setEnable(value) self.enable=value end
@@ -133,7 +135,7 @@ assert(window.tileRows[2].detail:find('Rainwater contaminates clean tank water.'
 equipment.rain.installed=false;rainEnabled=false
 
 window.section=2;window:refresh()
-assert(window.body.columns==3)
+assert(window.body.columns==1 and window.roomPanel, 'wide view preserves room and facility details together')
 assert(window.tileRows[1].key=='generator' and window.tileRows[2].key=='battery' and window.tileRows[3].key=='battery2')
 window:onTile(2)
 assert(requested.key=='battery' and requested.operation=='install', 'click dispatches the specific tile installation')
@@ -146,7 +148,23 @@ assert(window.section == 5, 'section navigation wraps')
 window:onJoypadDown(Joypad.RBumper)
 assert(window.section == 1)
 window:onJoypadDirDown()
-assert(window.focusedTile==nil, 'overview has no actionable tiles')
+assert(window.focusedTile==nil and window.focusedRoom==1, 'overview navigates scene slots')
+requested=nil
+window:activateSelection()
+assert(window.section==5 and window.focusedTile==1, 'room inspect selects existing facility controls')
+assert(not requested, 'inspecting even a missing bed never installs or sleeps')
+window:onRoom('not-a-module')
+assert(not requested, 'unknown scene identifiers remain inert')
+window:onRoom('microwave')
+assert(window.section==4 and not requested, 'microwave uses the existing Cooking section')
+-- Compact/split-screen layouts retain the original scrollable controls.
+getPlayerScreenWidth=function() return 800 end
+Window.toggle(player)
+Window.toggle(player)
+window=Window.instances[0]
+assert(not window.roomPanel and window.body.x==18, 'narrow view keeps all facility controls')
+window.section=2;window:refresh()
+assert(window.body.columns==3)
 window:onKeyRelease(Keyboard.KEY_ESCAPE)
 assert(not Window.instances[0] and not focus and window.removed)
 Window.toggle(player)

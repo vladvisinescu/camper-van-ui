@@ -7,14 +7,15 @@ local Snapshot = require "CamperVanUI/VehicleSnapshot"
 local Equipment = require "CamperVanUI/Equipment"
 local Service = require "CamperVanUI/Service"
 local Actions = require "CamperVanUI/Actions"
+local RoomPanel = require "CamperVanUI/Room/Panel"
 
 local Window = ISPanelJoypad:derive("CamperVanUIWindow")
 Window.instances = {}
 
 function Window:new(player, vehicle)
     local number = player:getPlayerNum()
-    local width = math.min(760, getPlayerScreenWidth(number) - 32)
-    local height = math.min(620, getPlayerScreenHeight(number) - 32)
+    local width = math.min(1000, getPlayerScreenWidth(number) - 32)
+    local height = math.min(700, getPlayerScreenHeight(number) - 32)
     local x = getPlayerScreenLeft(number) + (getPlayerScreenWidth(number) - width) / 2
     local y = getPlayerScreenTop(number) + (getPlayerScreenHeight(number) - height) / 2
     local o = ISPanelJoypad.new(self, x, y, width, height)
@@ -45,6 +46,16 @@ function Window:createChildren()
     self:addChild(self.closeButton)
 
     self.body = Content:new(18, 128, self.width - 36, self.height - 170)
+    if self.width >= 850 then
+        local detailsWidth = math.max(280, math.floor(self.width * .33))
+        local roomWidth = self.width - detailsWidth - 54
+        self.roomPanel = RoomPanel:new(18, 128, roomWidth, self.height - 170)
+        self.roomPanel:initialise()
+        self.roomPanel.onSelect = function(key) self:onRoom(key) end
+        self:addChild(self.roomPanel)
+        self.body:setX(roomWidth + 36)
+        self.body:setWidth(detailsWidth)
+    end
     self.body:initialise()
     self:addChild(self.body)
     self.body.onTile = function(index) self:onTile(index) end
@@ -63,6 +74,7 @@ end
 
 function Window:onTab(button)
     self.section = button.section
+    self.focusedRoom = nil
     self.focusedTile = nil
     self.body:resetScroll()
     self:refresh()
@@ -148,7 +160,11 @@ function Window:refresh()
     self.tileRows = rows
     if self.focusedTile and self.focusedTile > #rows then self.focusedTile = #rows end
     self:refreshActions(snapshot, section)
-    self.body:setRows(rows, (section == "Power" or section == "Overview") and 3 or 2)
+    if self.roomPanel then
+        self.roomPanel:setHeight(self.body.height)
+        self.roomPanel:setSnapshot(snapshot)
+    end
+    self.body:setRows(rows, self.roomPanel and 1 or ((section == "Power" or section == "Overview") and 3 or 2))
     self.body.selectedTile = self.focusedTile
     self.nextRefresh = getTimestampMs() + 1000
 end
@@ -170,8 +186,34 @@ function Window:prerender()
     end
     self:drawTextRight(self.storageText or "", self.width - 18, 97,
         0.65, 0.68, 0.7, 1, UIFont.Small)
-    self:drawText("Left/Right: tabs   Up/Down: tiles   Tab/X: actions   Enter/A: use   Esc/B: close",
+    self:drawText(self.roomPanel and self.section == 1 and
+        "Left/Right: tabs   Up/Down: room   Enter/A: inspect   Esc/B: close" or
+        "Left/Right: tabs   Up/Down: tiles   Tab/X: actions   Enter/A: use   Esc/B: close",
         18, self.height - 30, 0.65, 0.68, 0.7, 1, UIFont.Small)
+end
+
+-- Inspecting a room slot is presentation-only. Installation and facility use
+-- remain deliberate second actions through the existing validated controls.
+function Window:onRoom(key)
+    for _,module in ipairs(Definitions.modules) do
+        if module.key == key then
+            for index,section in ipairs(Definitions.sections) do
+                if section.name == module.section then self.section = index; break end
+            end
+            self.focusedRoom = nil
+            self.body:resetScroll()
+            self:refresh()
+            for index,row in ipairs(self.tileRows) do
+                if row.key == key then
+                    self.focusedTile = index
+                    self.body:selectTile(index)
+                    break
+                end
+            end
+            if self.roomPanel then self.roomPanel.selectedKey = key end
+            return
+        end
+    end
 end
 
 function Window:refreshActions(snapshot, section)
@@ -283,6 +325,14 @@ function Window:onTile(index)
 end
 
 function Window:cycleTile(delta)
+    if self.section == 1 and self.roomPanel and self.roomPanel.scene then
+        local nodes = self.roomPanel.scene.nodes
+        self.focusedRoom = ((self.focusedRoom or (delta > 0 and 0 or #nodes+1)) - 1 + delta) % #nodes + 1
+        self.focusedTile = nil
+        self.roomPanel.selectedKey = nodes[self.focusedRoom].key
+        return
+    end
+    self.focusedRoom = nil
     local count = #(self.tileRows or {})
     if count == 0 then return end
     local index = self.focusedTile or (delta > 0 and 0 or count + 1)
@@ -291,23 +341,29 @@ function Window:cycleTile(delta)
         if self.tileRows[index].key then
             self.focusedTile = index
             self.body:selectTile(index)
+            if self.roomPanel then self.roomPanel.selectedKey = self.tileRows[index].key end
             return
         end
     end
 end
 
 function Window:activateSelection()
-    if self.focusedTile then self:onTile(self.focusedTile)
+    if self.focusedRoom and self.roomPanel then
+        local node = self.roomPanel.scene.nodes[self.focusedRoom]
+        if node then self:onRoom(node.key) end
+    elseif self.focusedTile then self:onTile(self.focusedTile)
     else self:onAction(self.actionButtons[self.selectedAction]) end
 end
 
 function Window:cycleAction()
+    self.focusedRoom = nil
     self.focusedTile = nil
     self.selectedAction = self.selectedAction % (self.actionCount or 1) + 1
     self:refresh()
 end
 
 function Window:changeSection(delta)
+    self.focusedRoom = nil
     self.focusedTile = nil
     self.section = ((self.section - 1 + delta) % #Definitions.sections) + 1
     self.body:resetScroll()

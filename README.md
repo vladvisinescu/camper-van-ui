@@ -5,6 +5,41 @@ facilities remain on the actual world vehicle: no interior map or teleportation.
 Only NeatUI is required. Install whichever supported vehicle packs you want;
 Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 
+## Modular room prototype — COD-183
+
+The wide panel now keeps a graphical camper scene beside the existing facility
+details and action dock. Installed equipment uses original code-drawn graphics;
+missing equipment is a dashed mounting slot. Select a room object to inspect
+its facility tab. Inspection never installs equipment, starts cooking or sleeps;
+those remain deliberate actions through the existing validated controls.
+
+On Overview, Up/Down selects room slots and Enter/A inspects. Left/Right changes
+tabs as before; Tab/X selects dock actions. Narrow/split-screen panels retain the
+original full-width facility controls. The layout is a **concept schematic**,
+not a claim of exact factory geometry for every supported vehicle.
+
+Room definitions live in `common/media/lua/client/CamperVanUI/Room/`: `Layouts`
+sets mounting coordinates, `Modules` defines local appliance art, `Character`
+defines the schematic occupant, `Scene` binds snapshots to drawing primitives,
+and `Panel` renders and hit-tests those primitives. There is no new persistence
+or public registration API. Reversed layout fixtures reuse all facility art.
+
+The occupant is drawn only for actual sleep in a usable installed camper-bed
+position. It is a schematic figure, not the player's native clothed 3D avatar.
+The existing Sleep action still closes the panel before vanilla confirmation;
+native sleep-screen visibility and timing require a separate observed check.
+No successful native sleeping-room presentation is claimed by this prototype.
+
+The live mod has no fridge facility. The tool-only fridge artwork is a labelled
+design study and never becomes installed equipment or refrigeration gameplay.
+
+See [prototype scope and validation](docs/modular-room-20261028.md). Render five
+offline previews with a Python environment containing Pillow:
+
+```sh
+python3 tools/room-preview/render.py /absolute/private/output/folder
+```
+
 ## Supported profiles
 
 - Covered Chevrolet K20: `Base.76chevyK20brickingIt`.

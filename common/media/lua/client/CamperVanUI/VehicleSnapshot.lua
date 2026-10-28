@@ -6,7 +6,23 @@ local Cargo = require "CamperVanUI/Cargo"
 local Fluids = require "CamperVanUI/Fluids"
 local Power = require "CamperVanUI/Power"
 local Rain = require "CamperVanUI/Rain"
+local Rear = require "CamperVanUI/Rear"
 local Snapshot = {}
+
+function Snapshot.sleepingInBed(player, vehicle, profile)
+    if player:getVehicle() ~= vehicle or not player.isAsleep or not player:isAsleep() then return false end
+    if profile.nativeBeds then
+        local occupied = vehicle:getPartForSeatContainer(vehicle:getSeat(player))
+        for _,id in ipairs(profile.nativeBeds) do
+            local part = vehicle:getPartById(id)
+            local item = part and part:getInventoryItem()
+            if occupied == part and item and item:getCondition() > 0 then return true end
+        end
+        return false
+    end
+    local item = Equipment.installed(vehicle, "bed")
+    return item ~= nil and item:getCondition() > 0 and Rear.occupiedBy(player) == true
+end
 
 function Snapshot.profile(vehicle)
     local script = vehicle and vehicle:getScript()
@@ -30,6 +46,7 @@ function Snapshot.read(player, vehicle, readOnly)
         moving = math.abs(vehicle:getCurrentSpeedKmHour()) > 0.1,
         inside = player:getVehicle() == vehicle,
         equipment = {},
+        sleepingInBed = Snapshot.sleepingInBed(player, vehicle, profile),
         reserved = Equipment.reserved(vehicle),
     }
     -- Match the vanilla mechanics screen: average all non-hidden parts.

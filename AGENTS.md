@@ -1,5 +1,20 @@
 # AGENTS.md
 
+## Scoped resumption — 2026-10-28
+
+The user explicitly instructed the Cortado session to notify this session to
+start its prepared COD-183 task when the current work finished. That handoff has
+arrived and was verified against the user's message. Resume the modular visual
+room workstream under COD-183/COD-192. The parking entry below is historical for
+this scope; unrelated telemetry, compatibility addons and integrations remain
+parked. Preserve the accepted gameplay and the user's open Blender scene.
+
+First deliver a small data-driven room scene, existing equipment controls and
+state-bound character art for visual review. The room view does not introduce
+walkable cells, refrigeration mechanics or a public scene API. Keep native
+runtime evidence, host checks and offline rendered previews distinct. Existing
+Steam Deck disablement and explicit game-launch requirements remain in effect.
+
 ## Parked — 2026-10-23
 
 The user has parked this project everywhere until explicitly resumed. Do not
