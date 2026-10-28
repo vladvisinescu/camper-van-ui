@@ -42,10 +42,12 @@ function Panel:prerender()
     if not self.scene then return end
     local v=self:viewport()
     self:drawRect(0,0,self.width,self.height,1,.075,.086,.085)
-    text(self,"YOUR CAMPER",12,3,self.width-24,{.85,.82,.73})
+    text(self,self.heading or "YOUR CAMPER",12,3,self.width-24,{.85,.82,.73})
     for _,c in ipairs(self.scene.commands) do
         local color=Scene.colors[c.color]
-        self:drawRect(v.x+c.x*v.scale,v.y+c.y*v.scale,c.w*v.scale,c.h*v.scale,
+        -- Native UI primitives quantize thin lines; preserve empty-slot dashes
+        -- and artwork strokes when the room is scaled below its logical size.
+        self:drawRect(v.x+c.x*v.scale,v.y+c.y*v.scale,math.max(1,c.w*v.scale),math.max(1,c.h*v.scale),
             1,color[1],color[2],color[3])
     end
     local selected
@@ -59,7 +61,7 @@ function Panel:prerender()
     end
     local y=self.height-59
     text(self,selected and selected.name.." / "..selected.status or "Choose a facility to inspect it.",12,y,self.width-24,{.9,.86,.76})
-    text(self,"Dashed slots: not installed",12,y+19,self.width-24,{.64,.68,.62})
+    text(self,self.instruction or "Dashed slots: not installed",12,y+19,self.width-24,{.64,.68,.62})
     text(self,"Concept layout / live equipment",12,y+38,self.width-24,{.53,.58,.52})
 end
 return Panel

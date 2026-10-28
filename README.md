@@ -26,9 +26,11 @@ or public registration API. Reversed layout fixtures reuse all facility art.
 
 The occupant is drawn only for actual sleep in a usable installed camper-bed
 position. It is a schematic figure, not the player's native clothed 3D avatar.
-The existing Sleep action still closes the panel before vanilla confirmation;
-native sleep-screen visibility and timing require a separate observed check.
-No successful native sleeping-room presentation is claimed by this prototype.
+Sleep closes the controls before vanilla confirmation. A passive `SleepView`
+observes the result, shows the room beside the native sleep clock while asleep,
+and restores the facility tab on cancel/wake. It does not own sleep input or
+replace vanilla callbacks. This flow was observed on the isolated Mac K20
+fixture at 1280×800; controller, multiplayer and other profiles remain pending.
 
 The live mod has no fridge facility. The tool-only fridge artwork is a labelled
 design study and never becomes installed equipment or refrigeration gameplay.

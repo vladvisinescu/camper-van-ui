@@ -41,10 +41,11 @@ Native Campers! beds are checked against the occupied bed part.
   item, vehicle part, recipe, cooling simulation or inventory was added.
 * A fridge is drawn only in an explicitly labelled offline design fixture.
 * The figure has schematic clothes, with no native 3D avatar/rendering promise.
-* Existing Sleep closes the panel before the vanilla sleep confirmation. The
-  state-bound pose is ready in the renderer, but ordinary sleep-view visibility
-  and timing are not yet integrated or natively accepted. Preserve native sleep
-  eligibility/confirmation while designing that next slice.
+* Sleep closes the controls before vanilla confirmation. `SleepView` observes
+  the native modal and actual asleep state, displays the room beside the native
+  clock, then restores controls on cancel/wake. It neither replaces callbacks
+  nor acquires input focus. Its native acceptance is limited to the K20 fixture
+  described below; other profiles, controller and multiplayer remain pending.
 * No public scene API was introduced. The internal definition boundary can be
   evaluated before committing to third-party version/lifecycle contracts.
 
@@ -68,16 +69,58 @@ explanation is a presentation sheet, not a reconstruction of the entire game
 window; fonts use the host system. Modes: installed, sleeping, empty, reversed,
 fridge-study. These are **offline rendered UI previews, not game screenshots**.
 
-No game was launched, no live save or mod list changed, and no Mac/Deck payload
-was deployed for this first visual-review slice. Host doubles cannot establish
-Kahlua, native focus/rendering, multiplayer or Steam Deck acceptance.
+The first visual-review slice launched no game and deployed no payload. The
+following continuation adds separately observed native evidence. Host doubles
+cannot establish Kahlua, native focus/rendering, multiplayer or Deck acceptance.
 
 ## Next review and native checks
 
 Review the overall floorplan/art style, module positions and occupant treatment.
-Then validate the full panel at 1280×800 in the isolated Mac game: NeatUI scroll
-clipping, mouse/joypad focus and back, installing/removing while the view is
-open, state refresh, outside installation controls and native bed ownership.
-Design the sleep presentation's visibility/confirmation lifecycle before
-claiming the user can watch a sleeping character during ordinary play. Keep the
-public API lower priority than these checks and retain Deck disablement.
+Continue native checks for scroll clipping, keyboard/joypad focus and back,
+outside installation controls, other equipment and Campers! bed ownership.
+Keep the public API lower priority than these checks and retain Deck disablement.
+
+## Native continuation — COD-193
+
+The user requested continuation with “ok go on with mod”. A private copied
+Build 42.21.0 app, UserData and disposable world `CVUIRoom_20261028_Run1` were
+prepared under `PZ Testing/Sessions/CamperVanUIRoom_20261028`. The helper in
+`tests/native/room_runtime.lua` is copied only into that private runtime; it is
+not part of the deployable payload. It uses fixed commands, never eval.
+
+Observed at 1280×800 (Retina screenshots are 2560×1656 including the titlebar):
+
+* Full room and NeatUI details/action dock rendered; mouse bed selection opened
+  the existing Sleep section without starting sleep.
+* Cancelling the native confirmation restored camper controls.
+* Accepting native confirmation produced actual sleep, a bed-relative occupant
+  and visible native sleep clock. After waking, the Sleep tab returned and
+  vanilla's “Can't get back to sleep” restriction remained effective.
+* Removing the bed and microwave through the fixture refreshed their graphics
+  to empty slots while the window stayed open. This is presentation refresh
+  evidence, not acceptance of normal outside timed-action installation/removal.
+* Thin native rectangles originally lost subpixel strokes. The panel now keeps
+  a minimum one-pixel stroke; dashed slot boundaries were visibly retained.
+
+The helper directly places the player in the rear seat and mounts native items;
+ordinary entry, inventory/cargo transactions and all other profiles are outside
+this check. The fixture's initial God mode cleared fatigue, and its initial
+response writer returned nil; both helper defects were corrected before the
+successful sleep run. The copied old world emits existing missing clothing,
+asset and map warnings. No room/sleep-view Lua exception appeared in the final
+run. Keyboard navigation was inconclusive with the debug console focused;
+controller, narrow native windows, split-screen, multiplayer and Deck are not
+claimed as passed.
+
+`room_sleep_view_spec.lua` checks confirmation/cancel/wake, read-only sampling,
+old-world/player rejection, death, wrong bed and independent player instances.
+Snapshots are sampled once per second; native sleep controls retain ownership.
+No textures, libraries or new persistent/network data were added.
+
+The isolated app was quit normally (`GameThread exited`); all 947 source save
+and settings files in the preparation hash manifest remained unchanged. The
+private helper was removed after the test. Blender, shared Tour, normal game
+and Deck were untouched. Native screenshots are retained in this chat's local
+`camper-native-evidence/` directory. Upload to COD-193 awaits explicit approval
+after automatic approval review rejected the upload. The first pass's offline
+sheets remain separately labelled on COD-192.

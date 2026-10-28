@@ -8,6 +8,7 @@ local Equipment = require "CamperVanUI/Equipment"
 local Service = require "CamperVanUI/Service"
 local Actions = require "CamperVanUI/Actions"
 local RoomPanel = require "CamperVanUI/Room/Panel"
+local SleepView = require "CamperVanUI/Room/SleepView"
 
 local Window = ISPanelJoypad:derive("CamperVanUIWindow")
 Window.instances = {}
@@ -294,8 +295,17 @@ end
 function Window:onAction(button)
     if not button or not button.operation or not button.enable then return end
     if button.operation == "sleep" then
+        local section = self.section
         self:close()
-        Actions.sleep(self.player, self.vehicle)
+        if Actions.sleep(self.player, self.vehicle) then
+            SleepView.watch(self.player,self.vehicle,function()
+                if not Window.instances[self.playerNum] and Snapshot.accessible(self.player,self.vehicle) then
+                    Window.toggle(self.player,self.vehicle)
+                    local restored = Window.instances[self.playerNum]
+                    if restored then restored.section = section; restored:refresh() end
+                end
+            end)
+        end
     elseif button.operation == "inventory" then
         self:close()
         Actions.inventory(self.player, self.vehicle)
@@ -414,6 +424,7 @@ end
 
 function Window.toggle(player, targetVehicle)
     local number = player:getPlayerNum()
+    if SleepView.instances[number] then return end
     if Window.instances[number] then Window.instances[number]:close(); return end
     local vehicle = targetVehicle or player:getVehicle()
     if not Snapshot.profile(vehicle) then return end
