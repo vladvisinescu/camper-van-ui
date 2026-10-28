@@ -52,20 +52,31 @@ function Panel:prerender()
                 retryAfter[c.path]=getTimestampMs()+1000
             end
             if textures[c.path] then
-                self:drawTextureScaled(textures[c.path],v.x+c.x*v.scale,v.y+c.y*v.scale,
-                    c.w*v.scale,c.h*v.scale,1,1,1,1)
+                if c.shearY then
+                    -- The native quad overload takes screen coordinates.
+                    local x=self:getAbsoluteX()+v.x+c.x*v.scale
+                    local y=self:getAbsoluteY()+v.y+c.y*v.scale
+                    local left=c.shearY*(c.x-c.anchorX)*v.scale
+                    local right=c.shearY*(c.x+c.w-c.anchorX)*v.scale
+                    local w,h=c.w*v.scale,c.h*v.scale
+                    self:drawTextureAllPoint(textures[c.path],x,y+left,x+w,y+right,
+                        x+w,y+h+right,x,y+h+left,1,1,1,1)
+                else
+                    self:drawTextureScaled(textures[c.path],v.x+c.x*v.scale,v.y+c.y*v.scale,
+                        c.w*v.scale,c.h*v.scale,1,1,1,1)
+                end
             else missing=true end
         else
             local color=Scene.colors[c.color]
-            self:drawLine2(v.x+c.x*v.scale,v.y+c.y*v.scale,v.x+c.x2*v.scale,v.y+c.y2*v.scale,
-                1,color[1],color[2],color[3])
+            self:drawLine(nil,v.x+c.x*v.scale,v.y+c.y*v.scale,v.x+c.x2*v.scale,v.y+c.y2*v.scale,
+                1,1,color[1],color[2],color[3])
         end
     end
     for _,n in ipairs(self.scene.nodes) do
         if n.key==(self.hovered or self.selectedKey) then
             for i,p in ipairs(n.polygon) do
                 local q=n.polygon[i%#n.polygon+1]
-                self:drawLine2(v.x+p[1]*v.scale,v.y+p[2]*v.scale,v.x+q[1]*v.scale,v.y+q[2]*v.scale,1,.85,.55,.24)
+                self:drawLine(nil,v.x+p[1]*v.scale,v.y+p[2]*v.scale,v.x+q[1]*v.scale,v.y+q[2]*v.scale,1,1,.85,.55,.24)
             end
         end
     end

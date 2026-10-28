@@ -43,6 +43,15 @@ def render(mode,destination):
             texture=Image.open(ROOT/'common'/c['path']).convert('RGBA')
             texture=texture.resize((max(1,round(c['w'])),max(1,round(c['h']))),Image.Resampling.BILINEAR)
             layer.alpha_composite(texture,(round(x),round(y)))
+        elif op=='quad':
+            texture=Image.open(ROOT/'common'/c['path']).convert('RGBA')
+            ax,bx=(c['x2']-c['x'])/texture.width,(c['x4']-c['x'])/texture.height
+            ay,by=(c['y2']-c['y'])/texture.width,(c['y4']-c['y'])/texture.height
+            det=ax*by-bx*ay
+            inverse=(by/det,-bx/det,(-by*x+bx*y)/det,
+                     -ay/det,ax/det,(ay*x-ax*y)/det)
+            layer=texture.transform(layer.size,Image.Transform.AFFINE,inverse,
+                                    resample=Image.Resampling.BILINEAR)
         else:
             box=(round(x),round(y),round(x+c['w']-1),round(y+c['h']-1))
             if op=='border':draw.rectangle(box,outline=rgba,width=1)

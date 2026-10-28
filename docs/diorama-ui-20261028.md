@@ -141,3 +141,8 @@ offline render modes show the title and the next reading step respectively.
    confirmation, cancellation and wake with the layered bed art.
 6. Review contrast in context. Keep Deck/multiplayer/profile acceptance separate;
    do not mark native checks passed from these offline outputs.
+
+## Subsequent native checkpoint
+
+See [native acceptance and microwave alignment](diorama-native-20261028.md) for
+the isolated K20 game results, corrections, cleanup and remaining acceptance gates.

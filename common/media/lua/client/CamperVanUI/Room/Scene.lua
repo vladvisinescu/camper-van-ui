@@ -5,8 +5,8 @@ Scene.colors={wire={.63,.74,.79},selected={.85,.55,.24},damaged={.82,.37,.22}}
 Scene.slots={
     {key="bed",name="Bed",section="Sleep",asset="bed-awake",box={465,410,820,455},
         polygon={{465,750},{1060,410},{1285,525},{690,865}}},
-    {key="microwave",name="Microwave",section="Cooking",asset="microwave",box={350,435,220,175},
-        polygon={{350,485},{515,435},{570,465},{570,570},{405,610},{350,580}}},
+    {key="microwave",name="Microwave",section="Cooking",asset="microwave",box={356,465,200,160},shearY=-.10,
+        polygon={{357,516},{511,449},{555,472},{555,553},{406,619},{357,593}}},
     {key="generator",name="Generator",section="Power",asset="generator-controls",box={740,185,155,155},
         polygon={{740,290},{810,250},{810,210},{875,185},{895,198},{895,305},{830,340}}},
     -- The dispenser illustrates the roof kit; tank usability stays separate.
@@ -20,13 +20,14 @@ local function status(state)
     return state.status or (state.active and "Running" or "Ready")
 end
 Scene.status=status
-local function image(scene,name,box,key)
+local function image(scene,name,box,key,shearY)
     local a=assert(Assets[name],"Missing sprite definition: "..name)
     local x,y,w,h=box[1],box[2],box[3],box[4]
     local b=a.bounds
     local sx,sy=w/b[3],h/b[4]
     scene.commands[#scene.commands+1]={kind="image",asset=name,path=a.path,key=key,
-        x=x-b[1]*sx,y=y-b[2]*sy,w=a.width*sx,h=a.height*sy,bounds=box}
+        x=x-b[1]*sx,y=y-b[2]*sy,w=a.width*sx,h=a.height*sy,bounds=box,
+        shearY=shearY,anchorX=x}
 end
 local function line(scene,x,y,x2,y2,color,dashed)
     local dx,dy=x2-x,y2-y
@@ -49,14 +50,18 @@ end
 local function wire(scene,slot)
     if slot.key~="rain" then Scene.outline(scene,slot.polygon,"wire",true) end
     local b=slot.box
+    local function point(x,y)
+        return {b[1]+x*b[3],b[2]+y*b[4]+(slot.shearY or 0)*x*b[3]}
+    end
     local function poly(points)
         local out={}
-        for _,p in ipairs(points) do out[#out+1]={b[1]+p[1]*b[3],b[2]+p[2]*b[4]} end
+        for _,p in ipairs(points) do out[#out+1]=point(p[1],p[2]) end
         Scene.outline(scene,out,"wire",true)
     end
     if slot.key=="microwave" then
-        poly({{.25,.38},{.84,.17},{.84,.76},{.25,.94}})
-        line(scene,b[1]+.9*b[3],b[2]+.15*b[4],b[1]+.9*b[3],b[2]+.73*b[4],"wire",true)
+        poly({{.32,.55},{.79,.34},{.79,.75},{.32,.94}})
+        local a,z=point(.9,.22),point(.9,.75)
+        line(scene,a[1],a[2],z[1],z[2],"wire",true)
     elseif slot.key=="generator" then
         poly({{.53,.25},{.88,.13},{.88,.35},{.53,.47}})
         poly({{.55,.58},{.88,.47},{.88,.75},{.55,.86}})
@@ -96,7 +101,7 @@ function Scene.build(snapshot)
         scene.nodes[#scene.nodes+1]=node
         if node.installed then
             local asleep=slot.key=="bed" and (state.condition or 0)>0 and snapshot.sleepingInBed==true
-            image(scene,asleep and "bed-asleep" or slot.asset,slot.box,slot.key)
+            image(scene,asleep and "bed-asleep" or slot.asset,slot.box,slot.key,slot.shearY)
             if asleep then node.status="Sleeping" end
             if (state.condition or 0)<=0 then Scene.outline(scene,slot.polygon,"damaged",false) end
         else wire(scene,slot) end

@@ -65,6 +65,17 @@ p:onMouseDown(x,y);p:onMouseUpOutside();p:onMouseUp(x,y);assert(not selected)
 p:onMouseDown(x,y);p:onMouseUp(x,y);assert(selected=='microwave')
 H.render(p)
 assert(#H.commands>10 and H.clip[1]==0,'stencil scope restored')
+H.snapshot.equipment.microwave.installed=true
+p:setX(80);p:setY(45);p:setSnapshot(H.snapshot)
+H.render(p)
+local quad,appliance
+for _,c in ipairs(H.commands) do if c.op=='quad' then quad=c end end
+for _,c in ipairs(p.scene.commands) do if c.key=='microwave' then appliance=c end end
+assert(quad and appliance,'installed microwave uses the perspective-correct quad')
+v=p:viewport()
+assert(math.abs(quad.x-(v.x+appliance.x*v.scale))<.001,'screen-space API applies the panel origin exactly once')
+assert(math.abs((quad.y2-quad.y)-appliance.shearY*appliance.w*v.scale)<.001,'quad preserves the room edge slope')
+assert(math.abs(quad.x3-quad.x2)<.001 and math.abs(quad.x4-quad.x)<.001,'appliance verticals stay upright')
 local attempts,ready=0,false
 local previous=getTexture
 getTexture=function(path)

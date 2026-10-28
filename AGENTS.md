@@ -1,5 +1,17 @@
 # AGENTS.md
 
+## Native diorama follow-up — 2026-10-28
+
+The user subsequently returned desktop focus and authorized the isolated native
+pass. K20 install/remove, heating/start/stop, sleep cancel/confirm/natural wake,
+save/reload and corrected microwave alignment now have native evidence; see
+`docs/diorama-native-20261028.md`. The private game is closed and its temporary
+helper removed. Countdown/automatic cutoff, raw inventory translation key,
+physical controller, other profiles and multiplayer remain open. Keep Deck
+excluded pending its separate native acceptance. The earlier no-focus entry
+below describes the offline phase, not a current prohibition on this completed
+isolated pass. NeatUI removal was assessed, not implemented.
+
 ## Approved diorama implementation — 2026-10-28
 
 The user approved the v12 room and v18 contained olive/green UI, then explicitly

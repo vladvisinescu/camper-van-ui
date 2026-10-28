@@ -32,10 +32,18 @@ local function record(self,op,data)
 end
 function P:drawRect(x,y,w,h,a,r,g,b) record(self,'rect',{x=x,y=y,w=w,h=h,a=a,r=r,g=g,b=b}) end
 function P:drawRectBorder(x,y,w,h,a,r,g,b) record(self,'border',{x=x,y=y,w=w,h=h,a=a,r=r,g=g,b=b}) end
-function P:drawLine2(x,y,x2,y2,a,r,g,b) record(self,'line',{x=x,y=y,x2=x2,y2=y2,a=a,r=r,g=g,b=b}) end
+function P:drawLine(texture,x,y,x2,y2,thickness,a,r,g,b)
+    assert(texture==nil and thickness==1)
+    record(self,'line',{x=x,y=y,x2=x2,y2=y2,a=a,r=r,g=g,b=b})
+end
 function P:drawText(text,x,y,r,g,b,a) record(self,'text',{text=tostring(text),x=x,y=y,a=a,r=r,g=g,b=b}) end
 function P:drawTextRight(text,x,y,r,g,b,a) self:drawText(text,x-#tostring(text)*7,y,r,g,b,a) end
 function P:drawTextureScaled(path,x,y,w,h,a,r,g,b) record(self,'image',{path=path,x=x,y=y,w=w,h=h,a=a,r=r,g=g,b=b}) end
+function P:drawTextureAllPoint(path,x,y,x2,y2,x3,y3,x4,y4,r,g,b,a)
+    local ox,oy=self:getAbsoluteX(),self:getAbsoluteY()
+    record(self,'quad',{path=path,x=x-ox,y=y-oy,x2=x2-ox,y2=y2-oy,
+        x3=x3-ox,y3=y3-oy,x4=x4-ox,y4=y4-oy,a=a,r=r,g=g,b=b})
+end
 local function intersect(a,b)
     if not a then return b end
     local l,t=math.max(a[1],b[1]),math.max(a[2],b[2])
