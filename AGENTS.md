@@ -1,5 +1,20 @@
 # AGENTS.md
 
+## Steam Deck re-enabled — 2026-10-28
+
+The user explicitly requested: “Sync it to the deck, enable it globally and on
+my latest save.” This supersedes earlier Mac-only/Deck-disable restrictions for
+this resumed diorama implementation. The verified `c69d866` payload is synced
+to the active Proton prefix, with checksum parity for common/ and 42/.
+CamperVanUI is enabled in global mods/default.txt and the latest save
+Saves/Sandbox/2026-10-28_00-59-23/mods.txt. Preserve other enabled mods. NeatUI
+is installed and already enabled in both lists. Normal future preview syncs
+may follow the existing deployment workflow; do not disable this mod again
+based on historical entries below. Game launch and physical Deck acceptance
+remain separate; this deployment did not launch the game.
+Settings and the previous payload were backed up before modification; see
+`docs/deck-enable-20261028.md`. Cross-chat notification revocation still applies.
+
 ## Microwave follow-up and coordination — 2026-10-28
 
 The user explicitly resumed fixes for the countdown and inventory title. The
