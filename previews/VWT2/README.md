@@ -1,0 +1,83 @@
+# T2 vehicle integration preview
+
+**Offline implementation; native game acceptance pending.** This is an opt-in
+companion mod, `CamperVanUI_T2Preview`, requiring CamperVanUI. It defines
+`Base.CVUIVWT2`. No RVInteriorRepair, ZomBoy, vehicle pack, Java extension or UI
+framework dependency is added. It has no random spawn registration.
+
+This directory is a **separate mod root** with its own `common/` and `42/`.
+The existing CamperVanUI deployment script intentionally does not install it.
+Do not merge these directories into the primary mod or enable it automatically.
+Installation, disposable save creation, game launch and Deck testing await the
+separate authorized native pass. The current main mod and Deck session are
+unaffected by keeping this preview here.
+
+## Included
+
+- One exterior-only vehicle, two cab seats and one fixed camper position reached
+  through the sliding door. No interior map or walkable room.
+- Twenty render parts: body, four wheels, four door leaves, eight glass panes,
+  fixed exterior/roof hardware and the awning. The combined roof is used once;
+  optional separate roof alternatives are not also rendered.
+- Native engine, starter battery, fuel tank, keys, brakes, suspension, tires,
+  maintenance, headlights/brake lamps and cargo contracts derived from the
+  installed B42 van. The private baseline template avoids an assumed `Van`
+  template alias. All eight normal camper mount slots start empty.
+- CamperVanUI profile and existing install/remove/power/water/cooking/sleep UI.
+  The zero-capacity rear marker preserves the driver at seat index zero.
+- V-menu awning controls inside and beside the unlocked sliding door. Authority
+  rechecks script identity, player, proximity/floor, occupancy, locks, parked
+  state and towing. Native door state stores the target endpoint. Driving is
+  blocked while extended or moving; towing/external movement requests retraction.
+- Independent intact/missing/broken glass visibility. Protective bars belong
+  to the solid door/hardware meshes and remain when glass is removed.
+
+The roof generator, LPG bottle, jerrycan, boxes, medical box, filler and work
+light are decorative. They grant no installed equipment, free fuel, storage,
+water, electrical supply or emitted work light. Armor adds no new protection
+mechanic. Physics, 160 cargo units, base mass and performance are provisional.
+
+## Animation and texture decisions
+
+Each moving part renders its **Closing** FBX once. The native Open action plays
+that same clip in reverse; Opened/Closed hold its endpoints. This matches the
+installed vehicle API and avoids rendering both exported takes. Moving panes
+share their parent leaf's native animation player and matching skeleton.
+
+The 62-bone supplied awning exceeded the stock shader's 60-matrix palette. Seven
+stationary bones were merged into the fixed root: **55 bones**, with **zero
+deformation change over 101 original animation frames**. Only a derived local
+source was saved; the READY file and accepted master remain unchanged.
+
+The supplied 2k albedo is preserved byte-for-byte. Native quarter-step mask
+colors are generated from UV ownership and lamp labels; the SemanticID authoring
+palette is not treated as a PZ mask. Glass uses a neutral mask and its own part
+visibility, avoiding the native six-window mask limit for eight actual panes.
+Cracked-glass shading/roll-down motion are not implemented; these panes are
+fixed glazing. Headlights/brake lamps follow native battery/bulb state. Signals
+and the work lamp remain unlit decorative surfaces.
+
+Albedo/mask/lights use 2k maps, auxiliary wear maps use 1k, and the all-clear
+overlay is 16-square. They share normalized UV coordinates. Estimated RGBA8
+decoded storage is about **60 MiB before mipmaps**, separate from measured VRAM.
+Rust/scratch alpha is restricted to paint/armor/metal labels, excluding glass,
+rubber and cloth. Supplied PBR normal/roughness maps are retained in the original
+art package, not silently assumed to work in the native shader.
+
+## Validation and provenance
+
+See [integration record](../../docs/vw-t2-integration-20261029.md),
+[native file checks](../../docs/evidence/vw-t2-integration-20261029/native-validation.json)
+and [asset manifest](asset-manifest.json). Source tools and instructions are in
+[tools/vw-t2](../../tools/vw-t2/README.md).
+
+The **140,490 triangles** are the accepted prepared exterior, not a runtime
+performance claim. All twenty FBXs pass the actual bundled B42 importer, with
+maximum 50,928 vertices and 55 bones. The actual VehicleScript loader resolves
+44 parts before the eight camper mounts, three ordered passengers and four
+wheels. These checks do not boot the game, create Bullet physics, compile the
+GPU shader or prove multiplayer/controller behavior.
+
+Retain [ATTRIBUTION.md](ATTRIBUTION.md) and `provenance/`. This repository is
+private; unresolved user-supplied electrical-box provenance still prevents
+assuming public distribution permission. No publishing is authorized.

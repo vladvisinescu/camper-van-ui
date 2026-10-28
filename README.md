@@ -5,6 +5,16 @@ facilities remain on the actual world vehicle: no interior map or teleportation.
 No UI framework is required. Install whichever supported vehicle packs you want;
 Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 
+## Optional VW T2 vehicle preview
+
+The [T2 integration preview](previews/VWT2/README.md) is a separate opt-in
+companion mod staged in this repository. It adds an exterior-only survival T2,
+native doors/glass/wheels and an animated awning, using the existing camper
+facilities. File/host checks pass; game appearance, driving, save/reload and
+multiplayer acceptance remain pending. It has no random spawns and is excluded
+from the normal deployment script. See the
+[coding handoff pickup](docs/vw-t2-integration-20261029.md).
+
 ## Native scrolling and compact inspector — COD-196
 
 Camper Van UI no longer requires NeatUI_Framework. Leave NeatUI installed/enabled

@@ -1,0 +1,84 @@
+    /* Opt-in prototype. Physics, seats and balance require native acceptance.
+       The Van template supplies native keys, engine, brakes and maintenance. */
+    vehicle CVUIVWT2
+    {
+        template! = CVUIT2VanBase,
+        template = Door/part/DoorMiddleRight,
+        forcedColor = 0 0 1,
+        model { file = CVUIT2_Body, scale = 1.0, offset = 0.0 0.0 0.0, }
+        skin { texture = Vehicles/CVUIT2, }
+        textureMask = Vehicles/CVUIT2_Mask,
+        textureLights = Vehicles/CVUIT2_Lights,
+        textureDamage1Overlay = Vehicles/CVUIT2_Clear,
+        textureDamage2Overlay = Vehicles/CVUIT2_Clear,
+        textureDamage1Shell = Vehicles/CVUIT2_Damage1,
+        textureDamage2Shell = Vehicles/CVUIT2_Damage2,
+        textureRust = Vehicles/CVUIT2_Rust,
+        extents = 1.85 1.50 4.40,
+        physicsChassisShape = 1.85 1.50 4.40,
+        centerOfMassOffset = 0.0 0.75 0.0,
+        shadowExtents = 1.85 4.40,
+        shadowOffset = 0.0 0.0,
+        mass = 1100,
+        engineForce = 2800,
+        maxSpeed = 75,
+        suspensionStiffness = 40,
+        suspensionRestLength = 0.18,
+        seats = 3,
+        area Engine { xywh = 0.0 -2.55 1.0 0.65, }
+        area TruckBed { xywh = 0.0 -2.55 1.0 0.65, }
+        area SeatFrontLeft { xywh = 1.25 1.30 0.65 0.75, }
+        area SeatFrontRight { xywh = -1.25 1.30 0.65 0.75, }
+        area SeatRearRight { xywh = -1.30 -0.05 0.70 1.00, }
+        area GasTank { xywh = 1.25 -1.0 0.65 0.65, }
+        area TireFrontLeft { xywh = 1.25 1.13432419 0.65 0.70, }
+        area TireFrontRight { xywh = -1.25 1.13432419 0.65 0.70, }
+        area TireRearLeft { xywh = 1.25 -1.23986065 0.65 0.70, }
+        area TireRearRight { xywh = -1.25 -1.23986089 0.65 0.70, }
+        passenger FrontLeft
+        {
+            showPassenger = true,
+            door2 = DoorMiddleRight,
+            position inside { offset = 0.43 0.38 1.35, rotate = 0.0 0.0 0.0, }
+            position outside { offset = 1.25 -0.34 1.30, rotate = 0.0 0.0 0.0, area = SeatFrontLeft, }
+            position outside2 { offset = -1.30 -0.34 -0.05, rotate = 0.0 90.0 0.0, area = SeatRearRight, }
+        }
+        passenger FrontRight
+        {
+            showPassenger = true,
+            door2 = DoorMiddleRight,
+            position inside { offset = -0.43 0.38 1.35, rotate = 0.0 0.0 0.0, }
+            position outside { offset = -1.25 -0.34 1.30, rotate = 0.0 0.0 0.0, area = SeatFrontRight, }
+            position outside2 { offset = -1.30 -0.34 -0.05, rotate = 0.0 90.0 0.0, area = SeatRearRight, }
+        }
+        passenger CVUICamperRear
+        {
+            door = DoorMiddleRight,
+            area = SeatRearRight,
+            hasRoof = true,
+            showPassenger = false,
+            position inside { offset = 0.0 0.30 -0.45, rotate = 0.0 0.0 0.0, }
+            position outside { offset = -1.30 -0.34 -0.05, rotate = 0.0 90.0 0.0, area = SeatRearRight, }
+            anim enter { anim = Climb_WindowA, rate = 0.33, }
+            anim idle { anim = Idle, rate = 1.0, }
+            anim exit { anim = Climb_WindowB, rate = 0.23, }
+            anim openDoor { anim = WindowOpenSuccess, rate = 0.3, }
+            anim closeDoor { anim = Attack_Shove, rate = 0.3, }
+        }
+        part CVUICamperPlace
+        {
+            category = nodisplay,
+            area = SeatRearRight,
+            itemType = CamperVanUI.CamperSpace,
+            container { capacity = 0, seat = CVUICamperRear, test = CamperVanUIRear.noStorage, }
+            lua { create = CamperVanUIRear.createPlace, init = CamperVanUIRear.initPlace, }
+        }
+        part TruckBed { container { capacity = 160, test = Vehicles.ContainerAccess.TruckBedOpenInside, } }
+        part DoorMiddleRight
+        {
+            area = SeatRearRight,
+            table uninstall { requireUninstalled = CVUIT2WindowMiddleRight, }
+        }
+        part DoorRear { table uninstall { requireUninstalled = WindshieldRear, } }
+        attachment trailer { offset = 0.0 -0.25 -2.28, rotate = 0.0 0.0 0.0, zoffset = -1.0, }
+        attachment trailerfront { offset = 0.0 -0.25 2.28, rotate = 0.0 0.0 0.0, zoffset = 1.0, }

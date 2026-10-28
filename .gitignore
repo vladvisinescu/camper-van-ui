@@ -1,2 +1,4 @@
 .DS_Store
 *.luac
+.local/
+__pycache__/

@@ -1,5 +1,21 @@
 # AGENTS.md
 
+## VW T2 coding handoff pickup — 2026-10-29
+
+The user directed this chat to the coding handoff in “Find Free Models for the
+Mod.” The receiving offline integration is staged as the separate opt-in mod
+`previews/VWT2` (`CamperVanUI_T2Preview`, `Base.CVUIVWT2`), requiring the main
+CamperVanUI mod. It is outside the normal deployment payload; do not fold it
+into common/ or 42/, enable it, deploy it or launch a game based on this record.
+It is an experimental exterior-only drivable definition with native leaves,
+eight independent panes and a 55-bone awning within the stock shader's 60-bone
+budget. The high-detail master and READY file remain unchanged. Host/file checks
+pass; native appearance, driving, entry/exit, save/reload, controller, performance
+and MP acceptance remain open. See docs/vw-t2-integration-20261029.md and the
+preview README. Current Deck testing and other sessions must remain undisturbed;
+native fixture preparation/runtime and Deck delivery need separate authorization.
+Unrelated parked integrations and cross-chat notification restrictions persist.
+
 ## NeatUI removal and inspector cleanup — 2026-10-29
 
 The user authorized COD-196 coding, reuse of suitable ZomBoy helpers, and tighter

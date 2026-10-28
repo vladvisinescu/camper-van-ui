@@ -1,0 +1,35 @@
+{
+  "archive": "/Users/visinescu/Downloads/volkswagen-t2-campervan.zip",
+  "archive_sha256": "6384afc6f1a0a34da4bcb319efc940499317e10b183432212150bbbf7b8577b8",
+  "files": [
+    {
+      "path": "source/VWvan.fbx",
+      "bytes": 2513888,
+      "sha256": "41b5fab5a8b2407d40b0b9a9b0c51e63feed3449df8cdae1dea2e845c9a3d6b0"
+    },
+    {
+      "path": "textures/VWvan_N2.tga.png",
+      "bytes": 3957324,
+      "sha256": "0c4a7a70897691907d22492aa8fb976b49d03783365ccb4b49efd10d31baa081"
+    },
+    {
+      "path": "textures/VWvan_M2.tga.png",
+      "bytes": 3566499,
+      "sha256": "f886a38db3f1f7ebe99438719dbb506bf08bd2e905858746261ec410af9e3b38"
+    },
+    {
+      "path": "textures/VWvan_D.tga.png",
+      "bytes": 3997230,
+      "sha256": "8b305dc24f08d996e9652b3bff66b634da21094fec40ded2922a73aca6a0f6b6"
+    },
+    {
+      "path": "textures/VWvan_R2.tga.png",
+      "bytes": 3539812,
+      "sha256": "f47e2864314cfb69b804728addd42601aee4f6ef705ece402a38bd5b7e5666fd"
+    }
+  ],
+  "source_url": "https://sketchfab.com/3d-models/volkswagen-t2-campervan-96ec638bcdbd44a08be3197d9dece5d5",
+  "creator": "TheoClarke",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "scope": "Offline source inspection. Original archive unchanged."
+}
