@@ -1,0 +1,1 @@
+check-native-scroll: passed (installed ISUI lifecycle, clamping, resize, tall-row reading, refresh, capture and stencil calls; Java simulated)

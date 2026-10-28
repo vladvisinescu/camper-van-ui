@@ -1,7 +1,6 @@
 name=Camper Van UI
 id=CamperVanUI
-description=Camper facilities for the covered K20, GMC G-Series vans and KI5 Campers: beds, microwave, generator, camper batteries, solar, welded water tank and rain collection. Equipment reserves cargo space. Requires NeatUI; vehicle packs are optional.
-require=\NeatUI_Framework
+description=Camper facilities for the covered K20, GMC G-Series vans and KI5 Campers: beds, microwave, generator, camper batteries, solar, welded water tank and rain collection. Equipment reserves cargo space. Uses native ISUI; vehicle packs are optional.
 versionMin=42.20.0
 modversion=0.3.0-dev
 

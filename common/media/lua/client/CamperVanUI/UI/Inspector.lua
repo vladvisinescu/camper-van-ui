@@ -8,9 +8,14 @@ local M={}
 local definitions={}
 for _,d in ipairs(Definitions.modules) do definitions[d.key]=d end
 local function state(s,key) return s.equipment[key] or {} end
+local function statusTone(st)
+    if st.unconfigured or (st.installed and (st.condition or 0)<=0) then return "warning" end
+    return st.installed and "status" or "muted"
+end
 local function row(s,key)
     local d=definitions[key]
-    return {key=key,target=key,title=d.name,detail=Scene.status(state(s,key)),compact=true}
+    local st=state(s,key)
+    return {key=key,target=key,title=d.name,detail=Scene.status(st),statusTone=statusTone(st),compact=true,inline=true}
 end
 function M.build(s,player,vehicle,view)
     view=view or "overview"
@@ -31,12 +36,17 @@ function M.build(s,player,vehicle,view)
         if reason then reasons[reason]=true end
     end
     if view=="overview" then
-        m.rows={row(s,"bed"),{title="Power",target="group:Power",compact=true,
+        m.rows={row(s,"bed"),{title="Power",target="group:Power",compact=true,inline=true,
+            statusTone=s.source and s.source~="No power" and "status" or "muted",
             detail=s.source or "No power"},
-            {title="Water",target="group:Water",compact=true,detail=s.water and
+            {title="Water",target="group:Water",compact=true,inline=true,
+                statusTone=s.water and (s.water.clean and "status" or "warning") or "muted",detail=s.water and
                 string.format("%.1f / %.0f L. %s",s.water.amount,s.water.capacity,s.water.clean and "Clean" or "Tainted") or "No tank installed"},
-            {title="Cooking",target="microwave",compact=true,detail=Scene.status(state(s,"microwave"))}}
-        m.rows[1].detail=Actions.sleepReason(player,vehicle) or "Ready to sleep"
+            {title="Cooking",target="microwave",compact=true,inline=true,
+                statusTone=statusTone(state(s,"microwave")),detail=Scene.status(state(s,"microwave"))}}
+        local sleepReason=Actions.sleepReason(player,vehicle)
+        m.rows[1].detail=sleepReason or "Ready to sleep"
+        m.rows[1].statusTone=sleepReason and "warning" or "status"
         if s.inside then add("bed","sleep","Sleep") end
     elseif view=="equipment" or view:sub(1,6)=="group:" then
         local section=view:sub(7)
@@ -93,13 +103,13 @@ function M.build(s,player,vehicle,view)
                 add(key,s.rainEnabled and "disable" or "enable",s.rainEnabled and "Disable rain collection" or "Enable rain collection")
             end
         end
-        m.rows[1]={key=key,title=d.name,detailLines=lines,compact=true}
+        m.rows[1]={key=key,title=d.name,detailLines=lines,statusTone=statusTone(st),compact=true}
     end
     -- Disabled buttons are accompanied by readable reasons, not tooltip-only state.
     local blocked={}
     for reason in pairs(reasons) do blocked[#blocked+1]=reason end
     table.sort(blocked)
-    if #blocked>0 then m.rows[#m.rows+1]={title="Action requirements",detailLines=blocked,compact=true} end
+    if #blocked>0 then m.rows[#m.rows+1]={title="Action requirements",detailLines=blocked,tone="warning",compact=true} end
     return m
 end
 return M

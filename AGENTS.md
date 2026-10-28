@@ -1,5 +1,21 @@
 # AGENTS.md
 
+## NeatUI removal and inspector cleanup — 2026-10-29
+
+The user authorized COD-196 coding, reuse of suitable ZomBoy helpers, and tighter
+right-inspector typography, colors and spacing. The source now uses vanilla ISUI
+child scrolling and a small owned scrollbar; NeatUI is no longer a dependency.
+Keep NeatUI installed/enabled for other mods. Locally adapted ZomBoy text fitting
+and state-based button styling do not introduce a ZomBoy runtime dependency.
+
+Host checks and offline previews are separate from native acceptance. This pass
+must not disturb the user's current Deck testing session: defer runtime fixture
+preparation, game control, mod-list changes and deployment until separately
+coordinated/authorized. Fresh isolated boots without NeatUI and with it enabled,
+then physical controller/Deck acceptance, remain pending for this replacement.
+See docs/neatui-removal-20261029.md. Unrelated parked API/integration work and
+cross-chat notification restrictions remain in effect.
+
 ## Steam Deck re-enabled — 2026-10-28
 
 The user explicitly requested: “Sync it to the deck, enable it globally and on
@@ -91,7 +107,7 @@ decision are permitted and do not resume development or deployment.
 
 Camper Van UI is the temporary name of a Project Zomboid Build 42 mod that
 turns supported vehicles into configurable mobile living facilities, managed
-through NeatUI_Framework.
+through a Camper-owned interface built on vanilla ISUI.
 
 The player remains in the actual world vehicle. Do not add interior maps,
 teleportation, or separate interior cells.
@@ -106,14 +122,14 @@ The 0.3 development preview supports the covered K20, both GMC G-Series
 variants and all six KI5 Campers! profiles. Facilities include bed, microwave,
 generator/refuelling, two camper batteries, optional mod-sourced solar charging, a crafted native-fluid
 water tank, washing and fixed roof rain collection. No dependencies on Arcadia
-or VFluid: these are read-only references. Only NeatUI is required; vehicle packs
+or VFluid: these are read-only references. No UI framework is required; supported vehicle packs
 are optional. Host tests pass; K20 single-player rain checks have passed in PZ
 Testing. Other native checks and multiplayer remain pending; see the recorded scope.
 See README.md for provisional balance and docs/validation-0.3.md for the checklist.
 
 Prioritize:
 
-1. A small, working integration with the vehicle radial menu and NeatUI.
+1. A small, working integration with the vehicle radial menu and native ISUI.
 2. Correct installation, cargo accounting, and per-vehicle persistence.
 3. Server-validated gameplay and save compatibility.
 4. Clear equipment status and actionable explanations.
@@ -205,9 +221,9 @@ through the Water panel. Do not add collector models, sprites or deploy/stow act
 
 ## UI Direction
 
-Use NeatUI_Framework as a dependency and build the camper interface from its
-available components and styling. Inspect the installed framework before using
-an API; do not invent components or copy the framework into this mod.
+Use vanilla ISUI with small Camper-owned presentation components. Preserve the
+approved diorama and inspector. Verify native APIs against the installed game;
+do not add a UI framework or runtime dependency on ZomBoy.
 
 The UI should make the following obvious:
 
@@ -264,7 +280,7 @@ condition and relevant metadata through supported inventory operations.
 
 ## Compatibility and Dependencies
 
-NeatUI_Framework is the intended UI dependency. The initial test vehicle comes
+No UI framework dependency is required. The initial test vehicle comes
 from 76chevyKseriesExpanded, which depends on 76chevyKseries and damnlib in the
 inspected installation. Verify metadata when scaffolding the mod.
 
@@ -319,7 +335,7 @@ payloads for testing. Do not modify the normal Mac game or gameplay saves.
 ## Implementation Milestones
 
 1. First playable slice: mod metadata, verified vehicle profile, V-menu toggle,
-   NeatUI panel, and real vehicle information with clear missing-module states.
+   native ISUI panel, and real vehicle information with clear missing-module states.
 2. Installation loop: one real module, outside timed actions, capacity changes,
    server validation, and per-vehicle save/reload.
 3. Power: storage, generation, consumption, condition, and repair.

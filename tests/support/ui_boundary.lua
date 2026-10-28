@@ -1,17 +1,23 @@
--- Offline ISUI/NeatUI boundary. Executes real camper layout/controllers, not the game renderer.
+-- Offline native ISUI boundary. Executes real camper layout/controllers, not the game renderer.
 local H={width=1280,height=800,commands={},requests={},clock=1000}
 package.path='common/media/lua/shared/?.lua;common/media/lua/client/?.lua;'..package.path
 local P={}
 function P:derive() local c={};c.__index=c;return setmetatable(c,{__index=self}) end
 function P:new(x,y,w,h) return setmetatable({x=x,y=y,width=w,height=h,children={},visible=true},{__index=self}) end
-function P:initialise()
-    if not self.created then self.created=true;self:createChildren() end
+function P:initialise() end
+function P:instantiate()
+    if self.javaObject then return end
+    self.javaObject={setConsumeMouseEvents=function(_,v) self.consume=v end,
+        setIgnoreLossControl=function(_,v) self.ignore=v end}
+    self:createChildren()
 end
 function P:createChildren() end
-function P:addChild(c) self.children[#self.children+1]=c;c.parent=self end
+function P:addChild(c)
+    self:instantiate();c:instantiate()
+    self.children[#self.children+1]=c;c.parent=self
+end
 function P:addToUIManager()
-    self:initialise();self.visible=true
-    self.javaObject={setConsumeMouseEvents=function(_,v) self.consume=v end,setIgnoreLossControl=function(_,v) self.ignore=v end}
+    self:instantiate();self.visible=true
 end
 function P:removeFromUIManager() self.removed=true end
 function P:setVisible(v) self.visible=v end
@@ -22,8 +28,26 @@ function P:setHeight(v) self.height=v end
 function P:setWantKeyEvents() end
 function P:setRenderThisPlayerOnly(v) self.renderPlayer=v end
 function P:update() end
+function P:onResize() end
 function P:getAbsoluteX() return self.x+(self.parent and self.parent:getAbsoluteX() or 0) end
-function P:getAbsoluteY() return self.y+(self.parent and self.parent:getAbsoluteY() or 0) end
+function P:getAbsoluteY()
+    local parent=self.parent
+    local scroll=parent and parent.scrollChildren and self.scrollWithParent~=false and parent:getYScroll() or 0
+    return self.y+(parent and parent:getAbsoluteY() or 0)+scroll
+end
+function P:setCapture(v) self.captured=v end
+function P:getIsCaptured() return self.captured or false end
+function P:setScrollChildren(v) if self.javaObject then self.scrollChildren=v end end
+function P:setScrollWithParent(v) if self.javaObject then self.scrollWithParent=v end end
+function P:getScrollHeight() return self.javaObject and self.scrollHeight or 0 end
+function P:setScrollHeight(v)
+    if not self.javaObject then return end
+    self.scrollHeight=v;self:setYScroll(self:getYScroll())
+end
+function P:getYScroll() return self.scroll or 0 end
+function P:setYScroll(v)
+    if self.javaObject then self.scroll=math.max(math.min(0,self.height-self:getScrollHeight()),math.min(0,v)) end
+end
 function P:getMouseX() return self.mouseX or 0 end
 function P:getMouseY() return self.mouseY or 0 end
 local function record(self,op,data)
@@ -36,8 +60,8 @@ function P:drawLine(texture,x,y,x2,y2,thickness,a,r,g,b)
     assert(texture==nil and thickness==1)
     record(self,'line',{x=x,y=y,x2=x2,y2=y2,a=a,r=r,g=g,b=b})
 end
-function P:drawText(text,x,y,r,g,b,a) record(self,'text',{text=tostring(text),x=x,y=y,a=a,r=r,g=g,b=b}) end
-function P:drawTextRight(text,x,y,r,g,b,a) self:drawText(text,x-#tostring(text)*7,y,r,g,b,a) end
+function P:drawText(text,x,y,r,g,b,a,font) record(self,'text',{text=tostring(text),x=x,y=y,a=a,r=r,g=g,b=b,font=font}) end
+function P:drawTextRight(text,x,y,r,g,b,a,font) self:drawText(text,x-#tostring(text)*7,y,r,g,b,a,font) end
 function P:drawTextureScaled(path,x,y,w,h,a,r,g,b) record(self,'image',{path=path,x=x,y=y,w=w,h=h,a=a,r=r,g=g,b=b}) end
 function P:drawTextureAllPoint(path,x,y,x2,y2,x3,y3,x4,y4,r,g,b,a)
     local ox,oy=self:getAbsoluteX(),self:getAbsoluteY()
@@ -50,10 +74,16 @@ local function intersect(a,b)
     return {l,t,math.max(l,math.min(a[3],b[3])),math.max(t,math.min(a[4],b[4]))}
 end
 function P:setStencilRect(x,y,w,h)
-    self.oldClip=H.clip
+    H.stencils[#H.stencils+1]={owner=self,clip=H.clip}
     H.clip=intersect(H.clip,{self:getAbsoluteX()+x,self:getAbsoluteY()+y,self:getAbsoluteX()+x+w,self:getAbsoluteY()+y+h})
 end
-function P:clearStencilRect() H.clip=self.oldClip end
+function P:clearStencilRect()
+    local top=assert(table.remove(H.stencils),'unbalanced clearStencilRect')
+    assert(top.owner==self,'stencil ownership mismatch')
+    H.clip=top.clip
+end
+H.stencils={}
+H.Panel=P
 ISPanel=P;ISPanelJoypad=P
 ISButton=P:derive()
 function ISButton:new(x,y,w,h,title,target,callback)
@@ -70,16 +100,7 @@ function ISButton:prerender()
     local brightness=self.enable and 1 or .45
     self:drawText(self.title or '',math.max(5,(self.width-#(self.title or '')*7)/2),7,t.r*brightness,t.g*brightness,t.b*brightness,1)
 end
-NIScrollView=P:derive()
-function NIScrollView:createChildren() end
-function NIScrollView:addScrollChild(c) self:addChild(c) end
-function NIScrollView:setScrollHeight(v) self.scrollHeight=v end
-function NIScrollView:getScrollHeight() return self.scrollHeight or 0 end
-function NIScrollView:updateScroll() end
-function NIScrollView:resetScroll() self:setYScroll(0) end
-function NIScrollView:getYScroll() return self.scroll or 0 end
-function NIScrollView:setYScroll(v) self.scroll=v;if self.canvas then self.canvas.y=v end end
-for _,name in ipairs({'ISUI/ISPanel','ISUI/ISPanelJoypad','ISUI/ISButton','neatui_framework/scrollview/niscrollbar','neatui_framework/scrollview/niscrollview'}) do package.loaded[name]=true end
+for _,name in ipairs({'ISUI/ISPanel','ISUI/ISPanelJoypad','ISUI/ISButton'}) do package.loaded[name]=true end
 UIFont={Small=1,Medium=2,Code=3}
 getTextManager=function() return {getFontHeight=function() return 16 end,MeasureStringX=function(_,_,t) return #t*7 end} end
 getTexture=function(path) return path end
@@ -126,11 +147,11 @@ function H.render(root)
     H.commands={};H.clip={0,0,H.width,H.height}
     local function visit(p)
         if p.visible==false or p.removed then return end
-        local old=H.clip
-        if p.canvas then H.clip=intersect(H.clip,{p:getAbsoluteX(),p:getAbsoluteY(),p:getAbsoluteX()+p.width,p:getAbsoluteY()+p.height}) end
+        local depth=#H.stencils
         if p.prerender then p:prerender() end
         for _,c in ipairs(p.children or {}) do visit(c) end
-        H.clip=old
+        if p.render then p:render() end
+        assert(#H.stencils==depth,'element leaked a stencil')
     end
     visit(root);return H.commands
 end

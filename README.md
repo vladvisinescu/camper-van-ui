@@ -1,9 +1,27 @@
 # Camper Van UI
 
-Development preview for Project Zomboid 42.20, using NeatUI_Framework. Living
+Development preview for Project Zomboid 42.20, using native ISUI. Living
 facilities remain on the actual world vehicle: no interior map or teleportation.
-Only NeatUI is required. Install whichever supported vehicle packs you want;
+No UI framework is required. Install whichever supported vehicle packs you want;
 Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
+
+## Native scrolling and compact inspector — COD-196
+
+Camper Van UI no longer requires NeatUI_Framework. Leave NeatUI installed/enabled
+for any other mods that use it. The inspector uses native ISUI scrolling and an
+owned narrow scrollbar; wheel, drag and keyboard/controller row navigation share
+the same offset. Long rows remain readable in bounded steps, with a fixed action
+dock below them. Wheel scrolling is immediate rather than animated.
+
+The right list uses semibold headings, regular mono details, inline summary
+statuses where they fit, and tighter padding/leading. Ready states, missing
+modules and action requirements have consistent green/muted/amber roles, with
+explicit text retained. All eight equipment summaries fit at 1280x800.
+
+Host regressions and offline previews pass; fresh native boots without NeatUI,
+coexistence with it enabled, physical controller and Deck acceptance are pending.
+The current Deck build/settings are untouched. See
+[implementation and acceptance notes](docs/neatui-removal-20261029.md).
 
 ## Diorama UI — COD-183 / COD-194
 

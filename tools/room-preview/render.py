@@ -3,7 +3,7 @@
 
 Raw generated PNG sources are read unmodified. This renders the application's
 sprite composition, primitive drawing and clip rectangles through Pillow.
-ISUI/NeatUI and game state are simulated by tests/support/ui_boundary.lua;
+Native ISUI and game state are simulated by tests/support/ui_boundary.lua;
 fonts/filtering are approximations and require native review.
 """
 import argparse
@@ -17,7 +17,12 @@ MODES=('home','missing','outside','installed','running','equipment','empty','nar
        'compact-details','compact-scrolled')
 
 
-def font():
+def font(style=None):
+    # UIFont.Small is the game's semibold UI face; Code is regular mono.
+    if style==1:
+        for name in ('/System/Library/Fonts/Supplemental/Arial Bold.ttf',
+                     '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'):
+            if Path(name).exists():return ImageFont.truetype(name,12)
     for name in ('/System/Library/Fonts/Menlo.ttc','/System/Library/Fonts/Supplemental/Courier New.ttf',
                  '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'):
         if Path(name).exists():return ImageFont.truetype(name,12)
@@ -37,7 +42,7 @@ def render(mode,destination):
         x,y=c['ox']+c['x']-l,c['oy']+c['y']-t
         rgba=tuple(round(max(0,min(1,c.get(k,1)))*255) for k in ('r','g','b','a'))
         op=c['op']
-        if op=='text':draw.text((x,y),c['text'],font=font(),fill=rgba)
+        if op=='text':draw.text((x,y),c['text'],font=font(c.get('font')),fill=rgba)
         elif op=='line':draw.line((x,y,c['ox']+c['x2']-l,c['oy']+c['y2']-t),fill=rgba,width=1)
         elif op=='image':
             texture=Image.open(ROOT/'common'/c['path']).convert('RGBA')

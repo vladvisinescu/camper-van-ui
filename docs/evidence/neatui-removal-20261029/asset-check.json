@@ -1,0 +1,30 @@
+{
+  "assets": {
+    "bed-asleep": {
+      "sha256": "8adc073a61160e5f4543207300162b93f136d29365471d359ba809b0e9af1c5c",
+      "bytes": 469052
+    },
+    "bed-awake": {
+      "sha256": "3f1849823bd3db3f095f3160868ea5e7eeaf25aeda16e79926eef9c960b0da3f",
+      "bytes": 482301
+    },
+    "generator-controls": {
+      "sha256": "edffe3bfe7c673e7c267a3aa9f453033c09827650efd40cae9015a1539846fea",
+      "bytes": 959297
+    },
+    "microwave": {
+      "sha256": "8a9fec62cc129b774168587aa8789f922d2adf7e38e995fede5d1f4e8abb5d42",
+      "bytes": 738631
+    },
+    "shell": {
+      "sha256": "20bdc2e6cd963a5c7c1dc31fcf711392b8e5426fff67d5729a4f99b3a9ffc4cd",
+      "bytes": 1725476
+    },
+    "water-dispenser": {
+      "sha256": "a3615291cae1446b80fbf822f55bb56e9ab918b3afcc1595dc49b60f1c5388ab",
+      "bytes": 452433
+    }
+  },
+  "totalBytes": 4827190,
+  "passed": true
+}

@@ -4,6 +4,15 @@ Host checks are automated; the checklist below tracks real game checks.
 The isolated Mac PZ Testing installation is a B42.21.0 snapshot.
 Use a backup/test save. No native runtime validation is claimed by host tests.
 
+## COD-196 dependency-removal acceptance — pending
+
+The 2026-10-29 source no longer depends on NeatUI; older results below describe
+previous payloads. Host/installed-Lua checks and offline previews do not establish
+native acceptance of the replacement. Use separately authorized fresh private
+fixtures for NeatUI absent and NeatUI present/coexistence. Leave all existing
+shared/global/save lists and other mods unchanged. See
+[the current checklist](neatui-removal-20261029.md).
+
 ## Rain runtime results — 2026-10-18
 
 Tested in the isolated B42.21.0 installation, in a backed-up copy of its latest
@@ -138,7 +147,8 @@ changing any enabled-mod list; the user controls Deck enablement.
 
 ### Checklist
 
-1. Restart PZ. Enable NeatUI and Camper Van UI. Test each vehicle pack separately,
+1. Restart an authorized isolated PZ fixture with Camper Van UI and its vehicle
+   dependencies enabled. Test both NeatUI-absent and coexistence loads, then each vehicle pack separately,
    including GMC/Campers! without the Chevrolet pack. Check startup logs for script
    load errors and confirm no unsupported vehicles spawn from compatibility data.
 2. Check normal driving in both GMC variants and K20. Existing front seats keep

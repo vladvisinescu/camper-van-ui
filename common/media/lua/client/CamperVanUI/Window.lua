@@ -169,9 +169,7 @@ function Window:cycleAction()
     else self.focusArea=self.roomPanel and "room" or "rows" end
 end
 function Window:scroll(delta)
-    self.body.smoothScrollY,self.body.smoothScrollTargetY=nil,nil
-    local minimum=math.min(0,self.body.height-self.body:getScrollHeight())
-    self.body:setYScroll(math.max(minimum,math.min(0,self.body:getYScroll()+delta)))
+    self.body:setYScroll(self.body:getYScroll()+delta)
 end
 function Window:isKeyConsumed(k)
     return k==Keyboard.KEY_ESCAPE or k==Keyboard.KEY_LEFT or k==Keyboard.KEY_RIGHT or k==Keyboard.KEY_UP
@@ -199,6 +197,7 @@ function Window:onJoypadDirRight() self.focusArea="rows" end
 function Window:onJoypadDirUp() self:cycleTile(-1) end
 function Window:onJoypadDirDown() self:cycleTile(1) end
 function Window:close()
+    if self.body then self.body:cancelPointer() end
     self:setVisible(false);self:removeFromUIManager()
     if self.joyfocus then setJoypadFocus(self.playerNum,nil) end
     if Window.instances[self.playerNum]==self then Window.instances[self.playerNum]=nil end

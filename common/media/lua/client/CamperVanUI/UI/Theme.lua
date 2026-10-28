@@ -1,12 +1,26 @@
 -- Camper-owned presentation constants; no ZomBoy runtime dependency.
 local T={green={.48,.82,.47},dim={.27,.48,.28},amber={.85,.55,.24},font=UIFont.Code or UIFont.Small}
+-- Small uses the game's semibold UI face; Code retains regular mono details.
+T.inspectorTitleFont=UIFont.Small
+T.inspector={title={.64,.84,.59},text={.50,.67,.48},muted={.44,.56,.41},
+    status={.57,.77,.51},warning={.84,.69,.39},rule={.18,.29,.18}}
 function T.fit(value,width)
-    value=tostring(value or "")
-    if getTextManager():MeasureStringX(T.font,value)<=width then return value end
-    while #value>0 and getTextManager():MeasureStringX(T.font,value.."...")>width do value=value:sub(1,-2) end
-    return #value>0 and value.."..." or ""
+    -- Adapted from ZomBoy_TerminalWindow.fitTextToWidth; locally owned copy.
+    local text=tostring(value or "")
+    local manager=getTextManager()
+    if manager:MeasureStringX(T.font,text)<=width then return text end
+    local suffix="..."
+    for maximum=#text-1,1,-1 do
+        local candidate=text:sub(1,maximum)..suffix
+        if manager:MeasureStringX(T.font,candidate)<=width then return candidate end
+    end
+    return manager:MeasureStringX(T.font,suffix)<=width and suffix or ""
 end
 function T.button(button,primary)
+    -- ZomBoy's setTabAppearance pattern: restyle only when appearance changes.
+    primary=primary==true
+    if button.camperPrimary==primary then return end
+    button.camperPrimary=primary
     button.font=T.font
     button.backgroundColor=primary and {r=.19,g=.13,b=.055,a=1} or {r=.06,g=.12,b=.07,a=1}
     button.backgroundColorMouseOver={r=.14,g=.27,b=.15,a=1}

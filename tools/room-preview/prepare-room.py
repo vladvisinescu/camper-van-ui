@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Prepare a fresh, private native fixture. Does not launch or edit shared data."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
 import plistlib
+import re
 import shutil
 import subprocess
 
 ROOT=Path(__file__).resolve().parents[2]
 TEST=Path('/Users/visinescu/Applications/PZ Testing')
-RUN=TEST/'Sessions/CamperVanUIRoom_20261028'
-WORLD='CVUIRoom_20261028_Run1'
 
 
 def clone(src,dst):
@@ -18,6 +18,20 @@ def clone(src,dst):
 
 
 if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--session',required=True,help='Unique session label; existing fixtures are never overwritten')
+    parser.add_argument('--neatui',required=True,choices=('absent','present'),
+                        help='Omit NeatUI entirely from this private fixture, or enable it for coexistence')
+    args=parser.parse_args()
+    if not re.fullmatch(r'[A-Za-z0-9_-]+',args.session):
+        parser.error('--session must contain only letters, digits, hyphens or underscores')
+    label=args.session+'_'+args.neatui
+    RUN=TEST/'Sessions'/('CamperVanUI_'+label)
+    WORLD='CVUI_'+label
+    helper_source=(ROOT/'tests/native/room_runtime.lua').read_text()
+    old_world='"CVUIRoom_20261028_Run1"'
+    assert helper_source.count(old_world)==1, 'Inspect the helper world guard before preparing a fixture'
+    helper_source=helper_source.replace(old_world,json.dumps(WORLD))
     assert not RUN.exists(), 'Existing session must be inspected, not overwritten'
     RUN.mkdir()
     app=RUN/'PZ Camper Room.app'
@@ -34,17 +48,20 @@ if __name__=='__main__':
     for p in save.rglob('*'):
         if p.is_file():manifest[str(p)]=hashlib.sha256(p.read_bytes()).hexdigest()
     mods=user/'mods';mods.mkdir()
-    for name in ('Workshop_3508537032_NeatUI_Framework','Workshop_3171167894_damnlib',
-                 'Workshop_3161951724_76chevyKseries','Workshop_3161951724_76chevyKseriesExpanded'):
+    workshop=['Workshop_3171167894_damnlib',
+                 'Workshop_3161951724_76chevyKseries','Workshop_3161951724_76chevyKseriesExpanded']
+    if args.neatui=='present':workshop.append('Workshop_3508537032_NeatUI_Framework')
+    for name in workshop:
         clone(source/'mods'/name,mods/name)
     for payload in ('common','42'):
         target=mods/'CamperVanUI'/payload
         target.parent.mkdir(exist_ok=True)
         shutil.copytree(ROOT/payload,target)
     helper=mods/'CamperVanUI/common/media/lua/client/ZZ_CVUIRoomNative.lua'
-    shutil.copy2(ROOT/'tests/native/room_runtime.lua',helper)
-    modtext='VERSION = 1,\n\nmods\n{\n'+''.join('    mod = '+m+',\n' for m in
-        ('NeatUI_Framework','damnlib','76chevyKseries','76chevyKseriesExpanded','CamperVanUI'))+'}\n\nmaps\n{\n}\n'
+    helper.write_text(helper_source)
+    enabled=['damnlib','76chevyKseries','76chevyKseriesExpanded','CamperVanUI']
+    if args.neatui=='present':enabled.insert(0,'NeatUI_Framework')
+    modtext='VERSION = 1,\n\nmods\n{\n'+''.join('    mod = '+m+',\n' for m in enabled)+'}\n\nmaps\n{\n}\n'
     (mods/'default.txt').write_text(modtext)
     (saves/WORLD/'mods.txt').write_text(modtext)
     options=(source/'options.ini').read_text()
@@ -58,8 +75,8 @@ if __name__=='__main__':
     (user/'latestSave.ini').write_text(WORLD+'\nSandbox\n')
     (user/'Lua').mkdir()
     p=app/'Contents/Info.plist';info=plistlib.loads(p.read_bytes())
-    info.update(CFBundleIdentifier='local.pz.camperroom.20261028',CFBundleName='PZ Camper Room',CFBundleDisplayName='PZ Camper Room')
+    info.update(CFBundleIdentifier='local.pz.camperroom.'+label.replace('_','-'),CFBundleName='PZ Camper Room',CFBundleDisplayName='PZ Camper Room')
     info['JVMArguments']=['-debug','-nosteam','-cachedir='+str(user)]
     p.write_bytes(plistlib.dumps(info))
     (RUN/'source-preservation.json').write_text(json.dumps(manifest,indent=2)+'\n')
-    print(json.dumps({'app':str(app),'world':WORLD,'preservedSourceFiles':len(manifest)}))
+    print(json.dumps({'app':str(app),'world':WORLD,'neatui':args.neatui,'preservedSourceFiles':len(manifest)}))
