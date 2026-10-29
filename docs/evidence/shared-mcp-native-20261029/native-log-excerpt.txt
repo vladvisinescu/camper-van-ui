@@ -1,0 +1,14 @@
+LOG  : Mod          f:0> loading CamperVanUI
+LOG  : Mod          f:0> loading PZDevBridge
+LOG  : General      f:0> Loading WorldDictionary:/Users/visinescu/Applications/PZ Testing/Sessions/CamperVanUI_SharedMCP_20261029_Run1_absent/UserData/Saves/Sandbox/PZDevBridge_CamperVanUI/WorldDictionary.bin
+ERROR: Lua          f:0 at Lua(Vanilla).handleMannequinZone    > ERROR: Mannequin zone missing properties in media/maps/Muldraugh, KY/objects.lua coords: 13583, 1299, 0
+LOG  : Lua          f:0> [CVUI Room Native] Fixture prepared with native items; direct rear-seat placement is not entry-path acceptance
+LOG  : Lua          f:0> [CVUI Room Native] window=true view=overview modal=false asleep=false sleepView=nil scene=nil seat=2
+LOG  : Lua          f:766> [CVUI Room Native] window=true view=overview modal=false asleep=false sleepView=nil scene=nil seat=2
+LOG  : General      f:766> Screen resolution changed from 1280x800 to 802x500 fullScreen=false
+LOG  : Lua          f:766> [CVUI Room Native] window=true view=overview modal=false asleep=false sleepView=nil scene=nil seat=2
+LOG  : General      f:766> Screen resolution changed from 802x500 to 641x400 fullScreen=false
+LOG  : Lua          f:766> [CVUI Room Native] window=true view=overview modal=false asleep=false sleepView=nil scene=nil seat=2
+LOG  : General      f:766> Screen resolution changed from 641x400 to 1279x799 fullScreen=false
+LOG  : Lua          f:766> [CVUI Room Native] window=true view=overview modal=false asleep=false sleepView=nil scene=nil seat=2
+LOG  : General      f:1338> GameThread exited.

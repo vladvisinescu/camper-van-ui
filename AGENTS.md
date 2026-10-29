@@ -1,5 +1,25 @@
 # AGENTS.md
 
+## Shared MCP native acceptance — 2026-10-29
+
+The authorized fresh disposable NeatUI-absent fixture passed shared read-only
+MCP continuity through independent production SDK clients: A closed while B
+continued, then C joined the same native boot and broker generation. Native UI
+wheel/track scrolling, scrolled selection and tall-row keyboard reading also
+passed. Source was frozen to a53304e, excluding concurrent menu icons. The game
+saved/quit normally; helper removed, private options restored, and 947 shared
+source files / 15 protected files / 50 production files matched. The persistent
+broker remains running. This pass did not touch Deck or Blender.
+
+See docs/shared-mcp-native-20261029.md. Chat cached-tool refresh, NeatUI-enabled
+coexistence, reliable thumb dragging, gameplay save/reload, physical controller,
+Deck and multiplayer remain pending. SDK success is not chat-tool acceptance.
+The newer user-authorized handoff requests remembered-save startup for future
+cold boots. Its separate start host is not integrated with this shared read-only
+broker; resolve that gap before another cold boot rather than repeating manual
+Continue/Load clicks or taking over a live owner. Cross-chat notifications remain
+revoked; unrelated work remains parked.
+
 ## T2 native smoke test and Deck test delivery — 2026-10-29
 
 The user subsequently authorized the pending native tests and conditional Deck

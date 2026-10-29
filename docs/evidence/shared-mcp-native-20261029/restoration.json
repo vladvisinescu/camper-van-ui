@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "a53304e5b28d77b98ff0a7b70bca3c7bce2dd850",
+  "sharedSourceFilesMatched": 947,
+  "protectedFilesMatched": 15,
+  "productionFilesMatchedAfterHelperRemoval": 50,
+  "nativeHelperRemoved": true,
+  "privateOptionsRestoredToPreparedValues": true,
+  "privateLatestSavePreserved": true,
+  "normalGameThreadExit": true,
+  "sharedBrokerLeftRunning": true,
+  "mcpCalls": {
+    "pz_connection_status": 5,
+    "pz_world_state": 7,
+    "pz_player_state": 6
+  },
+  "noMcpMutationTools": true,
+  "neatuiAbsent": true,
+  "neatuiReferencesInPrivateModLists": false,
+  "nativeDisplaySizes": [
+    "1280x800 to 802x500 fullScreen=false",
+    "802x500 to 641x400 fullScreen=false",
+    "641x400 to 1279x799 fullScreen=false"
+  ],
+  "gameplayPayloadUnmodified": true
+}

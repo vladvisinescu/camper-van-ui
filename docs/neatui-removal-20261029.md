@@ -1,9 +1,12 @@
 # COD-196 — native scrolling and compact inspector
 
 Implemented in source on 2026-10-29, from baseline `f95a24c` / deployed production
-`c69d866`. Host checks and offline preview review are complete. Fresh native,
-physical controller and Steam Deck acceptance of this replacement remain pending.
-The user's current Deck payload, game session and all enabled-mod lists are untouched.
+`c69d866`. Host checks and offline preview review are complete. A subsequent
+[fresh native boot without NeatUI](shared-mcp-native-20261029.md) passed bounded
+scrolling, selection, typography and tall-row reading checks. Coexistence,
+gameplay save/reload, thumb dragging, physical controller and Steam Deck
+acceptance remain pending. This implementation pass left the user's Deck
+untouched; subsequent T2/icon deliveries are recorded separately.
 
 ## Implementation
 
@@ -93,7 +96,7 @@ and filtering are approximations. They are not viewport screenshots or game rend
 
 ![Compact module details and fixed dock](evidence/neatui-removal-20261029/compact-details.png)
 
-## Native acceptance — still required
+## Native acceptance — partial, see dated native report
 
 Only after separate coordination/authorization, use fresh uniquely named private
 fixtures. `prepare-room.py` now requires `--session` and `--neatui absent|present`;
@@ -102,19 +105,24 @@ guard is bound to the selected private world. The absent variant omits NeatUI's
 payload and both private enabled lists; the present variant includes it for
 coexistence. Neither variant edits any existing shared/normal/Deck setting.
 
-- [ ] Fresh isolated boot with NeatUI absent: no missing requires/globals, panel
-  opens through normal vehicle access, all eight modules work.
+- [x] Fresh isolated boot with NeatUI absent: no missing requires/globals,
+  dashboard loads and all eight summaries are reachable. The helper placed the
+  player in the rear seat; normal vehicle access and every module's gameplay
+  remain separate checks.
 - [ ] Separate fresh boot with NeatUI enabled: no collisions or other-mod regressions.
-- [ ] Actual mouse wheel, thumb/track clicks, outside release, clipped row hits
-  and dock separation at 1280x800 and compact dimensions.
-- [ ] Font weight/size, text colors, wrapping and spacing in the actual renderer;
-  native screenshots of the equipment list and a tall-row detail view.
+- [ ] Complete native pointer coverage: wheel, track clicks, scrolled row hits
+  and dock separation passed at compact dimensions; thumb/outside-release
+  dragging remains unverified.
+- [x] Font weight/size, text colors, wrapping and spacing observed in the actual
+  renderer; native equipment and tall-row screenshots saved. Intermediate
+  partial-glyph frames were observed, so complete renderer acceptance is not claimed.
 - [ ] Refresh, action-count changes, focus/selection, Back/close and sleep return;
   save/reload and a small existing-gameplay smoke pass on the copied world.
 - [ ] Physical controller acceptance, separate from host joypad callback coverage.
 - [ ] Coordinated checksum-verified Deck preview sync and physical Deck acceptance;
   preserve all existing enabled-mod lists and keep NeatUI available for other mods.
 
-Multiplayer and broader profile acceptance remain separate existing gates. No
-game was launched, attached, controlled or stopped; no runtime copy or deployment
-was performed; no other chat was notified.
+Multiplayer and broader profile acceptance remain separate existing gates.
+The original implementation pass was offline-only. The subsequent authorized
+native pass is documented separately, including normal save/quit, cleanup and
+preservation checks. Neither pass sent cross-chat notifications.

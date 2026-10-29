@@ -30,8 +30,11 @@ statuses where they fit, and tighter padding/leading. Ready states, missing
 modules and action requirements have consistent green/muted/amber roles, with
 explicit text retained. All eight equipment summaries fit at 1280x800.
 
-Host regressions and offline previews pass; fresh native boots without NeatUI,
-coexistence with it enabled, physical controller and Deck acceptance are pending.
+Host regressions and offline previews pass. A fresh isolated boot without NeatUI
+also passed bounded native UI checks: wheel/track scrolling, scrolled selection,
+compact typography and tall-row keyboard reading. Coexistence with NeatUI,
+thumb dragging, gameplay save/reload, physical controller and Deck acceptance
+remain pending. See the [native report](docs/shared-mcp-native-20261029.md).
 The subsequent T2 delivery synced the current main payload to Deck; settings
 remain unchanged. See
 [implementation and acceptance notes](docs/neatui-removal-20261029.md).

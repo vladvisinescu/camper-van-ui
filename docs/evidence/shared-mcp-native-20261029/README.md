@@ -26,3 +26,24 @@ acceptance or multiplayer compatibility.
 
 The icon delivery pass reviewed and parsed these pending artifacts for the
 user's explicit “push all” request. It did not rerun their native game session.
+
+## Final closure of the originating native pass
+
+The [full native report](../../shared-mcp-native-20261029.md) records the
+successful client audit, native UI observations, normal save/quit and cleanup.
+
+- `native-equipment-restored.png`: actual native equipment view after restoring
+  the window dimensions; all eight summaries visible.
+- `native-compact-scroll.png`: actual compact native inspector after scrolling.
+- `native-tall-row-top.png` and `native-tall-row-bottom.png`: actual selected
+  tall row before/after bounded keyboard reading.
+- `restoration.json`: 947 shared source files, 15 protected files and 50 production
+  payload files matched; helper removed and private options restored.
+- `post-quit-service.json`: same persistent broker generation after game quit;
+  no attached native game, as expected.
+- `native-log-excerpt.txt`: selected loading, helper, resize and normal shutdown
+  evidence; preserves the observed vanilla mannequin-zone warning.
+
+The native pass tested source `a53304e`, excluding concurrent menu icons. It did
+not sync Deck. Thumb dragging, chat cached-tool refresh and broader gameplay
+acceptance are not established by these artifacts.
