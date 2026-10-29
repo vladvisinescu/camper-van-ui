@@ -225,3 +225,18 @@ in this task-owned private installation and matches the canonical common/42
 payloads; no helper is present. Run2 and the original preflight backup are
 retained for follow-up. Normal Mac data and all Deck data were untouched.
 The correction is ready for user visual feedback; Deck sync awaits connectivity.
+
+### Approved correction delivered to Deck — 2026-10-29
+
+After approving the actual Mac screenshots, the user explicitly requested sync.
+The Deck became reachable and the optional T2 deployer completed successfully,
+backing up the existing payload and verifying checksum parity for both common/
+and 42/. The delivered preview/script match approved commit 7875f05; subsequent
+main-mod/shared-MCP work was excluded. All 20 current host specs pass.
+
+The corrected atlas, inset floor and black cabin shell are now delivered.
+The optional preview remains absent from the global enabled list; all enabled
+lists, saves and latest-save selection were preserved. No helper, new fixture
+or game launch was delivered. This is checksum delivery, not Deck runtime
+acceptance. The previously paused automatic follow-up remains paused.
+See [delivery log](evidence/vw-t2-retest-20261029/deck-sync.log).
