@@ -15,10 +15,6 @@ module Base
             scale = 1.82,
             offset = 0.0 0.3681 0.0,
         }
-        skin
-        {
-            texture = Vehicles/vehicle_vanshell,
-        }
         textureMask = Vehicles/vehicle_van_mask,
         textureLights = Vehicles/vehicle_van_lights,
         textureDamage1Overlay = Vehicles/Veh_Blood_Mask,
@@ -663,10 +659,10 @@ module Base
             setAllModelsVisible = true,
             door { }
             lua { create = CVUIT2Parts.createAwning, init = CVUIT2Parts.init, checkOperate = CVUIT2Parts.checkOperate, }
-            anim Open { anim = CVUIT2_Awning_Closing, reverse = true, animate = true, rate = 1.0, }
-            anim Close { anim = CVUIT2_Awning_Closing, reverse = false, animate = true, rate = 1.0, }
-            anim Opened { anim = CVUIT2_Awning_Closing, reverse = false, animate = false, rate = 1.0, }
-            anim Closed { anim = CVUIT2_Awning_Closing, reverse = true, animate = false, rate = 1.0, }
+            anim Open { anim = Native awning export, reverse = true, animate = true, rate = 1.0, }
+            anim Close { anim = Native awning export, reverse = false, animate = true, rate = 1.0, }
+            anim Opened { anim = Native awning export, reverse = false, animate = false, rate = 1.0, }
+            anim Closed { anim = Native awning export, reverse = true, animate = false, rate = 1.0, }
         }
         part Windshield
         {

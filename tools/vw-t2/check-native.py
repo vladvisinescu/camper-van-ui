@@ -28,6 +28,9 @@ loaded = scripts(payload)
 (out / 'script-loader.log').write_text(loaded.stdout + loaded.stderr)
 assert loaded.returncode == 0, loaded.stderr
 for name, before, after in [('seat-count', 'seats = 3,', 'seats = 2,'),
+                            ('inherited-skin', 'skin { texture = Vehicles/CVUIT2, }',
+                             'skin { texture = Vehicles/CVUIT2, } skin { texture = Vehicles/vehicle_vanshell, }'),
+                            ('awning-take', 'anim = Native awning export,', 'anim = CVUIT2_Awning_Closing,'),
                             ('glass-parent', 'parent = DoorMiddleRight,', 'parent = DoorFrontLeft,')]:
     bad = out / (name + '.txt')
     text = payload.read_text()
@@ -57,7 +60,7 @@ report = dict(scope='File-only installed B42 importer and VehicleScript.Load; no
     game_jar_sha256=hashlib.sha256(jar.read_bytes()).hexdigest(),
     script_loader=json.loads(loaded.stdout.strip().splitlines()[-1]), models=rows,
     maximum_bones=max(r['bones'] for r in rows), maximum_vertices=max(r['vertices'] for r in rows),
-    negative_controls=['wrong seat count', 'detached sliding glass', '62-bone original awning'],
+    negative_controls=['wrong seat count', 'inherited vanilla skin', 'incorrect awning take', 'detached sliding glass', '62-bone original awning'],
     game_testing=False)
 (out / 'native-validation.json').write_text(json.dumps(report, indent=2) + '\n')
-print('T2_NATIVE_PASS: 20 FBXs, actual vehicle loader, 55-bone awning, 3 corruption controls')
+print('T2_NATIVE_PASS: 20 FBXs, actual vehicle loader, 55-bone awning, 5 corruption controls')

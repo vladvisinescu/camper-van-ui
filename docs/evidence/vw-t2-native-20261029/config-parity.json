@@ -1,0 +1,13 @@
+{
+  "global_mods_and_latest_save_unchanged": true,
+  "before": [
+    "179b05276805b4cab67cc38f7236f48b57903d0178c57b79570986f37232095f  /home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/mods/default.txt",
+    "d6e5cb4c609ec0a6991d8bcb5972cc087a7afa68e4d97559a063012b160110e2  /home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/latestSave.ini"
+  ],
+  "after": [
+    "179b05276805b4cab67cc38f7236f48b57903d0178c57b79570986f37232095f  /home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/mods/default.txt",
+    "d6e5cb4c609ec0a6991d8bcb5972cc087a7afa68e4d97559a063012b160110e2  /home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/latestSave.ini"
+  ],
+  "deck_runtime_tested": false,
+  "test_save": "CVUIT2_DeckSmoke_20261029"
+}

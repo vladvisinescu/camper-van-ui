@@ -37,3 +37,18 @@ Original local source and accepted master are linked in the
 Generated Java classes, local derived sources and logs belong under ignored
 `.local/`, not `common/` or `42/`. Native snapshots and runtime control require
 their own authorized sandbox pass.
+
+## Native follow-up corrections
+
+The actual game pass required stripping the inherited vanilla skin, converting
+only derived PNGs to the native texture origin, binding the awning to its actual imported take, `Native awning export`.
+The current builder reproduces these corrections. File-only UV checks cannot
+establish GPU texture origin, facing or appearance. Five negative controls now
+include inherited skin and the awning take, alongside seat count,
+glass parentage and the original over-budget rig.
+
+The model reconciler uses the public idempotent `VehiclePart:setModelVisible` on
+a bounded cadence. `BaseVehicle.getModelInfoForPart` is private and must not be
+called from Lua. Native spawn tracking also covers vehicles loaded from saves.
+The development fixture in `tests/native/t2_runtime.lua` is world-gated and
+accepts only fixed command names; never copy it into a delivered mod.

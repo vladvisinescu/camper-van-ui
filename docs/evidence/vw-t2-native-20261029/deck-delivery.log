@@ -1,0 +1,12 @@
+[CamperVanUI deploy] Validating steamdeck:/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid
+[CamperVanUI deploy] Mod enabled in default.txt.
+[CamperVanUI deploy] Syncing common/
+[CamperVanUI deploy] Verified common/
+[CamperVanUI deploy] Syncing 42/
+[CamperVanUI deploy] Verified 42/
+[CamperVanUI deploy] Preview is byte-for-byte current. Game was not launched.
+[T2 deploy] Verified common/ checksum parity
+[T2 deploy] Verified 42/ checksum parity
+[T2 deploy] Enable Camper Van UI - T2 Preview in your test setup. Mod/save lists unchanged.
+[T2 deploy] Payload current; no helper, fixture save or game launch delivered.
+[T2 fixture] Fresh disposable save synced and checksum-verified. Global mod list/latestSave unchanged.

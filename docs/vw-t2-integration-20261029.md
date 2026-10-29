@@ -1,6 +1,9 @@
 # VW T2 coding handoff pickup — 29 October 2026
 
-**Offline integration complete; the vehicle is not yet game-accepted.**
+**Historical offline integration record.** The user subsequently authorized a
+native smoke test and quick Deck delivery. See the [current native/Deck
+record](vw-t2-native-deck-20261029.md); statements below describe the first offline
+commit and are superseded by that follow-up where indicated.
 The user directed this session to the coding handoff at the end of
 “Find Free Models for the Mod.” Its final user request and handoff were read
 directly; asset preparation was pushed there as `dc4b889`. This pass implemented

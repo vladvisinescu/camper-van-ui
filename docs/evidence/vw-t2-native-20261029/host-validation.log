@@ -1,0 +1,30 @@
+camper API: atomic asset validation, copied profiles/telemetry, compatible items, access, unloaded state and dashboard lifecycle passed
+optional camper app: public API only, missing providers, bounded samples and compact terminal rows passed
+content_spec: passed (tile grid, wrapping, click targeting, focus and progress drawing bounds)
+equipment_spec: passed (installation, preservation, capacity, authority, fuel, timer and shutdown)
+rain collection: passed (migration, pause/resume, fresh intervals, authority, taint, capacity and independence)
+living facilities: passed (water, fuel, batteries, solar, rain, authority and camper cargo)
+washing: passed (amount, body visuals, authority validation and no repeat debit)
+installation provenance: passed (spawn defaults, legacy preservation, real panels and reinstall)
+underbody tank: passed (full cargo, bed coexistence, saved reservation recovery and removal)
+movable microwave: passed (sprite identity, reload, reinstall, preservation and unrelated furniture rejection)
+native scheduling: passed (cold engine, battery-only cutoff, idle/client isolation, rain/solar and partial-minute debit)
+fluid_quality_spec: passed (native poisonous taint accepted; every non-water constituent rejected)
+inspector_spec: passed (all eight modules, operation contexts, native beds, independent water/rain, blocked controls)
+microwave_controls_spec: passed (inventory controls, blocked states, controller options and active access)
+microwave_transfer_spec: passed (native crash reproduction, transfers, restoration, validation and world appliances)
+[CamperVanUI] Vehicle radial hook loaded
+[CamperVanUI] Vehicle menu: Base.76chevyK20brickingIt; supported=true
+[CamperVanUI] Vehicle menu: Base.UnknownTruck; supported=false
+preview_spec: passed (live snapshot and radial integration)
+rear_cargo_spec: passed (empty rear loot list, existing cargo only, cab/exterior isolation and callback chaining)
+rear_entry_spec: passed (eligibility, native dispatch, event opening and fixed marker)
+room_occupant_spec: passed (actual sleep, camper-seat identity and installed usable bed required)
+room_scene_spec: passed (256 loadouts, layer ownership, bed gating, polygon hits, frame gutters, safe clicks)
+room_sleep_view_spec: passed (confirmation, cancel/wake restoration, readonly sampling, player identity and input isolation)
+scroll_spec: passed (tall rows, refresh, single transform, clipped input, wheel/drag/track, resize, empty and stencil lifetime)
+sleep_spec: passed (vanilla eligibility and server settings)
+t2_awning_spec: authority, access, motion, towing, endpoints and reload passed
+t2_glass_spec: eight independent panes, removal/repair, bounded public setters and unload passed
+t2_models_spec: async registration, fixed hardware, door/tire install state and rebuild recovery passed
+window_spec: passed (microwave request/state path, all modules, keyboard/controller boundaries, narrow layout and sleep return)

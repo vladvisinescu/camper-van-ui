@@ -1,5 +1,18 @@
 # AGENTS.md
 
+## T2 native smoke test and Deck test delivery — 2026-10-29
+
+The user subsequently authorized the pending native tests and conditional Deck
+sync, then asked for the quick route to a worthwhile Deck test. This supersedes
+the offline-only restrictions below for this T2 smoke-test/delivery pass. Use the
+separate opt-in preview root, never merge it into main common/42. Preserve normal
+Mac data, Deck global mod lists/latest-save selection and other sessions.
+The isolated disposable world is CVUIT2_20261029_Run1; any Deck fixture must use
+a new separate name. Test helpers stay outside delivered payloads. The live
+Blender application was explicitly released to another session; do not use it.
+See docs/vw-t2-native-deck-20261029.md for actual results and remaining acceptance.
+Cross-chat notification revocation and unrelated parking remain in effect.
+
 ## VW T2 coding handoff pickup — 2026-10-29
 
 The user directed this chat to the coding handoff in “Find Free Models for the

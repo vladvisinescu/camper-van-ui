@@ -6,6 +6,7 @@ Requires Pillow/numpy. No game installation, process control or network access.
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -111,6 +112,8 @@ def build(source, awning, game_media):
     van_text = vanilla.read_text()
     van_body = van_text[van_text.index('{') + 1:van_text.rindex('}')]
     assert 'vehicle Van' in van_body
+    van_body, skins_removed = re.subn(r'\s+skin\s*\{[^{}]*\}', '', van_body)
+    assert skins_removed == 1, 'Re-audit the vanilla baseline before inheriting skins'
     # The generated B42 Van is a vehicle, not a named vehicle template. Give
     # its reference body a private template ID instead of guessing an alias.
     van_body = van_body.replace('vehicle Van', 'template vehicle CVUIT2VanBase', 1)
@@ -134,7 +137,8 @@ def build(source, awning, game_media):
                     ('CVUIT2Awning', 'T2_Awning')]
     by_part = {r['part']: r for r in rows}
     for part, source_part in moving_parts:
-        clip = Path(by_part[source_part]['file']).stem
+        # Blender's single-action export names this take after its export scene.
+        clip = 'Native awning export' if part == 'CVUIT2Awning' else Path(by_part[source_part]['file']).stem
         blocks.append('        part %s\n        {\n            model Default { file = CVUI%s, }' % (part, source_part))
         if part == 'CVUIT2Awning':
             blocks.append('            category = nodisplay,\n            area = SeatRearRight,\n'
@@ -167,6 +171,11 @@ def build(source, awning, game_media):
     for part in ('T2_ExteriorEquipment', 'T2_RoofEquipment'):
         blocks.append('        part CVUI%s { category = nodisplay, setAllModelsVisible = true, model Default { file = CVUI%s, } }' % (part, part))
     blocks.append('    }\n}\n')
+    # Runtime vehicle textures use the engine's top-origin PNG convention.
+    # The supplied FBX restores Blender UVs; convert only derived PNG copies.
+    for texture in textures.glob('CVUIT2*.png'):
+        with Image.open(texture) as image:
+            image.transpose(Image.Transpose.FLIP_TOP_BOTTOM).save(texture)
     (scripts / 'CVUIVWT2.txt').write_text('\n'.join(blocks))
     language = MEDIA / 'lua/shared/Translate/EN'
     language.mkdir(parents=True, exist_ok=True)

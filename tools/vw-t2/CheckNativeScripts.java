@@ -42,6 +42,7 @@ public class CheckNativeScripts {
         need(vehicle.getSeats()==3 && vehicle.getPassengerCount()==3 && vehicle.getPassengerIndex("FrontLeft")==0
             && vehicle.getPassengerIndex("FrontRight")==1 && vehicle.getPassengerIndex("CVUICamperRear")==2,"Seat order");
         need(vehicle.getWheelCount()==4 && Math.abs(vehicle.getModelScale()-1)<1e-6,"Wheel/physics scale");
+        need(vehicle.getSkinCount()==1,"Inherited vanilla skin would replace the T2 atlas");
         for(String id:List.of("Engine","GasTank","Battery","Muffler","SeatFrontLeft","SeatFrontRight",
             "BrakeFrontLeft","BrakeFrontRight","BrakeRearLeft","BrakeRearRight",
             "SuspensionFrontLeft","SuspensionFrontRight","SuspensionRearLeft","SuspensionRearRight"))
@@ -57,6 +58,8 @@ public class CheckNativeScripts {
             need(value(block,"shader").equals("vehicle"),"Unexpected shader");
             need(value(block,"mesh").contains("|"),"Missing explicit mesh owner");
         }
+        var awning=body.getBlock("part","CVUIT2Awning");
+        need(value(awning.getBlock("anim","Open"),"anim").equals("Native awning export"),"Awning take name mismatch");
         need(models==20,"Duplicate render alternatives");
         for(String id:List.of("Windshield","WindshieldRear","WindowFrontLeft","WindowFrontRight",
             "WindowRearLeft","WindowRearRight","CVUIT2WindowMiddleLeft","CVUIT2WindowMiddleRight")) {

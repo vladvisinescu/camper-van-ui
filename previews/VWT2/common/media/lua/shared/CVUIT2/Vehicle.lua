@@ -3,6 +3,15 @@ T2.scriptName = "Base.CVUIVWT2"
 T2.awningPart = "CVUIT2Awning"
 T2.glass = {"Windshield", "WindshieldRear", "WindowFrontLeft", "WindowFrontRight",
     "WindowRearLeft", "WindowRearRight", "CVUIT2WindowMiddleLeft", "CVUIT2WindowMiddleRight"}
+T2.models = {
+    {"DoorFrontLeft", "Default", "item"}, {"DoorFrontRight", "Default", "item"},
+    {"DoorMiddleRight", "Default", "item"}, {"DoorRear", "Default", "item"},
+    {"CVUIT2_ExteriorEquipment", "Default", "fixed"}, {"CVUIT2_RoofEquipment", "Default", "fixed"},
+    {T2.awningPart, "Default", "fixed"},
+    {"TireFrontLeft", "InflatedTirePlusWheel", "item"}, {"TireFrontRight", "InflatedTirePlusWheel", "item"},
+    {"TireRearLeft", "InflatedTirePlusWheel", "item"}, {"TireRearRight", "InflatedTirePlusWheel", "item"},
+}
+for _,id in ipairs(T2.glass) do T2.models[#T2.models+1]={id,"Default","window"} end
 
 function T2.matches(vehicle)
     local script = vehicle and vehicle:getScript()

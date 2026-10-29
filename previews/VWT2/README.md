@@ -1,6 +1,6 @@
 # T2 vehicle integration preview
 
-**Offline implementation; native game acceptance pending.** This is an opt-in
+**Experimental preview; isolated native smoke testing performed.** This is an opt-in
 companion mod, `CamperVanUI_T2Preview`, requiring CamperVanUI. It defines
 `Base.CVUIVWT2`. No RVInteriorRepair, ZomBoy, vehicle pack, Java extension or UI
 framework dependency is added. It has no random spawn registration.
@@ -8,9 +8,11 @@ framework dependency is added. It has no random spawn registration.
 This directory is a **separate mod root** with its own `common/` and `42/`.
 The existing CamperVanUI deployment script intentionally does not install it.
 Do not merge these directories into the primary mod or enable it automatically.
-Installation, disposable save creation, game launch and Deck testing await the
-separate authorized native pass. The current main mod and Deck session are
-unaffected by keeping this preview here.
+The user authorized isolated testing and a quick Deck test delivery. Current
+results, test-save instructions and remaining limitations are in the
+[native/Deck record](../../docs/vw-t2-native-deck-20261029.md).
+Use `scripts/deploy-t2-steamdeck.sh` for explicit optional delivery; the regular
+deployer still handles only the main mod. Neither script enables this new mod.
 
 ## Included
 
@@ -49,7 +51,9 @@ stationary bones were merged into the fixed root: **55 bones**, with **zero
 deformation change over 101 original animation frames**. Only a derived local
 source was saved; the READY file and accepted master remain unchanged.
 
-The supplied 2k albedo is preserved byte-for-byte. Native quarter-step mask
+The original 2k albedo remains untouched in the art handoff. Derived delivery
+PNGs are vertically converted for the native texture origin: the first actual
+game render exposed the opposite convention to the offline UV assumption. Native quarter-step mask
 colors are generated from UV ownership and lamp labels; the SemanticID authoring
 palette is not treated as a PZ mask. Glass uses a neutral mask and its own part
 visibility, avoiding the native six-window mask limit for eight actual panes.

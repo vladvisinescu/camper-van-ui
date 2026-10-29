@@ -62,28 +62,27 @@ Events.OnServerCommand.Add(function(module, name, args)
 end)
 
 -- Only already-loaded T2 instances are tracked by native part init callbacks.
--- Check four times per second at 60fps; issue model changes only on transitions.
-local ticks, cache = 0, setmetatable({}, {__mode = "k"})
+-- The public setter is idempotent: existing visible models return immediately.
+-- Reassert on a bounded cadence so asynchronous native rebuilds recover too.
+local ticks = 0
 Events.OnTick.Add(function()
     ticks = ticks + 1
     if ticks % 15 ~= 0 then return end
     for vehicle in pairs(CVUIT2Parts.tracked()) do
         if not vehicle:getSquare() then
-            cache[vehicle] = nil
             CVUIT2Parts.tracked()[vehicle] = nil
         else
-            local state = cache[vehicle] or {}
-            cache[vehicle] = state
-            for _, id in ipairs(T2.glass) do
+            for _, entry in ipairs(T2.models) do
+                local id, model, kind = entry[1], entry[2], entry[3]
                 local part = vehicle:getPartById(id)
                 if part then
-                    local window = part:getWindow()
-                    local visible = part:getInventoryItem() ~= nil and part:getCondition() > 0
-                        and window ~= nil and not window:isDestroyed() and not window:isOpen()
-                    if state[id] ~= visible then
-                        part:setModelVisible("Default", visible)
-                        state[id] = visible
+                    local visible = kind == "fixed" or part:getInventoryItem() ~= nil
+                    if kind == "window" then
+                        local window = part:getWindow()
+                        visible = visible and part:getCondition() > 0
+                            and window ~= nil and not window:isDestroyed() and not window:isOpen()
                     end
+                    part:setModelVisible(model, visible)
                 end
             end
         end

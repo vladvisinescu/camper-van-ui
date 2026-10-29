@@ -10,10 +10,12 @@ Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 The [T2 integration preview](previews/VWT2/README.md) is a separate opt-in
 companion mod staged in this repository. It adds an exterior-only survival T2,
 native doors/glass/wheels and an animated awning, using the existing camper
-facilities. File/host checks pass; game appearance, driving, save/reload and
-multiplayer acceptance remain pending. It has no random spawns and is excluded
-from the normal deployment script. See the
-[coding handoff pickup](docs/vw-t2-integration-20261029.md).
+facilities. Host/file checks and a bounded isolated native smoke test pass;
+full visual, gameplay, controller and multiplayer acceptance remain open.
+A separate Deck test save, `CVUIT2_DeckSmoke_20261029`, now contains a spawned T2.
+Choose Load to use it; the usual Continue selection and global mod list were
+preserved. It has no random spawns and uses its own optional deploy script.
+See the [native/Deck test record](docs/vw-t2-native-deck-20261029.md).
 
 ## Native scrolling and compact inspector — COD-196
 
@@ -30,7 +32,8 @@ explicit text retained. All eight equipment summaries fit at 1280x800.
 
 Host regressions and offline previews pass; fresh native boots without NeatUI,
 coexistence with it enabled, physical controller and Deck acceptance are pending.
-The current Deck build/settings are untouched. See
+The subsequent T2 delivery synced the current main payload to Deck; settings
+remain unchanged. See
 [implementation and acceptance notes](docs/neatui-removal-20261029.md).
 
 ## Diorama UI — COD-183 / COD-194
