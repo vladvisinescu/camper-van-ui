@@ -95,3 +95,48 @@ acceptance is not established by this pass (NeatUI was enabled in this fixture).
   [host checks](evidence/vw-t2-native-20261029/host-validation.log).
 - [Deck delivery log](evidence/vw-t2-native-20261029/deck-delivery.log) and
   [configuration parity](evidence/vw-t2-native-20261029/config-parity.json).
+
+## Actual latest save duplicate requested afterward
+
+The user then requested their actual latest save duplicated with the T2 near the
+character, and closed the Deck game for preparation. Source
+`2026-10-28_00-59-23` was cloned as
+`2026-10-28_00-59-23_T2_Test_20261029`. All 469 source files and global settings
+were checksum-verified unchanged; the initial clone matched exactly, and only
+the copy's mods.txt was then changed. All existing enabled mods were preserved.
+A full source/copy SHA-256 manifest was saved on Deck under
+`CamperVanUI-backups/actual-save-T2-copy-20261029.json`.
+
+A separate temporary mod, `CVUIT2_ActualSaveFixture_20261029`, is enabled only in
+that copy. Its world-name guard refuses any other world; the source is retained
+in `tests/native/t2_actual_save_fixture.lua`, outside deployed runtime roots.
+After OnGameStart, it chooses a loaded outdoor clear 5x7 tile footprint within
+24 tiles, avoiding other vehicles. It uses the native vehicle factory, grants
+one matching key, fills/repairs the new car and leaves camper equipment empty.
+It does not change the character's position, cheats, clock or other vehicles.
+A durable world/vehicle marker prevents repeated spawns across reloads; blocked
+terrain causes bounded refusal rather than a forced placement. Host checks
+covered original-world isolation, one spawn/key, completed-state idempotency
+and blocked-terrain refusal. Runtime placement is verified separately below.
+
+### Paused at the user's request
+
+The user launched the copied-save test but reported that Deck loading was taking
+forever, then explicitly asked to resume tomorrow because they were sleepy.
+Stop active testing/monitoring; do not schedule a follow-up or control the game.
+At the last bounded read there was no placement result, no current-world loading
+line and no serialized T2 row in the copied vehicles.db. Placement is therefore
+**prepared, not verified complete**. The one-time helper remains installed and
+enabled only in the copy; it may execute if that copy finishes loading. On resume,
+first inspect its result file/log and copy database before doing anything that
+could spawn another car. The original 469-file checksum manifest and unchanged
+global settings were already verified during preparation. No push was made.
+Current actual-copy helper/doc follow-up changes are uncommitted.
+
+### User follow-up on 2026-10-29
+
+The user subsequently confirmed the van spawned correctly on the Deck, but
+reported glitching bodywork. This is user-observed placement, not an independent
+readback of the Deck result file/database. They authorized a fresh isolated Mac
+retest and then fixing the reproduced visual problem. No further spawn was
+requested or performed in the Deck copy.
