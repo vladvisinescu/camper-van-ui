@@ -1,0 +1,91 @@
+{
+  "source": "docs/menu-icons-20261029/camper-menu-icons-concept-v1.png",
+  "source_sha256": "988d2ec1c20d93f0c0cc1e585e469a754e9863526fc712aa8b9a2777c9c94cd3",
+  "method": "connected exterior alpha removal; proportional premultiplied-alpha Lanczos; 64px; 2px padding",
+  "icons": [
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/camper.png",
+      "master": "docs/menu-icons-20261029/masters/camper.png",
+      "source_box": [
+        20,
+        175,
+        610,
+        590
+      ],
+      "art_bounds": [
+        17,
+        24,
+        566,
+        378
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "087f341ae7ef24ca209ca6fc741463bf19c500b6a4cf0b50aaf5aadcbc05db53"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/enter.png",
+      "master": "docs/menu-icons-20261029/masters/enter.png",
+      "source_box": [
+        630,
+        120,
+        1050,
+        610
+      ],
+      "art_bounds": [
+        24,
+        18,
+        395,
+        477
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "5f15a3c3bed40dd47b0f4f3d371f6d6d4da295d07455a3717a898b782b09d209"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/equipment.png",
+      "master": "docs/menu-icons-20261029/masters/equipment.png",
+      "source_box": [
+        1090,
+        195,
+        1575,
+        590
+      ],
+      "art_bounds": [
+        29,
+        23,
+        462,
+        364
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b3fafe1c166b36870de5b09e27c86c69ed25f03bab999be505aa30ab2fd14cf6"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/microwave.png",
+      "master": "docs/menu-icons-20261029/masters/microwave.png",
+      "source_box": [
+        1600,
+        220,
+        2155,
+        595
+      ],
+      "art_bounds": [
+        26,
+        26,
+        522,
+        345
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "fd3e263d1cf67c9060e2f8dc8dd7940500f56a1b632ae0039d4051fadde1ea70"
+    }
+  ]
+}

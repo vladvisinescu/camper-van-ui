@@ -27,7 +27,7 @@ if not ISVehicleMenu.CamperVanUIWrapped then
         local vehicle = player:getVehicle()
         local profile = Snapshot.profile(vehicle)
         if not wasVisible and profile then
-            menu:addSlice("Camper Van UI", getTexture("media/ui/vehicles/vehicle_sleep.png"), Window.toggle, player)
+            menu:addSlice("Camper Van UI", getTexture("media/textures/CamperVanUI/Menu/camper.png"), Window.toggle, player)
         end
         if vehicle then
             local scriptName = vehicle:getScript():getFullName()
@@ -51,12 +51,12 @@ if not ISVehicleMenu.CamperVanUIOutsideWrapped then
         local result = previous(player, ...)
         local vehicle = ISVehicleMenu.getVehicleToInteractWith(player)
         if not wasVisible and not player:getVehicle() and Snapshot.profile(vehicle) and Access.near(player, vehicle) then
-            menu:addSlice("Enter camper", getTexture("media/ui/vehicles/vehicle_changeseats.png"),
+            menu:addSlice("Enter camper", getTexture("media/textures/CamperVanUI/Menu/enter.png"),
                 RearEntry.enter, player, vehicle)
             getPlayerRadialMenu(player:getPlayerNum()):addSlice("Camper equipment",
-                getTexture("media/ui/vehicles/vehicle_repair.png"), Window.toggle, player, vehicle)
+                getTexture("media/textures/CamperVanUI/Menu/equipment.png"), Window.toggle, player, vehicle)
             if Equipment.installed(vehicle, "microwave") and Service.microwaveAccessible(player, vehicle) then
-                menu:addSlice("Microwave", getTexture("Item_Mov_Microwave") or getTexture("media/ui/vehicles/vehicle_heaterON.png"),
+                menu:addSlice("Microwave", getTexture("media/textures/CamperVanUI/Menu/microwave.png"),
                     Actions.inventory, player, vehicle)
             end
         end

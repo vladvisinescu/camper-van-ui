@@ -59,10 +59,14 @@ package.loaded['CamperVanUI/Window'] = {toggle = function() end}
 package.loaded['CamperVanUI/Actions'] = {inventory = function() end}
 package.loaded['CamperVanUI/RearEntry'] = {enter = function() end}
 local visible, paused, slices = false, false, {}
+local sliceTextures = {}
 local pendingOpen = false
 local menu = {
     isReallyVisible = function() return visible end,
-    addSlice = function(_, label) slices[#slices + 1] = label end,
+    addSlice = function(_, label, texture)
+        slices[#slices + 1] = label
+        sliceTextures[label] = texture
+    end,
 }
 getPlayerRadialMenu = function() return menu end
 getTexture = function(path) return path end
@@ -83,6 +87,7 @@ end}
 dofile('common/media/lua/client/CamperVanUI_Radial.lua')
 assert(ISVehicleMenu.showRadialMenu(player) == 'original')
 assert(#slices == 2 and slices[1] == 'Vanilla entry' and slices[2] == 'Camper Van UI')
+assert(sliceTextures['Camper Van UI'] == 'media/textures/CamperVanUI/Menu/camper.png')
 assert(not visible and pendingOpen, 'entry must be added before queued UI becomes visible')
 visible, pendingOpen = true, false
 ISVehicleMenu.showRadialMenu(player)
@@ -111,6 +116,8 @@ end
 dofile('common/media/lua/client/CamperVanUI_Radial.lua')
 ISVehicleMenu.showRadialMenuOutside(player)
 assert(#slices == 3 and slices[2] == 'Enter camper' and slices[3] == 'Camper equipment')
+assert(sliceTextures['Enter camper'] == 'media/textures/CamperVanUI/Menu/enter.png')
+assert(sliceTextures['Camper equipment'] == 'media/textures/CamperVanUI/Menu/equipment.png')
 visible, pendingOpen = true, false
 ISVehicleMenu.showRadialMenuOutside(player)
 assert(#slices == 0, 'outside close must not append equipment')
@@ -122,6 +129,7 @@ vehicle.getPartById = function(self, id)
 end
 ISVehicleMenu.showRadialMenuOutside(player)
 assert(#slices == 4 and slices[4] == 'Microwave', 'installed microwave gets an outside shortcut')
+assert(sliceTextures['Microwave'] == 'media/textures/CamperVanUI/Menu/microwave.png')
 vehicle.isStopped = function() return false end
 ISVehicleMenu.showRadialMenuOutside(player)
 assert(#slices == 3, 'no microwave access while moving')

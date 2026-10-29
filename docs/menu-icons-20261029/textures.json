@@ -1,0 +1,71 @@
+{
+  "variant": "simplified-v2",
+  "prompt_set": "docs/menu-icons-20261029/simplified-prompts.json",
+  "method": "normalize alpha below 8 to 0 and above 247 to 255; proportional nearest-neighbor to 32px grid with 1px padding; 2x nearest-neighbor to 64px",
+  "icons": [
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/camper.png",
+      "master": "docs/menu-icons-20261029/simplified-masters/camper.png",
+      "master_sha256": "1357713f9998a27a6073ffac2ed6d78e2d30daa52c02b33471fd09c09a89a432",
+      "art_bounds": [
+        68,
+        124,
+        1451,
+        948
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "f40a0320e6390c12ea006a48dfeea206ba53314428f0274ff88a093fb156ff07"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/enter.png",
+      "master": "docs/menu-icons-20261029/simplified-masters/enter.png",
+      "master_sha256": "e84b5369b0dd046b1cc42c6ab5dcb46d9a231ca5acb8759fadabc9e4a1beb386",
+      "art_bounds": [
+        160,
+        82,
+        1095,
+        1176
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "3120b58e5e53d26387ff83db8deae0e5acf0ce3a068f40678353f91f3bfa82f6"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/equipment.png",
+      "master": "docs/menu-icons-20261029/simplified-masters/equipment.png",
+      "master_sha256": "66e90bbda35fdc45964917e146bafdb48015c751204cee09823b544bbf4304aa",
+      "art_bounds": [
+        154,
+        137,
+        1236,
+        995
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "74e081ecc8f03fb89fb457e646691ce82cae59fac0d1624f618c0b654830e4bf"
+    },
+    {
+      "path": "common/media/textures/CamperVanUI/Menu/microwave.png",
+      "master": "docs/menu-icons-20261029/simplified-masters/microwave.png",
+      "master_sha256": "4b499bb8547e519a0bd02cbcb9689d8bc5352d5582cd6a095327eae95980eab9",
+      "art_bounds": [
+        276,
+        236,
+        1252,
+        857
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "9202cde756b9b3cc4cdae43376763caa52c57b88499482c09ebd306ae2d8d1bd"
+    }
+  ]
+}
