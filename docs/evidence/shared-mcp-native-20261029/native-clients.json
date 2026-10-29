@@ -1,0 +1,614 @@
+{
+  "world": "PZDevBridge_CamperVanUI",
+  "method": "two independent production stdio MCP clients against installed shared broker",
+  "nativeGameAccepted": true,
+  "chatToolRefreshVerified": false,
+  "events": [
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": true,
+        "ready": true,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 233,
+        "gameCallbackAgeMs": 296,
+        "uiResponsive": true,
+        "uiCallbackAgeMs": 294,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "singleplayer",
+          "paused": true,
+          "world": "PZDevBridge_CamperVanUI",
+          "ui": {
+            "phase": "world",
+            "sequence": 203,
+            "ageMs": 61
+          },
+          "ready": true,
+          "tickAgeMs": 63,
+          "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+          "type": "status",
+          "commands": [
+            "world_state",
+            "player_state",
+            "list_loaded_vehicles",
+            "inspect_vehicle",
+            "inspect_container",
+            "preview_vehicle_fixture"
+          ]
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": true,
+        "ready": true,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 281,
+        "gameCallbackAgeMs": 344,
+        "uiResponsive": true,
+        "uiCallbackAgeMs": 342,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "singleplayer",
+          "paused": true,
+          "world": "PZDevBridge_CamperVanUI",
+          "ui": {
+            "phase": "world",
+            "sequence": 203,
+            "ageMs": 61
+          },
+          "ready": true,
+          "tickAgeMs": 63,
+          "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+          "type": "status",
+          "commands": [
+            "world_state",
+            "player_state",
+            "list_loaded_vehicles",
+            "inspect_vehicle",
+            "inspect_container",
+            "preview_vehicle_fixture"
+          ]
+        },
+        "wait": {
+          "outcome": "ready",
+          "elapsedMs": 0,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": true,
+        "ready": true,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 286,
+        "gameCallbackAgeMs": 349,
+        "uiResponsive": true,
+        "uiCallbackAgeMs": 347,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "singleplayer",
+          "paused": true,
+          "world": "PZDevBridge_CamperVanUI",
+          "ui": {
+            "phase": "world",
+            "sequence": 203,
+            "ageMs": 61
+          },
+          "ready": true,
+          "tickAgeMs": 63,
+          "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+          "type": "status",
+          "commands": [
+            "world_state",
+            "player_state",
+            "list_loaded_vehicles",
+            "inspect_vehicle",
+            "inspect_container",
+            "preview_vehicle_fixture"
+          ]
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": true,
+        "ready": true,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 440,
+        "gameCallbackAgeMs": 503,
+        "uiResponsive": true,
+        "uiCallbackAgeMs": 501,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "singleplayer",
+          "paused": true,
+          "world": "PZDevBridge_CamperVanUI",
+          "ui": {
+            "phase": "world",
+            "sequence": 203,
+            "ageMs": 61
+          },
+          "ready": true,
+          "tickAgeMs": 63,
+          "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+          "type": "status",
+          "commands": [
+            "world_state",
+            "player_state",
+            "list_loaded_vehicles",
+            "inspect_vehicle",
+            "inspect_container",
+            "preview_vehicle_fixture"
+          ]
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "C",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    },
+    {
+      "client": "C",
+      "tool": "pz_player_state",
+      "isError": false,
+      "result": {
+        "inVehicle": true,
+        "dead": false,
+        "position": {
+          "x": 10710,
+          "y": 10237,
+          "z": 0
+        },
+        "playerIndex": 0,
+        "room": {
+          "loaded": false
+        },
+        "vehicle": {
+          "sessionId": "248",
+          "position": {
+            "x": 10715,
+            "y": 10237,
+            "z": 0
+          },
+          "script": "Base.76chevyK20brickingIt"
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": true,
+        "ready": true,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 746,
+        "gameCallbackAgeMs": 812,
+        "uiResponsive": true,
+        "uiCallbackAgeMs": 810,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "singleplayer",
+          "paused": true,
+          "world": "PZDevBridge_CamperVanUI",
+          "ui": {
+            "phase": "world",
+            "sequence": 211,
+            "ageMs": 64
+          },
+          "ready": true,
+          "tickAgeMs": 66,
+          "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+          "type": "status",
+          "commands": [
+            "world_state",
+            "player_state",
+            "list_loaded_vehicles",
+            "inspect_vehicle",
+            "inspect_container",
+            "preview_vehicle_fixture"
+          ]
+        }
+      }
+    },
+    {
+      "client": "B",
+      "tool": "pz_world_state",
+      "isError": false,
+      "result": {
+        "fixture": {
+          "configured": false,
+          "reason": "IDENTITY_ABSENT",
+          "creationEnabled": false,
+          "initialized": false,
+          "persistence": "unverified-until-save-reload",
+          "identityVerified": false,
+          "mutationOptIn": false
+        },
+        "paused": true,
+        "side": "singleplayer",
+        "world": "PZDevBridge_CamperVanUI",
+        "gameSpeed": 0,
+        "mutationsEnabled": false,
+        "scope": "loaded-only",
+        "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe"
+      }
+    }
+  ],
+  "descriptors": {
+    "A": {
+      "schemaVersion": 1,
+      "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+      "world": "PZDevBridge_CamperVanUI",
+      "mode": "shared-read-only",
+      "queueCapacity": 8,
+      "queueWaitMs": 5000,
+      "nativeReconnect": false,
+      "clientDisconnectClosesAgent": false,
+      "mutationToolsEnabled": false
+    },
+    "B": {
+      "schemaVersion": 1,
+      "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+      "world": "PZDevBridge_CamperVanUI",
+      "mode": "shared-read-only",
+      "queueCapacity": 8,
+      "queueWaitMs": 5000,
+      "nativeReconnect": false,
+      "clientDisconnectClosesAgent": false,
+      "mutationToolsEnabled": false
+    },
+    "C": {
+      "schemaVersion": 1,
+      "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+      "world": "PZDevBridge_CamperVanUI",
+      "mode": "shared-read-only",
+      "queueCapacity": 8,
+      "queueWaitMs": 5000,
+      "nativeReconnect": false,
+      "clientDisconnectClosesAgent": false,
+      "mutationToolsEnabled": false
+    }
+  },
+  "toolNames": [
+    "pz_connection_status",
+    "pz_fixture_operation_status",
+    "pz_inspect_container",
+    "pz_inspect_vehicle",
+    "pz_list_loaded_vehicles",
+    "pz_player_state",
+    "pz_preview_vehicle_fixture",
+    "pz_world_state"
+  ],
+  "continuedAfterDocumentedStartupTimeout": true,
+  "phase": "native-client-continuity-passed-all-owned-clients-closed",
+  "nativeIdentity": {
+    "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+    "epoch": "874709c5-fc07-433f-a77b-b3a5e47894fe",
+    "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3"
+  },
+  "protectedAfterClients": {
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/build/pz-dev-bridge.jar": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/build/manifest.json": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/scripts/launch_test_game.py": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/result.json": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/attempt.lock": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/claim.json": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-game/UserData/mods/PZDevBridge/42/media/lua/client/PZDevBridge.lua": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-game/UserData/options.ini": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-state/state.sqlite3": true,
+    "/Users/visinescu/.codex/config.toml": true,
+    "/Users/visinescu/Zomboid/mods/CamperVanUI/.codex/config.toml": true,
+    "/Users/visinescu/Library/LaunchAgents/local.pz.devbridge.shared-read.plist": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/agent-endpoint.json": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/target.json": true,
+    "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/client-token": true
+  },
+  "clientAExitPreservedB": true,
+  "replacementCSameSession": true,
+  "sharedEndpointPreservedAfterAllClients": true
+}

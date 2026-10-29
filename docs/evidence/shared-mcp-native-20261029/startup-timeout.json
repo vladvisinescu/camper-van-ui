@@ -1,0 +1,608 @@
+{
+  "world": "PZDevBridge_CamperVanUI",
+  "method": "two independent production stdio MCP clients against installed shared broker",
+  "nativeGameAccepted": false,
+  "chatToolRefreshVerified": false,
+  "events": [
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": false,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": null,
+        "hostStatusAgeMs": null,
+        "gameCallbackAgeMs": null,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": null,
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 197,
+        "gameCallbackAgeMs": 9223372036854775807,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": null,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "none",
+          "paused": true,
+          "world": "",
+          "ready": false,
+          "tickAgeMs": 9223372036854775807,
+          "epoch": "",
+          "type": "status",
+          "commands": []
+        },
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30001,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    },
+    {
+      "client": "A",
+      "tool": "pz_connection_status",
+      "isError": false,
+      "result": {
+        "transportConnected": true,
+        "gameResponsive": false,
+        "ready": false,
+        "mutationToolsEnabled": false,
+        "agentBootId": "85f25ecf-f59d-41aa-88b2-cd334c99f6ff",
+        "hostStatusAgeMs": 585,
+        "gameCallbackAgeMs": 9223372036854775807,
+        "uiResponsive": false,
+        "uiCallbackAgeMs": 16424,
+        "menuObserved": false,
+        "uiInteractivityVerified": false,
+        "completedFrameVerified": false,
+        "status": {
+          "side": "none",
+          "paused": true,
+          "world": "",
+          "ui": {
+            "phase": "menu",
+            "sequence": 3,
+            "ageMs": 15839
+          },
+          "ready": false,
+          "tickAgeMs": 9223372036854775807,
+          "epoch": "",
+          "type": "status",
+          "commands": []
+        },
+        "wait": {
+          "outcome": "timeout",
+          "elapsedMs": 30000,
+          "afterEpoch": null,
+          "condition": "world_ready"
+        }
+      }
+    }
+  ],
+  "descriptors": {
+    "A": {
+      "schemaVersion": 1,
+      "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+      "world": "PZDevBridge_CamperVanUI",
+      "mode": "shared-read-only",
+      "queueCapacity": 8,
+      "queueWaitMs": 5000,
+      "nativeReconnect": false,
+      "clientDisconnectClosesAgent": false,
+      "mutationToolsEnabled": false
+    },
+    "B": {
+      "schemaVersion": 1,
+      "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+      "world": "PZDevBridge_CamperVanUI",
+      "mode": "shared-read-only",
+      "queueCapacity": 8,
+      "queueWaitMs": 5000,
+      "nativeReconnect": false,
+      "clientDisconnectClosesAgent": false,
+      "mutationToolsEnabled": false
+    }
+  },
+  "toolNames": [
+    "pz_connection_status",
+    "pz_fixture_operation_status",
+    "pz_inspect_container",
+    "pz_inspect_vehicle",
+    "pz_list_loaded_vehicles",
+    "pz_player_state",
+    "pz_preview_vehicle_fixture",
+    "pz_world_state"
+  ],
+  "phase": "failed",
+  "errorType": "RuntimeError",
+  "error": "native readiness timed out"
+}

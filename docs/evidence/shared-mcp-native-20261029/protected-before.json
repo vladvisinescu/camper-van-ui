@@ -1,0 +1,17 @@
+{
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/build/pz-dev-bridge.jar": "bcb047e2a0839d2bb830952cdb6aa43251fa8e0a743d58103298a2de38945944",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/build/manifest.json": "ae40e96168489f8a9237aa962dd6f818ba22ae347969bbaa668f770af7eb94eb",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/scripts/launch_test_game.py": "d76b23e1c62cac006528445779b548bb4ded5d389f7e75eca83dde064bdca9bc",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/result.json": "39a74021d637e4a8db36f5fad9c2eb633754182d467dc1ea41be94c28858809c",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/attempt.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/offline-next/hunger/d6ab1dcd-c556-4077-bc60-8b3bc80c933b/claim.json": "d3f2d12ef9c3d7d07291a10cc7dae9dc13f901e46bbf02b87b138febf817b03c",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-game/UserData/mods/PZDevBridge/42/media/lua/client/PZDevBridge.lua": "3716e515d02e7b208b1b5d71b4f6805addbf99388a2f2625b59ed3ba9825b8e8",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-game/UserData/options.ini": "ae7e44ecad8e50bace809eb48fa2e2ec1af5ef6d9ffb9e5a0061408adc562312",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-state/state.sqlite3": "a28ffb8f21bbbed885acd4884385a8f2239fcb0032f8eb6b626c7b1ed4c8e519",
+  "/Users/visinescu/.codex/config.toml": "5bac0a09e2cd076156ebd67fe9545e54751d059b2e04fd844620a81ccabbce2a",
+  "/Users/visinescu/Zomboid/mods/CamperVanUI/.codex/config.toml": "0c570fcdbb235088c78e7d63cc356ac0dd70f67f4349185043227f7033c0347a",
+  "/Users/visinescu/Library/LaunchAgents/local.pz.devbridge.shared-read.plist": "23389f56879a6207f703080406d030c87e884b33111c425d05dbe69a2e19354e",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/agent-endpoint.json": "79c83c13e2b6cc4cf0893d73ff45f961e98347d3fa947c38e24cec528bc9a742",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/target.json": "6a50dd8b4f0f0125ac25bac5e69287c0d5de1f2b70fc559d772ca3027e064861",
+  "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/connections/campervanui/shared/client-token": "1e71693a9d616d3aed8d181fd8e4e33b681ca84dc010654a9c94fd72c9d313cf"
+}
