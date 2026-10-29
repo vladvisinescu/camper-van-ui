@@ -12,6 +12,7 @@ import shutil
 import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+from interior_shell import add_interior
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'previews/VWT2'
@@ -39,20 +40,35 @@ def build(source, awning, game_media):
               and a['source_part'] in {p['name'] for p in reference['parts']}]
     assert len(chosen) == 19
     rows = []
+    interior = None
     for asset in chosen:
         path = source / asset['path']
         assert digest(path) == asset['sha256'], asset['name']
-        shutil.copy2(path, models / path.name)
+        target = models / path.name
+        if asset['source_part'] == 'T2_Body':
+            body, interior = add_interior(path.read_bytes())
+            target.write_bytes(body)
+        else:
+            shutil.copy2(path, target)
         rows.append(dict(part=asset['source_part'], file=path.name,
                          mesh=asset['name'], animated=bool(asset['animation']),
-                         sha256=digest(path)))
+                         sha256=digest(target), source_sha256=digest(path)))
     name = 'CVUIT2_Awning_Closing'
     shutil.copy2(awning / (name + '.fbx'), models / (name + '.fbx'))
     rows.append(dict(part='T2_Awning', file=name + '.fbx', mesh=name,
                      animated=True, sha256=reduction['fbx_sha256']))
-    albedo = source / 'textures/T2_Albedo_2k.png'
-    assert Image.open(albedo).size == (SIZE, SIZE)
-    shutil.copy2(albedo, textures / 'CVUIT2.png')
+    # The handoff's optional 2K maps contain a different atlas layout. Its
+    # READY/FBX UVs match the 4K maps; derive every runtime map from that tier.
+    albedo = source / 'textures/T2_Albedo_4k.png'
+    semantic_path = source / 'textures/T2_SemanticID_4k.png'
+    atlas_sources = {
+        albedo.name: '29096b29f37a2240e1560126d4da9eb47be669e1e647cc23d728bb81e01696be',
+        semantic_path.name: 'd397110d185a3b8d6e955d79c04c19975523201aa8767976f0c96e8e1d637562',
+    }
+    for path in (albedo, semantic_path):
+        assert digest(path) == atlas_sources[path.name], path.name
+        assert Image.open(path).size == (4096, 4096)
+    Image.open(albedo).convert('RGBA').resize((SIZE, SIZE), Image.Resampling.LANCZOS).save(textures / 'CVUIT2.png')
 
     # Native B42 vehicle.frag quarter-step zone colors. SemanticID is never
     # shipped as a native mask. Rasterize ownership first, then optical labels.
@@ -72,7 +88,8 @@ def build(source, awning, game_media):
     # blurring native exact-color selectors; nearest sampling is mandatory.
     mask = mask.filter(ImageFilter.MaxFilter(3))
     pixels = np.array(color_table, dtype=np.uint8)[np.array(mask)]
-    semantic = np.array(Image.open(source / 'textures/T2_SemanticID_2k.png').convert('RGB'))
+    # Semantic colors are exact selectors, so never interpolate their values.
+    semantic = np.array(Image.open(semantic_path).convert('RGB').resize((SIZE, SIZE), Image.Resampling.NEAREST))
     lamps = {
         'HeadlightLeft': ((191, 0, 0), (255, 247, 220, 255)),
         'HeadlightRight': ((64, 0, 0), (255, 247, 220, 255)),
@@ -176,6 +193,12 @@ def build(source, awning, game_media):
     for texture in textures.glob('CVUIT2*.png'):
         with Image.open(texture) as image:
             image.transpose(Image.Transpose.FLIP_TOP_BOTTOM).save(texture)
+    # Opaque black prevents the vehicle shader's alpha-based paint tint from
+    # brightening the blackout shell. This gutter is outside all authored UVs.
+    assert min(uv[0] for *_, triangle in ownership['triangles'] for uv in triangle) > 8/SIZE
+    with Image.open(textures / 'CVUIT2.png') as image:
+        image.paste((0, 0, 0, 255), (0, 0, 8, 8))
+        image.save(textures / 'CVUIT2.png')
     (scripts / 'CVUIVWT2.txt').write_text('\n'.join(blocks))
     language = MEDIA / 'lua/shared/Translate/EN'
     language.mkdir(parents=True, exist_ok=True)
@@ -193,8 +216,11 @@ def build(source, awning, game_media):
     report = dict(scope='Opt-in offline integration payload; no runtime acceptance',
         script='Base.CVUIVWT2', preview_mod='CamperVanUI_T2Preview',
         source_ready_sha256=digest(source / 'T2_Game_Source_READY.blend'),
+        source_atlases=atlas_sources,
+        runtime_atlas_derivation='4K layout -> 2K; albedo Lanczos, semantic nearest; native vertical origin',
         vanilla_van_sha256=digest(vanilla),
-        model_count=len(rows), rendered_triangles=reference['total_triangles'],
+        model_count=len(rows), rendered_triangles=reference['total_triangles']+interior['added_triangles'],
+        interior_shell=interior,
         textures={p.name: digest(p) for p in sorted(textures.glob('CVUIT2*.png'))},
         texture_rgba8_bytes_before_mipmaps=sum(Image.open(p).width * Image.open(p).height * 4
             for p in textures.glob('CVUIT2*.png')),

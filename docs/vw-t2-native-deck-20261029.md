@@ -140,3 +140,88 @@ reported glitching bodywork. This is user-observed placement, not an independent
 readback of the Deck result file/database. They authorized a fresh isolated Mac
 retest and then fixing the reproduced visual problem. No further spawn was
 requested or performed in the Deck copy.
+
+## Mac bodywork retest and atlas correction — 2026-10-29
+
+The newly cloned private world `CVUIT2_20261029_Run2` reproduced the black/white
+bodywork patches on a fresh spawn. A save/reload with the test helper completely
+removed reproduced the same material defect. A temporary solid albedo removed
+the patches without changing geometry; the original texture was restored
+before testing the actual correction. This rules out needing a continuously
+running placement helper to reproduce the defect; it does not certify every
+possible Deck-specific rendering issue.
+
+An independent CPU raster of the installed native import reproduced the bad
+mapping. The supplied optional 2K atlas has a different island layout from the
+4K atlas used by READY/FBX UVs. Using a fresh 2K downsample of the matching 4K
+albedo corrected bumpers, wheels, trim and roof hardware in the running game.
+No mesh, skeleton, animation, master or READY file was changed.
+
+The builder now pins both 4K input hashes and derives the 2K albedo with Lanczos
+filtering and the semantic selectors with nearest-neighbor filtering. The
+native origin conversion remains necessary. Lamp masks and paint/metal/armor
+weathering are regenerated from the matching semantic map. Output resolution
+and decoded memory budget are unchanged.
+
+The new artifact regression uses an independent box-filter reference: corrected
+albedo mean channel error is 0.542/255 with 0.055% strongly different pixels;
+the rejected old atlas has error 30.174/255 and 38.91% strongly different pixels.
+All 20 Lua specs, actual bundled importer/vehicle loader and six negative
+controls pass. The new control rejects the actual stale 2K input.
+
+Native checks before the texture correction also passed driver entry at seat 0,
+engine start, short movement (journal peak 8.15 km/h), braking to zero, normal
+radial-menu driver exit, and authority-driven awning extension/stow. The saved
+vehicle reloaded without the helper; exterior submodels finished loading after
+the initial body appeared. This is bounded smoke evidence, not full steering,
+collision, passenger/rear entry, glazing, controller, multiplayer or performance
+acceptance. The user remains the source of the reported Deck placement result.
+
+### Approved exterior; requested floor and blackout shell
+
+The user reviewed the actual corrected game screenshot, approved the exterior
+and requested a floor and blacked-out interior. An inset, tapered cabin shell
+was appended to the **derived** static body FBX: 8 vertices, 24 triangles. The
+original geometry/normal/UV arrays remain unchanged prefixes, so the accepted
+exterior and all moving parts retain their existing data. No Blender process
+was used, and no source art was modified. Physics, parts, seats, storage and
+gameplay are unaffected. This remains an exterior-only real-world vehicle.
+
+The shell samples an opaque black texel in an 8x8 unused atlas gutter; opaque
+alpha prevents the stock vehicle shader from paint-tinting the dark shell.
+All authored UVs lie beyond that gutter. The first native shell candidate
+blocked the visible terrain but intersected the rounded roof edge. Its ceiling
+was then lowered/inset; the final native fit is checked separately below.
+Seven corruption controls now include the original body without the floor.
+
+The user's requested screenshots are actual CUA captures of the private game,
+not the CPU diagnostic raster or Blender renders. The MCP skill catalog lists
+an opt-in capture mode, but no PZ MCP tools are connected to this chat. No MCP
+configuration/ownership was changed to obtain the images.
+
+A bounded Deck SSH preflight timed out on this pass; no Deck files or mod/save
+lists were changed. Delivery of this correction remains pending connectivity.
+
+### Final native floor/blackout result and session cleanup
+
+The lowered/inset final shell was cold-loaded without the helper. The visible
+roof edge is clear, the rear side window void is black, and opening the native
+sliding door exposes a solid black cabin rather than terrain. The door was
+opened through the private debug console for visual inspection, not as a claim
+of normal door-interaction acceptance. The fence/character partly obscure the
+threshold; other viewing angles and physical Deck acceptance remain open.
+
+Actual screenshots and host/importer evidence are saved in
+[evidence/vw-t2-retest-20261029](evidence/vw-t2-retest-20261029/README.md).
+The final host suite passes all 20 specs; all 20 FBXs and the actual vehicle
+loader pass with seven corruption controls. Original exterior corners still
+match the authoring reference; only the 8-control-point/24-triangle shell was
+added to the derived body. Source master and READY remain untouched.
+
+The private game was saved and closed. Its as-found latest-save selection,
+options, global mod list and main CamperVanUI payload were restored from the
+preflight backup with hash verification. The corrected opt-in T2 payload stays
+in this task-owned private installation and matches the canonical common/42
+payloads; no helper is present. Run2 and the original preflight backup are
+retained for follow-up. Normal Mac data and all Deck data were untouched.
+The correction is ready for user visual feedback; Deck sync awaits connectivity.

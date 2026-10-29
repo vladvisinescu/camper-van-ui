@@ -51,8 +51,12 @@ stationary bones were merged into the fixed root: **55 bones**, with **zero
 deformation change over 101 original animation frames**. Only a derived local
 source was saved; the READY file and accepted master remain unchanged.
 
-The original 2k albedo remains untouched in the art handoff. Derived delivery
-PNGs are vertically converted for the native texture origin: the first actual
+The optional 2K maps in the art handoff do not share the READY model's atlas
+layout. Runtime albedo and semantic selectors are now downsampled from the
+matching, checksum-pinned **4K** maps; no original art is modified. Albedo uses
+Lanczos filtering and exact semantic labels use nearest-neighbor filtering.
+The delivered maps remain 2K. Derived delivery PNGs are vertically converted
+for the native texture origin: the first actual
 game render exposed the opposite convention to the offline UV assumption. Native quarter-step mask
 colors are generated from UV ownership and lamp labels; the SemanticID authoring
 palette is not treated as a PZ mask. Glass uses a neutral mask and its own part
@@ -60,6 +64,12 @@ visibility, avoiding the native six-window mask limit for eight actual panes.
 Cracked-glass shading/roll-down motion are not implemented; these panes are
 fixed glazing. Headlights/brake lamps follow native battery/bulb state. Signals
 and the work lamp remain unlit decorative surfaces.
+
+An inset black cabin shell and floor prevent terrain/daylight showing through
+the vehicle. The derived body appends 8 vertices and 24 triangles, preserving
+every original exterior vertex, normal and UV. Its opaque black texel sits in
+unused atlas padding. This is visual geometry only: native collision, seats,
+storage and camper gameplay are unchanged; there is no walkable interior.
 
 Albedo/mask/lights use 2k maps, auxiliary wear maps use 1k, and the all-clear
 overlay is 16-square. They share normalized UV coordinates. Estimated RGBA8

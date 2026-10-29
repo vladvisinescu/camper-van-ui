@@ -19,7 +19,8 @@ stock shader's **60-bone** guard rather than the authoring package's 64.
    only `previews/VWT2/`, including model registration, measured wheels, native
    mask conversion, attribution and asset hashes. Existing output files listed
    by this builder are regenerated; it performs no recursive deletion.
-3. Run `check-native.py GAME_CONTENTS EXISTING_ECJ_JAR ORIGINAL_ASSETS FRESH_OUTPUT`.
+3. With the same Pillow/numpy Python, run
+   `check-native.py GAME_CONTENTS EXISTING_ECJ_JAR ORIGINAL_ASSETS FRESH_OUTPUT`.
    It pins the existing compiler checksum and compiles development-only Java
    checks outside the payload. It uses the installed B42 importer and actual
    VehicleScript loader against the raw vanilla template bodies. It deliberately
@@ -46,6 +47,22 @@ The current builder reproduces these corrections. File-only UV checks cannot
 establish GPU texture origin, facing or appearance. Five negative controls now
 include inherited skin and the awning take, alongside seat count,
 glass parentage and the original over-budget rig.
+
+The 2026-10-29 Mac retest isolated the remaining bodywork patches to stale
+optional 2K atlases in the source handoff. The FBX UVs match the 4K layout.
+The builder now downsamples the pinned 4K albedo and SemanticID, then applies
+the native vertical conversion. `atlas_layout.py` checks alignment against an
+independent box-filter reference; the native-check runner also verifies that
+the supplied stale 2K image fails. This is the sixth negative control. The
+UV/import checks alone had not detected a mismatched texture tier.
+
+`interior_shell.py` appends an inset floor/blackout shell directly to the derived
+static body FBX, preserving the existing attribute arrays as exact prefixes.
+It does not open Blender or re-export the exterior. Twenty models and the
+55-bone animation budget remain unchanged. Native checks verify new floor/shell
+corners in addition to every original sampled corner; a seventh negative control
+rejects the original body without that shell. The opaque black gutter texel is
+also checked, because transparent padding would pick up native paint tint.
 
 The model reconciler uses the public idempotent `VehiclePart:setModelVisible` on
 a bounded cadence. `BaseVehicle.getModelInfoForPart` is private and must not be
