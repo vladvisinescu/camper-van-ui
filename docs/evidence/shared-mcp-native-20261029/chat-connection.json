@@ -1,0 +1,28 @@
+{
+  "method": "actual refreshed Codex mcp__pz_dev_bridge tools and MCP resource reader",
+  "toolNamespace": "mcp__pz_dev_bridge",
+  "statusToolSucceeded": true,
+  "sharedDescriptor": {
+    "schemaVersion": 1,
+    "generation": "40f8ae7e-5cbd-4745-9f04-c225fc5c17d3",
+    "world": "PZDevBridge_CamperVanUI",
+    "mode": "shared-read-only",
+    "queueCapacity": 8,
+    "queueWaitMs": 5000,
+    "nativeReconnect": false,
+    "clientDisconnectClosesAgent": false,
+    "mutationToolsEnabled": false
+  },
+  "status": {
+    "transportConnected": false,
+    "gameResponsive": false,
+    "ready": false,
+    "mutationToolsEnabled": false,
+    "agentBootId": null,
+    "status": null
+  },
+  "sameGenerationAsNativePass": true,
+  "chatDiscoveryAndStatusVerified": true,
+  "chatLiveWorldReadsVerified": false,
+  "gameLaunchedOrBrokerRestarted": false
+}

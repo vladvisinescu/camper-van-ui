@@ -11,9 +11,11 @@ saved/quit normally; helper removed, private options restored, and 947 shared
 source files / 15 protected files / 50 production files matched. The persistent
 broker remains running. This pass did not touch Deck or Blender.
 
-See docs/shared-mcp-native-20261029.md. Chat cached-tool refresh, NeatUI-enabled
-coexistence, reliable thumb dragging, gameplay save/reload, physical controller,
-Deck and multiplayer remain pending. SDK success is not chat-tool acceptance.
+See docs/shared-mcp-native-20261029.md. Subsequent actual chat tool refresh,
+status and shared descriptor reads passed with the same broker generation;
+live chat world reads remain pending. NeatUI-enabled coexistence, reliable thumb
+dragging, gameplay save/reload, physical controller, Deck and multiplayer remain
+pending. SDK success is not live chat-tool acceptance.
 The newer user-authorized handoff requests remembered-save startup for future
 cold boots. Its separate start host is not integrated with this shared read-only
 broker; resolve that gap before another cold boot rather than repeating manual

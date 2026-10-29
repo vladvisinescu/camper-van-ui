@@ -5,9 +5,11 @@
 The installed shared read-only MCP broker passed a fresh disposable native-game
 test with independent production SDK clients. Client A exited while B continued;
 replacement C joined the same native boot and broker generation. This validates
-the native connection and client lifetime behavior. This already-open Codex
-chat's cached tool refresh remains **unverified**: it still exposes the disabled
-old project namespace rather than the global `pz_dev_bridge` namespace.
+the native connection and client lifetime behavior. A subsequent tool refresh
+exposed `mcp__pz_dev_bridge` directly in this chat: its actual status call and
+shared-session resource succeeded with the same broker generation. Chat discovery
+and status are now verified. Live world reads through this chat remain unverified
+because the test game has already closed.
 
 The same boot supplied bounded COD-196 evidence with NeatUI absent: the dashboard
 loaded, eight equipment summaries fit, wheel and track scrolling worked, scrolled
@@ -113,10 +115,10 @@ identified in the observed UI path.
 
 ## Remaining work
 
-- Refresh the global MCP connection through the app's normal mechanism and
-  verify `pz_dev_bridge` directly in this chat. Native SDK acceptance is complete;
-  cached chat tools are a separate gate. Automated Codex-app control was denied,
-  so no UI bypass was attempted.
+- Chat discovery/status passed after the normal tool refresh, with the same
+  shared broker generation and expected no-game status. See `chat-connection.json`.
+  Live chat world reads remain a future native gate. Automated Codex-app control
+  was denied earlier; no UI bypass or broker restart was attempted.
 - The newer authorized preference is remembered-save startup for future cold
   boots. Its separate start-capable host and this eight-tool shared broker are
   not yet integrated. That handoff arrived after this game's manual start gates.
@@ -133,3 +135,9 @@ See the [evidence inventory](evidence/shared-mcp-native-20261029/README.md) and
 Jira: COD-72 moved to In Review with native result comment 10914; epic COD-63
 received comment 10915. COD-196 remains In Review with bounded UI result and
 remaining gates in comment 10916.
+
+The completion-audit session subsequently requested ownership coordination under
+the user's explicit authorization. This chat reported no running game, pending
+native run or frozen active runtime, identified the evidence/fixture to preserve,
+and reserved no runtime. That authorized status reply is separate from the
+earlier prohibition on unsolicited cross-chat completion notifications.

@@ -45,5 +45,11 @@ successful client audit, native UI observations, normal save/quit and cleanup.
   evidence; preserves the observed vanilla mannequin-zone warning.
 
 The native pass tested source `a53304e`, excluding concurrent menu icons. It did
-not sync Deck. Thumb dragging, chat cached-tool refresh and broader gameplay
-acceptance are not established by these artifacts.
+not sync Deck. Thumb dragging and broader gameplay acceptance are not established
+by these artifacts.
+
+`chat-connection.json` records the later actual Codex tool refresh: direct status
+and shared-session resource succeeded in this chat with the same broker
+generation. No game was attached, so live chat world reads remain unverified.
+Earlier audit files retain their original `chatToolRefreshVerified=false` values
+as historical results.
