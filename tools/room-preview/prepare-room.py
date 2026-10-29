@@ -8,6 +8,7 @@ import plistlib
 import re
 import shutil
 import subprocess
+import sys
 
 ROOT=Path(__file__).resolve().parents[2]
 TEST=Path('/Users/visinescu/Applications/PZ Testing')
@@ -22,12 +23,23 @@ if __name__=='__main__':
     parser.add_argument('--session',required=True,help='Unique session label; existing fixtures are never overwritten')
     parser.add_argument('--neatui',required=True,choices=('absent','present'),
                         help='Omit NeatUI entirely from this private fixture, or enable it for coexistence')
+    parser.add_argument('--pz-mcp',action='store_true',
+                        help='Add the explicitly configured read-only PZ bridge to this fresh private fixture; does not launch')
     args=parser.parse_args()
+    connection=None
+    if args.pz_mcp:
+        skill=Path('/Users/visinescu/.agents/skills/pz-dev-mcp').resolve()
+        bridge=skill.parents[1]
+        sys.path.insert(0,str(bridge/'src'))
+        from pz_dev_mcp.mod_fixture import load_connection, require_no_game, prepare_fixture
+        connection=load_connection()
+        require_no_game()
+
     if not re.fullmatch(r'[A-Za-z0-9_-]+',args.session):
         parser.error('--session must contain only letters, digits, hyphens or underscores')
     label=args.session+'_'+args.neatui
     RUN=TEST/'Sessions'/('CamperVanUI_'+label)
-    WORLD='CVUI_'+label
+    WORLD=connection['world'] if connection else 'CVUI_'+label
     helper_source=(ROOT/'tests/native/room_runtime.lua').read_text()
     old_world='"CVUIRoom_20261028_Run1"'
     assert helper_source.count(old_world)==1, 'Inspect the helper world guard before preparing a fixture'
@@ -61,6 +73,7 @@ if __name__=='__main__':
     helper.write_text(helper_source)
     enabled=['damnlib','76chevyKseries','76chevyKseriesExpanded','CamperVanUI']
     if args.neatui=='present':enabled.insert(0,'NeatUI_Framework')
+    if connection:enabled.append('PZDevBridge')
     modtext='VERSION = 1,\n\nmods\n{\n'+''.join('    mod = '+m+',\n' for m in enabled)+'}\n\nmaps\n{\n}\n'
     (mods/'default.txt').write_text(modtext)
     (saves/WORLD/'mods.txt').write_text(modtext)
@@ -79,4 +92,5 @@ if __name__=='__main__':
     info['JVMArguments']=['-debug','-nosteam','-cachedir='+str(user)]
     p.write_bytes(plistlib.dumps(info))
     (RUN/'source-preservation.json').write_text(json.dumps(manifest,indent=2)+'\n')
-    print(json.dumps({'app':str(app),'world':WORLD,'neatui':args.neatui,'preservedSourceFiles':len(manifest)}))
+    if connection:prepare_fixture(connection,app,user)
+    print(json.dumps({'app':str(app),'world':WORLD,'neatui':args.neatui,'preservedSourceFiles':len(manifest),'pzMcpReadOnly':bool(connection)}))
