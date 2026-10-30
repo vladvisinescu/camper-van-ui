@@ -1,5 +1,16 @@
 # Jira work coverage — 2026-10-31
 
+## Subsequent user acceptance
+
+- [x] General Steam Deck visual review: the user reports the delivered mod
+  "looks good so far". Recorded as checked on COD-33/183/194/196/210.
+
+This approves overall appearance, not exhaustive individual screens, T2 parts or
+animations, physical controller interactions, driving, save/reload, performance
+measurements or multiplayer. Issues remain open for their outstanding criteria.
+
+## Coverage audit
+
 Compared the repository's implemented work, current pending changes and recorded
 acceptance gaps with existing Jira issues. Missing implementation/acceptance
 coverage was added rather than treating delivery as completed gameplay testing.

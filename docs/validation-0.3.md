@@ -4,6 +4,17 @@ Host checks are automated; the checklist below tracks real game checks.
 The isolated Mac PZ Testing installation is a B42.21.0 snapshot.
 Use a backup/test save. No native runtime validation is claimed by host tests.
 
+## Steam Deck visual approval — 2026-10-31
+
+- [x] Overall appearance of the delivered mod on Steam Deck: user reported,
+  “The mod looks good so far on the deck so tick that ones off”.
+
+This is user-observed in-game visual acceptance, beyond checksum delivery and
+offline previews. It does not establish exhaustive screen-by-screen readability,
+controller interactions, driving, save/reload, measured performance or multiplayer.
+Those separate checks remain open. Recorded on COD-33/183/194/196/210; the T2
+record distinguishes this general approval from detailed part/animation checks.
+
 ## COD-196 dependency-removal acceptance — pending
 
 The 2026-10-29 source no longer depends on NeatUI; older results below describe
