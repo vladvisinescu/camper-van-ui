@@ -1,5 +1,8 @@
 # Review fixes — 2026-10-31
 
+Tracking: [COD-209](https://piurel.atlassian.net/browse/COD-209), In Review.
+Project-wide work coverage: [Jira audit](jira-coverage-20261031.md).
+
 ## Changes
 
 - Shared exterior access now requires the player and vehicle to be on the same
