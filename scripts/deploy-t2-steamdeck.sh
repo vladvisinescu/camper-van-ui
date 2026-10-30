@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Explicit opt-in T2 delivery. Never edits save/mod lists or launches the game.
+# Recovery versions are retained locally when needed; deployments create no Deck backups.
 set -euo pipefail
 REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 SOURCE="${REPO_ROOT}/previews/VWT2"
@@ -17,11 +18,6 @@ ssh -o BatchMode=yes -o ConnectTimeout=8 steamdeck "set -eu
  test ! -L '${DEST}/42'
  if pgrep -f '[P]rojectZomboid64|[z]ombie.gameStates.MainScreenState' >/dev/null; then
    echo 'Game running: defer T2 synchronization'; exit 1
- fi
- if test -d '${DEST}'; then
-   backup='${PZ_ROOT}/CamperVanUI-backups/T2-'\$(date +%Y%m%d-%H%M%S)
-   mkdir -p \"\${backup}\"
-   cp -a '${DEST}/.' \"\${backup}/\"
  fi
  mkdir -p '${DEST}/common' '${DEST}/42'"
 for payload in common 42; do
