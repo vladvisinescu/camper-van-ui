@@ -29,6 +29,8 @@ local vehicle={getScript=function() return script end,getSeat=function() return 
 local localPlayer=true
 local player={getVehicle=function() return current end,isDead=function() return false end,
  getPlayerNum=function() return 0 end,isLocalPlayer=function() return localPlayer end}
+vehicle.getZ=function() return 0 end
+player.getZ=function() return 0 end
 assert(Rear.seat(vehicle)==2 and not Rear.reason(player,vehicle))
 locked=true;assert(Rear.reason(player,vehicle));locked=false
 stopped=false;assert(Rear.reason(player,vehicle));stopped=true

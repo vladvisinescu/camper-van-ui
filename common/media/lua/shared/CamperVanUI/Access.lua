@@ -2,7 +2,9 @@ local Definitions = require "CamperVanUI/Definitions"
 local Access = {}
 function Access.near(player, vehicle)
     local profile = Definitions.profile(vehicle)
-    return profile and vehicle:isInArea(profile.area or "TruckBed", player)
+    -- Native isInArea checks X/Y only; exterior work must also be on this floor.
+    return profile and player and math.floor(player:getZ()) == math.floor(vehicle:getZ())
+        and vehicle:isInArea(profile.area or "TruckBed", player)
 end
 function Access.outsideReason(player, vehicle)
     if player:getVehicle() then return "Get out and work beside the camper." end

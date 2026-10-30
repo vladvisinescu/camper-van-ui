@@ -22,12 +22,14 @@ local vehicle = {
         getCondition=function() return ({80,40,0})[index+1] end,
     } end,
 }
+vehicle.getZ = function() return 0 end
 local current = vehicle
 local player = {
     getVehicle = function() return current end,
     isDead = function() return false end,
     getPlayerNum = function() return 0 end,
 }
+player.getZ = function() return 0 end
 local Service = require 'CamperVanUI/Service'
 local reconcile,temperature=Service.reconcile,Service.temperature
 Service.reconcile=function() error('public read reconciled cargo') end

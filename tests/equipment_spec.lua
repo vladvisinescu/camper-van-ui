@@ -81,6 +81,7 @@ local function world()
     function vehicle:getY() return 0 end
     function vehicle:getZ() return 0 end
     local player={}
+    function player:getZ() return self.z or 0 end
     function player:isDead() return false end
     function player:getInventory() return inventory end
     function player:getVehicle() return self.vehicle end
@@ -633,3 +634,41 @@ do
     assert(mounts.CVUIMicrowave.md.remaining==0,'manual stop clears the cycle')
 end
 print('native scheduling: passed (cold engine, battery-only cutoff, idle/client isolation, rain/solar and partial-minute debit)')
+
+-- isInArea deliberately ignores height, matching the native X/Y-only API.
+do
+    local player,vehicle,inventory,storage,mounts=world()
+    local Access=require 'CamperVanUI/Access'
+    local mattress=item('Base.Mattress',8);inventory:AddItem(mattress)
+    for _,z in ipairs({1,-1}) do
+        player.z=z
+        assert(not Access.near(player,vehicle),'another floor cannot reach the access area')
+        assert(not Service.microwaveAccessible(player,vehicle),'another floor cannot access the microwave')
+        assert(not Service.apply(player,vehicle,'bed','install',mattress),'completion rechecks height')
+        assert(mattress:getContainer()==inventory and not mounts.CVUIBed.item)
+        assert(storage.capacity==130,'rejected completion preserves cargo')
+    end
+    player.z=0.8
+    assert(Service.apply(player,vehicle,'bed','install',mattress),'same floor allows fractional height')
+    player.z=1
+    assert(not Service.apply(player,vehicle,'bed','remove'),'cannot remove equipment from upstairs')
+    assert(mounts.CVUIBed.item==mattress and storage.capacity==105)
+    player.z=0
+    assert(Service.apply(player,vehicle,'bed','remove'))
+end
+-- Selection must find an empty usable tank regardless of inventory order.
+do
+    local player,vehicle,inventory,_,mounts=world()
+    player.getPerkLevel=function() return 2 end
+    mounts.CVUIWater=part()
+    local filled=vessel('CamperVanUI.WaterTank',40,{Water=5})
+    local damaged=vessel('CamperVanUI.WaterTank',40);damaged.condition=0
+    local empty=vessel('CamperVanUI.WaterTank',40)
+    inventory:AddItem(filled);inventory:AddItem(damaged);inventory:AddItem(empty)
+    assert(Equipment.findItem(player,'water')==empty)
+    assert(Service.apply(player,vehicle,'water','install',Equipment.findItem(player,'water')))
+    assert(mounts.CVUIWater.item==empty and filled:getContainer()==inventory)
+    assert(filled.fc:getAmount()==5,'selection preserves the filled tank')
+    assert(not Equipment.findItem(player,'water'),'filled and damaged tanks are not candidates')
+end
+print('review regressions: passed (floor validation, authoritative rejection and empty-tank selection)')

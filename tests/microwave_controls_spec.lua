@@ -27,6 +27,8 @@ player.isDead=function() return false end
 local near=true
 vehicle.isStopped=function() return true end
 vehicle.isInArea=function() return near end
+vehicle.getZ=function() return 0 end
+player.getZ=function() return 0 end
 local realService=require 'CamperVanUI/Service'
 local calls={}
 package.loaded['CamperVanUI/Service']={microwaveAccessible=realService.microwaveAccessible,reason=function(_,_,key,op)

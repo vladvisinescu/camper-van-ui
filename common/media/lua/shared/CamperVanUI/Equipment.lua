@@ -40,7 +40,10 @@ function Equipment.findItem(player, key)
     local items = player:getInventory():getItems()
     for i = 0, items:size() - 1 do
         local item = items:get(i)
-        if Equipment.accepts(key, item) and item:getCondition() > 0 then return item end
+        if Equipment.accepts(key, item) and item:getCondition() > 0 then
+            local fluid = key == "water" and item:getFluidContainer()
+            if key ~= "water" or (fluid and fluid:isEmpty()) then return item end
+        end
     end
 end
 
