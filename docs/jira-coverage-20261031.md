@@ -2,12 +2,14 @@
 
 ## Subsequent user acceptance
 
-- [x] General Steam Deck visual review: the user reports the delivered mod
-  "looks good so far". Recorded as checked on COD-33/183/194/196/210.
+- [x] General Steam Deck visual review.
+- [x] Normal Steam Deck controller use.
+- [x] General gameplay.
+- [x] Save, quit and reload with expected state retained.
 
-This approves overall appearance, not exhaustive individual screens, T2 parts or
-animations, physical controller interactions, driving, save/reload, performance
-measurements or multiplayer. Issues remain open for their outstanding criteria.
+Confirmed directly by the user; recorded on COD-33/183/193/194/196/209/210/212.
+These gates are passed for the user's tested setup. Remaining multiplayer,
+other-profile/edge-case and measured-performance criteria are tracked separately.
 
 ## Coverage audit
 
