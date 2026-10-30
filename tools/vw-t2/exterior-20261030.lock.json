@@ -1,0 +1,16 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "8b13d5ac97e4915089131c02c6616ba9b79e31230a66d5f2dd04423642769e29",
+  "ready_sha256": "ca1837669ad398f0806bab5e21d0a6ceb2479f4897a23bf01b3a3b12ccd7cbb4",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "47cb83aef4b809e55d8539fbb09619b037b3ce6e4492dcc2472516deb208b8c8",
+    "T2_SemanticID_4k.png": "075797cc9e7881e37d053b6835e72a7353d5b7cec6631ce75a242cb889c86f16"
+  },
+  "changes": [
+    "Wraparound blue plating",
+    "Sparse headlight, indicator and rear-lamp guards",
+    "Antenna centered on rear work-light housing"
+  ],
+  "game_testing": false
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "T2 restrained contact shading and material readability",
+  "ready_sha256": "ca1837669ad398f0806bab5e21d0a6ceb2479f4897a23bf01b3a3b12ccd7cbb4",
+  "albedo_sha256": "47cb83aef4b809e55d8539fbb09619b037b3ce6e4492dcc2472516deb208b8c8",
+  "semantic_sha256": "075797cc9e7881e37d053b6835e72a7353d5b7cec6631ce75a242cb889c86f16",
+  "ao_sha256": "ec5ecd24625d538e1d42721acf7082915ac4fc9bf455d2941ed7559998094875",
+  "settings": {
+    "ao_strength": {
+      "Paint": 0.42,
+      "Armor": 0.36,
+      "Metal": 0.33,
+      "Rubber": 0.2,
+      "Equipment": 0.35
+    },
+    "white_paint_rolloff": 0.075,
+    "armor_contrast": 0.02,
+    "metal_lift": 0,
+    "glass_tone_mix": 0.18,
+    "glass_tone": [
+      0.2,
+      0.28,
+      0.32
+    ],
+    "guard_gray": [
+      0.25,
+      0.27,
+      0.29
+    ],
+    "guard_owner_prefixes": [
+      "Front bumper guard |",
+      "Rear engine guard |",
+      "Headlight left |",
+      "Headlight right |",
+      "Indicator left |",
+      "Indicator right |",
+      "Rear lamp left |",
+      "Rear lamp right |"
+    ]
+  }
+}

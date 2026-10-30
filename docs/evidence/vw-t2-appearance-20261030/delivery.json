@@ -1,0 +1,9 @@
+{
+  "status": "Synced to Deck; common/ and 42/ checksum parity verified",
+  "package_sha256": "809edb8f2758ed60091733be0853b07e75ba3af1d8602a6244f64ede40373908",
+  "payload_files": 34,
+  "game_launched": false,
+  "deployed": true,
+  "global_preview_enabled": true,
+  "mod_save_lists_changed": false
+}

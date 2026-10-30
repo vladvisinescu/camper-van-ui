@@ -1,0 +1,14 @@
+{
+  "geometry_and_animation_hashes_unchanged": 20,
+  "only_changed_runtime_texture": "CVUIT2.png",
+  "decoded_texture_bytes_unchanged": 62915584,
+  "alpha_unchanged": true,
+  "optics_wheels_cloth_decals_unchanged": true,
+  "protected_pixels": 166600,
+  "blackout_texel_unchanged": true,
+  "negative_controls": [
+    "changed alpha",
+    "changed headlight texel"
+  ],
+  "native_game": false
+}

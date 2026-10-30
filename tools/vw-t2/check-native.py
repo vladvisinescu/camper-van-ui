@@ -1,6 +1,6 @@
 """Compile/run file-only Java checks using an existing local game and compiler.
 
-Usage: python check-native.py GAME_CONTENTS ECJ_JAR ORIGINAL_ASSETS OUTPUT_DIRECTORY
+Usage: python check-native.py GAME_CONTENTS ECJ_JAR ORIGINAL_ASSETS OUTPUT_DIRECTORY [KNOWN_STALE_PNG]
 No downloads, game launch, installation or generated classes in the payload.
 """
 from pathlib import Path
@@ -12,18 +12,23 @@ from PIL import Image
 from atlas_layout import check_atlas
 
 root = Path(__file__).resolve().parents[2]
-game, compiler, source, out = [Path(p).resolve() for p in sys.argv[1:]]
+assert len(sys.argv) in (5, 6, 8), 'Expected game, compiler, source, output; optional stale atlas, appearance lock, AO'
+game, compiler, source, out = [Path(p).resolve() for p in sys.argv[1:5]]
+# A newly baked 2K tier can share the correct layout. Retain the actual known
+# stale input as the negative control when validating a reviewed derivative.
+stale_source = Path(sys.argv[5]).resolve() if len(sys.argv) >= 6 else source / 'textures/T2_Albedo_2k.png'
+appearance_lock, contact_ao = (Path(sys.argv[6]), Path(sys.argv[7])) if len(sys.argv) == 8 else (None, None)
 assert hashlib.sha256(compiler.read_bytes()).hexdigest() == '14c46ddc2e511c46c998da728f6a80f13a689c920f3832402f7ad150f6a6188d'
 out.mkdir(parents=True, exist_ok=False)
 runtime_atlas = root / 'previews/VWT2/common/media/textures/Vehicles/CVUIT2.png'
-atlas_report = check_atlas(source, runtime_atlas)
+atlas_report = check_atlas(source, runtime_atlas, appearance_lock, contact_ao)
 stale_atlas = out / 'stale-optional-2k.png'
-with Image.open(source / 'textures/T2_Albedo_2k.png') as image:
+with Image.open(stale_source) as image:
     stale = image.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
     stale.paste((0, 0, 0, 255), (0, 0, 8, 8))
     stale.save(stale_atlas)
 try:
-    check_atlas(source, stale_atlas)
+    check_atlas(source, stale_atlas, appearance_lock, contact_ao)
 except AssertionError as rejected:
     (out / 'stale-atlas.txt').write_text(str(rejected) + '\n')
 else:

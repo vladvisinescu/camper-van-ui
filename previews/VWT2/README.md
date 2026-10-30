@@ -33,6 +33,11 @@ deployer still handles only the main mod. Neither script enables this new mod.
   blocked while extended or moving; towing/external movement requests retraction.
 - Independent intact/missing/broken glass visibility. Protective bars belong
   to the solid door/hardware meshes and remain when glass is removed.
+- The 2026-10-30 exterior revision wraps blue plating around both ends, adds
+  sparse solid-bar lamp cages and mounts the antenna above the rear work light.
+  The new hatch trim follows the hatch. This revision is file-validated and
+  synced to Deck with common/42 checksum parity; Deck appearance/performance
+  acceptance is pending.
 
 The roof generator, LPG bottle, jerrycan, boxes, medical box, filler and work
 light are decorative. They grant no installed equipment, free fuel, storage,

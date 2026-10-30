@@ -1,0 +1,124 @@
+{
+  "scope": "Blender review only; no game assets, game state or deployment changed",
+  "source_sha256": "8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539",
+  "original_meshes_preserved": 463,
+  "new_panels": 9,
+  "plate_thickness_m": 0.008,
+  "body_standoff_m": 0.018,
+  "lamps": [
+    {
+      "name": "Front right headlight bezel",
+      "source_region": 19800,
+      "bounds": [
+        [
+          -0.7017276287078857,
+          -2.0730767250061035,
+          0.7239665985107422
+        ],
+        [
+          -0.46547651290893555,
+          -1.9941550493240356,
+          0.9592006802558899
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.017,
+      "depth_preserved": true
+    },
+    {
+      "name": "Front left headlight bezel",
+      "source_region": 30734,
+      "bounds": [
+        [
+          0.46547746658325195,
+          -2.0730767250061035,
+          0.723966658115387
+        ],
+        [
+          0.7017292976379395,
+          -1.9941550493240356,
+          0.9592006802558899
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.017,
+      "depth_preserved": true
+    },
+    {
+      "name": "Front right indicator",
+      "source_region": 4512,
+      "bounds": [
+        [
+          -0.7584934234619141,
+          -2.0362961292266846,
+          0.5277231335639954
+        ],
+        [
+          -0.589937686920166,
+          -1.9685535430908203,
+          0.5926180481910706
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.014,
+      "depth_preserved": true
+    },
+    {
+      "name": "Front left indicator",
+      "source_region": 8533,
+      "bounds": [
+        [
+          0.5899391174316406,
+          -2.0362961292266846,
+          0.5277231335639954
+        ],
+        [
+          0.7584948539733887,
+          -1.9685535430908203,
+          0.5926180481910706
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.014,
+      "depth_preserved": true
+    },
+    {
+      "name": "Rear right lamp",
+      "source_region": 21306,
+      "bounds": [
+        [
+          -0.8023393154144287,
+          2.0128591060638428,
+          0.566057026386261
+        ],
+        [
+          -0.7120034694671631,
+          2.066624402999878,
+          0.9007093906402588
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.014,
+      "depth_preserved": true
+    },
+    {
+      "name": "Rear left lamp",
+      "source_region": 32252,
+      "bounds": [
+        [
+          0.7120041847229004,
+          2.0128591060638428,
+          0.566057026386261
+        ],
+        [
+          0.8023409843444824,
+          2.066624402999878,
+          0.9007093906402588
+        ]
+      ],
+      "minimum_aperture_margin_m": 0.014,
+      "depth_preserved": true
+    }
+  ],
+  "preserved_apertures": [
+    "front cooling grille",
+    "front number plate",
+    "rear number plate"
+  ],
+  "rear_hatch_seam_preserved": true
+}

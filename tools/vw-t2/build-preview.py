@@ -22,12 +22,19 @@ SIZE = 2048
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def build(source, awning, game_media):
+def build(source, awning, game_media, source_lock=None, appearance_lock=None, contact_ao=None):
     exports = json.loads((source / 'exports.json').read_text())
     reference = json.loads((source / 'integration-reference.json').read_text())
     atlas = json.loads((source / 'atlas.json').read_text())
     reduction = json.loads((awning / 'awning-reduction.json').read_text())
-    assert digest(source / 'T2_Game_Source_READY.blend') == 'fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f'
+    original_ready = 'fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f'
+    lock = json.loads(source_lock.read_text()) if source_lock else None
+    if lock:
+        assert lock['base_ready_sha256'] == original_ready
+        assert lock['scope'] == 'Reviewed T2 exterior derivative; offline staging only'
+    expected_ready = lock['ready_sha256'] if lock else original_ready
+    assert digest(source / 'T2_Game_Source_READY.blend') == expected_ready
+    assert reduction['source_sha256'] == expected_ready, 'Awning must use the same READY source and atlas'
     assert reduction['maximum_deformation_change_m'] < 1e-6 and reduction['native_bones'] <= 60
     assert digest(awning / 'CVUIT2_Awning_Closing.fbx') == reduction['fbx_sha256']
     models = MEDIA / 'models_X/vehicles/CVUIT2'
@@ -65,10 +72,20 @@ def build(source, awning, game_media):
         albedo.name: '29096b29f37a2240e1560126d4da9eb47be669e1e647cc23d728bb81e01696be',
         semantic_path.name: 'd397110d185a3b8d6e955d79c04c19975523201aa8767976f0c96e8e1d637562',
     }
+    if lock:
+        atlas_sources = lock['atlas_sha256']
     for path in (albedo, semantic_path):
         assert digest(path) == atlas_sources[path.name], path.name
         assert Image.open(path).size == (4096, 4096)
-    Image.open(albedo).convert('RGBA').resize((SIZE, SIZE), Image.Resampling.LANCZOS).save(textures / 'CVUIT2.png')
+    base = Image.open(albedo).convert('RGBA').resize((SIZE, SIZE), Image.Resampling.LANCZOS)
+    appearance_report = None
+    assert bool(appearance_lock) == bool(contact_ao), 'Appearance lock and contact AO must be supplied together'
+    if appearance_lock:
+        from appearance import load_inputs, enhance
+        style, semantic, ao, palette, guards = load_inputs(source, appearance_lock, contact_ao)
+        base, appearance_report = enhance(base, semantic, ao, palette, style['settings'], guards)
+        appearance_report.update(lock_sha256=digest(appearance_lock), ao_sha256=digest(contact_ao))
+    base.save(textures / 'CVUIT2.png')
 
     # Native B42 vehicle.frag quarter-step zone colors. SemanticID is never
     # shipped as a native mask. Rasterize ownership first, then optical labels.
@@ -216,6 +233,8 @@ def build(source, awning, game_media):
     report = dict(scope='Opt-in offline integration payload; no runtime acceptance',
         script='Base.CVUIVWT2', preview_mod='CamperVanUI_T2Preview',
         source_ready_sha256=digest(source / 'T2_Game_Source_READY.blend'),
+        source_lock_sha256=digest(source_lock) if source_lock else None,
+        appearance=appearance_report,
         source_atlases=atlas_sources,
         runtime_atlas_derivation='4K layout -> 2K; albedo Lanczos, semantic nearest; native vertical origin',
         vanilla_van_sha256=digest(vanilla),
@@ -230,4 +249,15 @@ def build(source, awning, game_media):
     print('T2_PREVIEW_BUILT', len(rows), 'models; 2k native masks; no game/deployment')
 
 if __name__ == '__main__':
-    build(Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve())
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source', type=Path)
+    parser.add_argument('awning', type=Path)
+    parser.add_argument('game_media', type=Path)
+    parser.add_argument('--source-lock', type=Path,
+                        help='Explicit checksum lock for a reviewed derivative; original pins remain the default')
+    parser.add_argument('--appearance-lock', type=Path)
+    parser.add_argument('--contact-ao', type=Path)
+    args = parser.parse_args()
+    build(args.source.resolve(), args.awning.resolve(), args.game_media.resolve(), args.source_lock,
+          args.appearance_lock, args.contact_ao)

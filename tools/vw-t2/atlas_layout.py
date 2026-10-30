@@ -7,9 +7,15 @@ from PIL import Image
 import numpy as np
 
 
-def check_atlas(source, runtime):
+def check_atlas(source, runtime, appearance_lock=None, contact_ao=None):
     with Image.open(source / 'textures/T2_Albedo_4k.png') as image:
         reference = np.array(image.convert('RGBA').resize((2048, 2048), Image.Resampling.BOX)).astype(np.int16)
+    if appearance_lock:
+        from appearance import load_inputs, enhance
+        style, semantic, ao, palette, guards = load_inputs(source, appearance_lock, contact_ao,
+                                                   ao_filter=Image.Resampling.BOX)
+        reference = np.array(enhance(Image.fromarray(reference.astype(np.uint8)), semantic, ao,
+                                     palette, style['settings'], guards)[0]).astype(np.int16)
     with Image.open(runtime) as image:
         assert image.size == (2048, 2048), 'Runtime atlas must remain 2K'
         # Runtime PNG rows use the opposite origin from the authoring tier.

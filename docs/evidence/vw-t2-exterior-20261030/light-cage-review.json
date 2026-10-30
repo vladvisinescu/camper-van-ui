@@ -1,0 +1,80 @@
+{
+  "scope": "Blender visual review only",
+  "source_file": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-plating-review/T2_Wraparound_Plating_REVIEW.blend",
+  "source_sha256": "e592e1a0360d94d9bcf192db0465ba6d01ff44f623af8fbb32822890355e5d30",
+  "protected_meshes_unchanged": 562,
+  "cages": [
+    {
+      "lamp": "Headlight right",
+      "internal_bars": 3,
+      "bar_diameter_m": 0.015,
+      "minimum_lens_plane_clearance_m": 0.02999990463256852,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wire_mesh": false
+    },
+    {
+      "lamp": "Headlight left",
+      "internal_bars": 3,
+      "bar_diameter_m": 0.015,
+      "minimum_lens_plane_clearance_m": 0.02999990463256852,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wire_mesh": false
+    },
+    {
+      "lamp": "Indicator right",
+      "internal_bars": 1,
+      "bar_diameter_m": 0.012,
+      "minimum_lens_plane_clearance_m": 0.030000013351440646,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wire_mesh": false
+    },
+    {
+      "lamp": "Indicator left",
+      "internal_bars": 1,
+      "bar_diameter_m": 0.012,
+      "minimum_lens_plane_clearance_m": 0.030000013351440646,
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "wire_mesh": false
+    },
+    {
+      "lamp": "Rear lamp right",
+      "internal_bars": 3,
+      "bar_diameter_m": 0.015,
+      "minimum_lens_plane_clearance_m": 0.03000002384185807,
+      "normal": [
+        -0.3872324824333191,
+        0.9219821095466614,
+        0.0
+      ],
+      "wire_mesh": false
+    },
+    {
+      "lamp": "Rear lamp left",
+      "internal_bars": 3,
+      "bar_diameter_m": 0.015,
+      "minimum_lens_plane_clearance_m": 0.029999964237213295,
+      "normal": [
+        0.3872324824333191,
+        0.9219821095466614,
+        0.0
+      ],
+      "wire_mesh": false
+    }
+  ]
+}

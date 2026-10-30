@@ -1,0 +1,16 @@
+{
+  "translation_m": [
+    0.550000011920929,
+    0.22500014305114746,
+    0.05800008773803711
+  ],
+  "target_foot_m": [
+    0.0,
+    1.7549999952316284,
+    2.239000082015991
+  ],
+  "antenna_meshes_moved": 7,
+  "other_object_transforms_unchanged": 652,
+  "source": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-deck-prep-20261030/T2_Plating_Cages_Antenna_REVIEW.blend",
+  "game_testing": false
+}

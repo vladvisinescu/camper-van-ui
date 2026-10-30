@@ -1,0 +1,12 @@
+{
+  "status": "Synced to Deck; common/ and 42/ checksum parity verified",
+  "package": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-deck-prep-20261030/CamperVanUI_T2Preview-20261030.tar.gz",
+  "package_sha256": "6e05cfd65adfd70eea5c55b76759f4bdca888e0d52bbcd4a6aa5f742c9481b28",
+  "payload_files": 34,
+  "native_report": "docs/evidence/vw-t2-exterior-20261030/native-validation.json",
+  "game_launched": false,
+  "deck_contacted": true,
+  "mod_save_lists_changed": false,
+  "deployed": true,
+  "global_preview_enabled": true
+}

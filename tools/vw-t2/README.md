@@ -69,3 +69,70 @@ a bounded cadence. `BaseVehicle.getModelInfoForPart` is private and must not be
 called from Lua. Native spawn tracking also covers vehicles loaded from saves.
 The development fixture in `tests/native/t2_runtime.lua` is world-gated and
 accepts only fixed command names; never copy it into a delivered mod.
+
+## Reviewed exterior derivative — 2026-10-30
+
+`plating-review.py`, `light-cage-review.py` and `antenna-worklight-review.py`
+create successive independent Blender review copies. Run only in background
+Blender. The original accepted master and READY file remain read-only.
+`prepare-review-assets.py` adapts the established upstream preparation stages
+without editing their files; the rear hatch trim/fasteners follow the hatch,
+while fixed front/rear plating joins the body to keep every mesh below the
+native 65,000-vertex limit. See `docs/vw-t2-exterior-deck-prep-20261030.md`.
+
+For this derivative, pass `--source-lock tools/vw-t2/exterior-20261030.lock.json`
+to `build-preview.py`. The original hardcoded source pins remain the default;
+the explicit lock pins the reviewed derivative's READY and both 4K atlas hashes.
+The awning reduction must come from that same READY file. Pass the original
+known-stale `T2_Albedo_2k.png` as the fifth argument to `check-native.py`, since
+the new bake's optional 2K tier can now be correctly aligned.
+
+## Runtime texture readability pass
+
+`bake-contact-ao.py` bakes 120 mm contact AO from the existing READY UV layout.
+It isolates fixed/moving groups and excludes glass, wheels, awning and studio
+floor. `appearance.py` applies restrained shading/tonal changes and ownership-
+selected graphite front/rear bars. Both the treatment and inputs are pinned in
+`appearance-20261030.lock.json`; supply it with `--appearance-lock` and the
+`docs/evidence/vw-t2-appearance-20261030/contact-ao-4k.png` input with
+`--contact-ao` to the builder. No appearance arguments retains the unprocessed
+exterior build. The native checker accepts the same two paths after the known
+stale PNG argument, preserving independent atlas-layout checking.
+
+`check-appearance.py` compares real output pixels/model hashes against the
+preceding payload, including alpha and headlight corruption controls.
+`render-appearance-review.py` creates stepped-diffuse Blender comparisons at
+1280×800 without PBR reflection detail; these are not game captures. See
+`docs/vw-t2-appearance-20261030.md` for evidence and current delivery status.
+
+## Repository-local authoring inputs and cleanup
+
+All current T2 rebuild dependencies now live in this repository folder:
+
+- `.local/vw-t2-source/`: original approved exterior master, source inventory,
+  original model source, provenance and attribution, and original handoff
+  (READY, models, textures and reference metadata). `local-source-sha256.json`
+  inventories copied assets. External originals were copied, not removed.
+- `.local/t2-deck-prep-20261030/`: combined plating/cages/antenna review,
+  current READY and exported assets. Preserve these retained inputs.
+- `.local/t2-appearance-20261030/`: editable appearance review; the appearance
+  AO input is also retained in `docs/evidence/vw-t2-appearance-20261030/`.
+- `tools/vw-t2/authoring/`: locally maintained copies of the upstream prepare,
+  bake, rig, export, roof and corner scripts. The wrapper uses these scripts and
+  the local source inventory; no sibling project checkout is required.
+
+`.local/` is Git-ignored and excluded from deployment. These retained inputs
+need their own intentional backup; a Git clone alone does not restore them.
+
+Recreate the disposable `T2_Prepared_Bake.blend`, `T2_Atlased.blend` and
+`T2_Game_Source.blend` checkpoints with:
+
+```sh
+python3 tools/vw-t2/regenerate-intermediates.py .local/t2-rebuild-check
+```
+
+Use a fresh output directory. This runs background Blender with factory startup
+and automatic script execution disabled, leaving live Blender and game files
+untouched. The macOS Blender executable is currently expected at
+`/Applications/Blender.app/Contents/MacOS/Blender`.
+These checkpoints are regenerable; the current READY and review files are kept.

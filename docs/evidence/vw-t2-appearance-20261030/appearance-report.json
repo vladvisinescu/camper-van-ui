@@ -1,0 +1,34 @@
+{
+  "Paint": {
+    "pixels": 320462,
+    "mean_ao": 0.6539907455444336
+  },
+  "Armor": {
+    "pixels": 230497,
+    "mean_ao": 0.5533978343009949
+  },
+  "Metal": {
+    "pixels": 491100,
+    "mean_ao": 0.8059719204902649
+  },
+  "Rubber": {
+    "pixels": 10950,
+    "mean_ao": 0.7370010018348694
+  },
+  "Equipment": {
+    "pixels": 203685,
+    "mean_ao": 0.6213149428367615
+  },
+  "front_rear_graphite": {
+    "pixels": 60683,
+    "mean_rgb": [
+      51.770179748535156,
+      55.907283782958984,
+      60.05437469482422
+    ]
+  },
+  "alpha_unchanged": true,
+  "non_target_pixels_unchanged": true,
+  "mean_rgb_change": 2.095179796218872,
+  "maximum_rgb_change": 53
+}
