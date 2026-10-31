@@ -22,6 +22,10 @@ test -f '${PZ_ROOT}/mods/default.txt'
 test ! -L '${MOD_ROOT}'
 test ! -L '${MOD_ROOT}/common'
 test ! -L '${MOD_ROOT}/42'
+if pgrep -f '[P]rojectZomboid64|[z]ombie.gameStates.MainScreenState' >/dev/null; then
+    echo '[CamperVanUI deploy] Game running: defer synchronization' >&2
+    exit 1
+fi
 mkdir -p '${MOD_ROOT}/common' '${MOD_ROOT}/42'
 if grep -Eq '^[[:space:]]*mod = CamperVanUI,' '${PZ_ROOT}/mods/default.txt'; then
     echo '[CamperVanUI deploy] Mod enabled in default.txt.'

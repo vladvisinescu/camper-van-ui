@@ -17,7 +17,9 @@ local function copy(value,depth)
 end
 local function available(player,vehicle)
     return vehicle and vehicle:getSquare()
-        and (not vehicle.getMovingObjectIndex or vehicle:getMovingObjectIndex()~=-1)
+        -- Test loaded membership directly; a square alone can outlive removal.
+        -- Moving-object indices are not the public telemetry boundary.
+        and getCell():getVehicles():contains(vehicle)
         and Snapshot.profile(vehicle) and Snapshot.accessible(player,vehicle)
 end
 function API.getTelemetry(player,vehicle)

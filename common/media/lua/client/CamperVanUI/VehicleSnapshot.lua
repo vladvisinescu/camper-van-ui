@@ -10,6 +10,7 @@ local Rear = require "CamperVanUI/Rear"
 local Snapshot = {}
 
 function Snapshot.sleepingInBed(player, vehicle, profile)
+    if profile.recoveryOnly then return false end
     if player:getVehicle() ~= vehicle or not player.isAsleep or not player:isAsleep() then return false end
     if profile.nativeBeds then
         local occupied = vehicle:getPartForSeatContainer(vehicle:getSeat(player))
@@ -43,6 +44,7 @@ function Snapshot.read(player, vehicle, readOnly)
 
     local result = {
         name = profile.name,
+        recoveryOnly = profile.recoveryOnly == true,
         moving = math.abs(vehicle:getCurrentSpeedKmHour()) > 0.1,
         inside = player:getVehicle() == vehicle,
         equipment = {},
@@ -83,11 +85,17 @@ function Snapshot.read(player, vehicle, readOnly)
     end
     result.equipment.rain.status, result.equipment.rain.reason = Rain.status(vehicle)
     result.rainEnabled = Rain.enabled(vehicle)
+    if profile.recoveryOnly then
+        for _, key in ipairs({"rain", "solar"}) do
+            result.equipment[key].status = "Recovery only"
+            result.equipment[key].reason = "Facilities are disabled on this exterior-only vehicle."
+        end
+    end
     local tank = vehicle:getPartById("GasTank")
     result.tankFuel = tank and tank:getInventoryItem() and tank:getContainerContentAmount() or 0
     result.nativeBeds = profile.nativeBeds
     result.charge = Power.charge(vehicle)
-    result.source = Power.generator(vehicle) and "Generator" or result.charge > 0 and "Camper batteries" or "No power"
+    result.source = profile.recoveryOnly and "Facilities disabled" or Power.generator(vehicle) and "Generator" or result.charge > 0 and "Camper batteries" or "No power"
     result.storage = {}
     for _, cargo in ipairs(Cargo.parts(vehicle)) do
         if cargo:getItemContainer() then

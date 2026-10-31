@@ -1,0 +1,6 @@
+name=Camper Van UI - Vanilla Passenger Van
+id=CamperVanUI_VanSeats
+require=\CamperVanUI
+loadModAfter=CamperVanUI
+versionMin=42.20.0
+description=Optional facilities profile for the exact vanilla Base.VanSeats passenger van. Preserves native seats and cargo.

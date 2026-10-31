@@ -37,3 +37,15 @@ H.snapshot.nativeBeds={'NativeBed'};H.snapshot.equipment.bed.installed=false
 op=operations(model('bed'));assert(not op.install,'native beds stay in native mechanics')
 assert(#H.requests==0,'all model construction is presentation-only')
 print('inspector_spec: passed (all eight modules, operation contexts, native beds, independent water/rain, blocked controls)')
+H.snapshot.recoveryOnly=true;H.snapshot.inside=false
+for _,key in ipairs(E.order) do
+    H.snapshot.equipment[key].installed=true;H.snapshot.equipment[key].unconfigured=false
+    local op=operations(model(key))
+    assert(op.remove and not op.install and not op.repair and not op.start and not op.stop and not op.sleep)
+    assert(not op.fill and not op.wash and not op.enable and not op.disable and not op.refuel)
+end
+assert(operations(model('water')).draw,'recovery drain must be reachable outside')
+assert(operations(model('microwave')).inventory,'food must be recoverable before removing microwave')
+H.snapshot.equipment.bed.installed=false
+assert(#model('bed').actions==0,'missing equipment offers no new install in recovery mode')
+print('recovery inspector: only original-item removal, native draining and food retrieval exposed')

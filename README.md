@@ -9,13 +9,24 @@ Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 
 The [T2 integration preview](previews/VWT2/README.md) is a separate opt-in
 companion mod staged in this repository. It adds an exterior-only survival T2,
-native doors/glass/wheels and an animated awning, using the existing camper
-facilities. Host/file checks and a bounded isolated native smoke test pass;
-full visual, gameplay, controller and multiplayer acceptance remain open.
+native doors/glass/wheels and an animated awning. New camper facility
+installation/operation is disabled; existing mounted items remain recoverable,
+including tank contents and microwave food. The user accepted Deck appearance,
+controller use, general gameplay and save/reload on 31 October. Targeted new
+regressions, parts/animation edge cases and multiplayer are recorded separately.
 A separate Deck test save, `CVUIT2_DeckSmoke_20261029`, now contains a spawned T2.
 Choose Load to use it; the usual Continue selection and global mod list were
 preserved. It has no random spawns and uses its own optional deploy script.
 See the [native/Deck test record](docs/vw-t2-native-deck-20261029.md).
+
+## Optional vanilla passenger van addon
+
+The user-selected [VanSeats addon](addons/VanSeats/README.md) registers the exact
+vanilla `Base.VanSeats` script through the public compatibility API. It supplies
+empty native equipment mounts, preserves all six seats and uses the two middle
+seats as camper positions. Existing trunk space limits which modules fit.
+Install it separately alongside the core mod; native acceptance is recorded in
+the [closeout report](docs/closeout-20261031.md).
 
 ## Native scrolling and compact inspector — COD-196
 
@@ -33,8 +44,8 @@ explicit text retained. All eight equipment summaries fit at 1280x800.
 Host regressions and offline previews pass. A fresh isolated boot without NeatUI
 also passed bounded native UI checks: wheel/track scrolling, scrolled selection,
 compact typography and tall-row keyboard reading. Coexistence with NeatUI,
-thumb dragging, gameplay save/reload, physical controller and Deck acceptance
-remain pending. See the [native report](docs/shared-mcp-native-20261029.md).
+thumb dragging and exhaustive coexistence remain separate. The user has since
+accepted Deck controller use, gameplay and save/reload for the tested setup. See the [native report](docs/shared-mcp-native-20261029.md).
 The subsequent T2 delivery synced the current main payload to Deck; settings
 remain unchanged. See
 [implementation and acceptance notes](docs/neatui-removal-20261029.md).

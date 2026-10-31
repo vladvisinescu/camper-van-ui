@@ -37,6 +37,7 @@ local function item(fullType,weight)
     local o={fullType=fullType,weight=weight,condition=100,md={}}
     function o:getFullType() return self.fullType end
     function o:getActualWeight() return self.weight end
+    function o:getWeight() return self.weight end
     function o:getCondition() return self.condition end
     function o:getConditionMax() return 100 end
     function o:setCondition(value) self.condition=value end
@@ -672,3 +673,57 @@ do
     assert(not Equipment.findItem(player,'water'),'filled and damaged tanks are not candidates')
 end
 print('review regressions: passed (floor validation, authoritative rejection and empty-tank selection)')
+
+-- Exterior-only profiles preserve mounted items for recovery, never run facilities.
+do
+    local player,vehicle,inventory,storage,mounts=world()
+    local profile=require('CamperVanUI/Definitions').getProfile('Base.76chevyK20brickingIt')
+    profile.recoveryOnly=true
+    local b=battery(.45);b.condition=64;mounts.CVUIBattery=part(b)
+    local tank=vessel('CamperVanUI.WaterTank',40,{Water=2});mounts.CVUIWater=part(tank)
+    mounts.CVUIMicrowave.item=item('Base.Mov_Microwave',5)
+    mounts.CVUIMicrowave.md.active=true;mounts.CVUIMicrowave.md.remaining=8
+    mounts.CVUIGenerator.item=item('Base.Generator',40);mounts.CVUIGenerator.item.md.fuel=4
+    mounts.CVUIGenerator.md.active=true
+    local supply=item('Base.Mattress',8);inventory:AddItem(supply)
+    for _,op in ipairs({'install','repair','start','stop','enable','fill','wash','refuel'}) do
+        assert(not Service.apply(player,vehicle,'bed',op,supply),'recovery profile allowed '..op)
+    end
+    assert(not require('CamperVanUI/Updates').needed(vehicle),'recovery must not keep engine awake')
+    Service.update(vehicle,mounts.CVUIGenerator,1)
+    approx(b:getCurrentUsesFloat(),.45);approx(mounts.CVUIGenerator.item.md.fuel,4)
+    approx(tank.fc:getAmount(),2);assert(not mounts.CVUIGenerator.md.active)
+    assert(not mounts.CVUIMicrowave.md.active and mounts.CVUIMicrowave.md.remaining==0)
+    approx(mounts.CVUIMicrowave.container.temperature,1)
+    assert(not Service.apply(player,vehicle,'water','remove'),'filled recovery tank must be drained safely')
+    tank.condition=0 -- damaged saved tanks must still allow safe fluid recovery
+    local bottle=vessel('Base.Bottle',3);inventory:AddItem(bottle)
+    assert(Service.apply(player,vehicle,'water','draw',bottle),'outside recovery must allow native fluid transfer')
+    approx(bottle.fc:getAmount(),2)
+    assert(Service.apply(player,vehicle,'water','remove'))
+    assert(Service.apply(player,vehicle,'battery','remove'))
+    assert(inventory:getFirstTypeRecurse(b.fullType)==b and b.condition==64)
+    approx(b:getCurrentUsesFloat(),.45)
+    profile.recoveryOnly=nil
+end
+print('exterior-only recovery: passed (reject operations, no fuel/charge/water simulation, stop heating, drain/remove original items)')
+
+-- Registered tanks can differ in dry mass while retaining the 40 L contract.
+do
+    local player,vehicle,inventory,_,mounts=world()
+    player.getPerkLevel=function() return 2 end
+    mounts.CVUIWater=part()
+    Equipment.modules.water.items[#Equipment.modules.water.items+1]='Addon.HeavyTank'
+    local tank=vessel('Addon.HeavyTank',40);tank.weight=14;inventory:AddItem(tank)
+    assert(Service.apply(player,vehicle,'water','install',tank))
+    approx(tank:getWeight(),14)
+    assert(mounts.CVUIWater.md.CamperVanUIWaterDryWeight==14)
+    tank.fc:addFluid(Fluid.Water,3);Fluids.sync(vehicle);approx(tank.mountedWeight,17)
+    -- Native part ModData survives reload; repeated mass sync must not compound.
+    Fluids.sync(vehicle);approx(tank.mountedWeight,17)
+    tank.fc:removeFluid(3)
+    assert(Service.apply(player,vehicle,'water','remove'))
+    approx(tank.mountedWeight,14)
+    assert(inventory:getFirstTypeRecurse('Addon.HeavyTank')==tank)
+end
+print('compatible tank mass: original dry weight retained through mount, fluid changes, repeated sync and removal')

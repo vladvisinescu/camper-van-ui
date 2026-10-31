@@ -49,13 +49,17 @@ function Service.reason(player, vehicle, key, operation, item)
     if not part then return "Equipment slots unavailable; restart the game after updating." end
     local installed = part:getInventoryItem()
     local profile = Definitions.profile(vehicle)
+    local recoveryDraw = profile and profile.recoveryOnly and key == "water" and operation == "draw"
+    if profile and profile.recoveryOnly and operation ~= "remove" and not recoveryDraw then
+        return "This vehicle is exterior-only. Recover existing equipment; new facilities are disabled."
+    end
     if key == "bed" and profile.nativeBeds then return "Use vehicle mechanics for the original camper beds." end
     local fluidAction = operation == "fill" or operation == "draw" or operation == "wash" or operation == "refuel"
     local outside = operation == "install" or operation == "remove" or operation == "repair" or operation == "refuel"
-    if outside then
+    if outside or recoveryDraw then
         local reason = Access.outsideReason(player, vehicle)
         if reason then return reason end
-        if operation ~= "refuel" and not player:getInventory():containsTypeRecurse("Base.Screwdriver") then
+        if not recoveryDraw and operation ~= "refuel" and not player:getInventory():containsTypeRecurse("Base.Screwdriver") then
             return "Requires a screwdriver."
         end
     elseif key == "microwave" and not Service.microwaveAccessible(player, vehicle) then
@@ -137,7 +141,8 @@ function Service.temperature(vehicle)
     local part = Equipment.part(vehicle, "microwave")
     local container = part and part:getItemContainer()
     if container then
-        Service.setTemperature(container, Equipment.installed(vehicle, "microwave") and part:getModData().active)
+        local profile = Definitions.profile(vehicle)
+        Service.setTemperature(container, not (profile and profile.recoveryOnly) and Equipment.installed(vehicle, "microwave") and part:getModData().active)
     end
 end
 
@@ -150,6 +155,7 @@ function Service.apply(player, vehicle, key, operation, item)
     elseif operation == "enable" or operation == "disable" then
         Rain.setEnabled(vehicle, operation == "enable")
     elseif operation == "install" then
+        if key == "water" then part:getModData().CamperVanUIWaterDryWeight = item:getWeight() end
         player:removeFromHands(item)
         player:getInventory():DoRemoveItem(item)
         sendRemoveItemFromContainer(player:getInventory(), item)
@@ -162,7 +168,10 @@ function Service.apply(player, vehicle, key, operation, item)
     elseif operation == "remove" then
         local original = part:getInventoryItem()
         local destination = Service.removalContainer(player, vehicle, key)
-        if key == "water" then original:setWeight(8) end
+        if key == "water" then
+            original:setWeight(Fluids.dryWeight(vehicle))
+            part:getModData().CamperVanUIWaterDryWeight = nil
+        end
         part:setInventoryItem(nil)
         part:getModData().CamperVanUIInstalled = false
         if key == "rain" then Rain.setEnabled(vehicle, false) end
@@ -206,6 +215,24 @@ function Service.apply(player, vehicle, key, operation, item)
 end
 
 function Service.update(vehicle, part, elapsedMinutes)
+    local profile = Definitions.profile(vehicle)
+    if profile and profile.recoveryOnly then
+        if not isClient() then
+            for _, key in ipairs(Equipment.order) do
+                local mount = Equipment.part(vehicle, key)
+                if mount then
+                    local md = mount:getModData()
+                    if md.active or (md.remaining or 0) ~= 0 then
+                        md.active, md.remaining = false, 0
+                        vehicle:transmitPartModData(mount)
+                    end
+                end
+            end
+            Rain.reset(vehicle)
+        end
+        Service.temperature(vehicle)
+        return
+    end
     if isClient() then Service.temperature(vehicle); return end
     Rain.update(vehicle, elapsedMinutes)
     Service.reconcile(vehicle)

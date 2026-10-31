@@ -60,7 +60,14 @@ function M.build(s,player,vehicle,view)
         m.title=d.name:upper()
         local lines={Scene.status(st),d.detail}
         local spec=Equipment.modules[key]
-        if not st.installed and not st.unconfigured then
+        if s.recoveryOnly then
+            lines={"Exterior-only vehicle. Existing equipment can be recovered; new facilities are disabled."}
+            if st.installed or st.unconfigured then
+                if not s.inside then add(key,"remove","Recover "..d.name) end
+                if key=="water" then add(key,"draw","Drain tank into empty bottle") end
+                if key=="microwave" then add(key,"inventory","Recover food inventory") end
+            else lines[#lines+1]="No equipment to recover." end
+        elseif not st.installed and not st.unconfigured then
             if key=="bed" and s.nativeBeds then lines[#lines+1]="Install original beds through vehicle mechanics."
             else
                 lines[#lines+1]="Item: "..spec.name..". Tool: Screwdriver."

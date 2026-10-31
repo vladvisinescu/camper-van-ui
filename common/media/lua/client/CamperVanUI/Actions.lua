@@ -22,6 +22,8 @@ end
 -- Same eligibility checks as the installed B42.20 ISVehicleMenu. Calling
 -- onSleep alone bypasses these checks because vanilla checks them in the menu.
 function Actions.sleepReason(player, vehicle)
+    local recovery = Definitions.profile(vehicle)
+    if recovery and recovery.recoveryOnly then return "This vehicle is exterior-only; camper sleep is disabled." end
     if player:getVehicle() ~= vehicle or not vehicle:isStopped() then return "Park and get inside the truck." end
     local bed = Equipment.installed(vehicle, "bed")
     if not bed or bed:getCondition() <= 0 then return "Install a usable bed first." end

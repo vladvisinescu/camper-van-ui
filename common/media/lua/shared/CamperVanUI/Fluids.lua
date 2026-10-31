@@ -40,7 +40,9 @@ function Fluids.reason(player, vehicle, operation, item)
         if (generator:getInventoryItem():getModData().fuel or 0) >= 10 then return "Generator reserve is full." end
     else
         local tank = Equipment.installed(vehicle, "water")
-        if not tank or tank:getCondition() <= 0 then return "Install a usable water tank first." end
+        local profile = require("CamperVanUI/Definitions").profile(vehicle)
+        local recoveryDraw = operation == "draw" and profile and profile.recoveryOnly
+        if not tank or (tank:getCondition() <= 0 and not recoveryDraw) then return "Install a usable water tank first." end
         local fc = tank:getFluidContainer()
         if operation == "fill" and fc:getAmount() >= fc:getCapacity() then return "Water tank is full." end
         if operation ~= "fill" and fc:isEmpty() then return "Water tank is empty." end
@@ -71,13 +73,23 @@ function Fluids.dirtyParts(player)
     end
     return count
 end
+function Fluids.dryWeight(vehicle)
+    local part = Equipment.part(vehicle, "water")
+    local item = part and part:getInventoryItem()
+    local weight = part and part:getModData().CamperVanUIWaterDryWeight
+    if type(weight) == "number" and weight == weight and weight > 0 and weight < math.huge then return weight end
+    -- Legacy mounts predate the saved dry weight. Their real script is the
+    -- recovery baseline; do not subtract fluid from an unknown mounted value.
+    local script = item and item.getScriptItem and item:getScriptItem()
+    return script and script:getActualWeight() or 8
+end
 function Fluids.sync(vehicle)
     local part = Equipment.part(vehicle, "water")
     local item = part and part:getInventoryItem()
     if item then
         -- BaseVehicle.updateTotalMass reads mounted item.getWeight, not its
         -- fluid component. Keep that mounted-only weight equal to dry + litres.
-        item:setWeight(8 + item:getFluidContainer():getAmount())
+        item:setWeight(Fluids.dryWeight(vehicle) + item:getFluidContainer():getAmount())
         vehicle:transmitPartItem(part)
         vehicle:updateTotalMass()
     end

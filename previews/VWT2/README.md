@@ -25,7 +25,9 @@ deployer still handles only the main mod. Neither script enables this new mod.
   maintenance, headlights/brake lamps and cargo contracts derived from the
   installed B42 van. The private baseline template avoids an assumed `Van`
   template alias. All eight normal camper mount slots start empty.
-- CamperVanUI profile and existing install/remove/power/water/cooking/sleep UI.
+- Recovery-only CamperVanUI profile: remove existing mounted items, drain tanks
+  into real containers and recover microwave food. New facility installation,
+  operation and simulation are disabled by the user's 31 October design decision.
   The zero-capacity rear marker preserves the driver at seat index zero.
 - V-menu awning controls inside and beside the unlocked sliding door. Authority
   rechecks script identity, player, proximity/floor, occupancy, locks, parked
@@ -36,8 +38,9 @@ deployer still handles only the main mod. Neither script enables this new mod.
 - The 2026-10-30 exterior revision wraps blue plating around both ends, adds
   sparse solid-bar lamp cages and mounts the antenna above the rear work light.
   The new hatch trim follows the hatch. This revision is file-validated and
-  synced to Deck with common/42 checksum parity; Deck appearance/performance
-  acceptance is pending.
+  synced to Deck with common/42 checksum parity. The user accepted appearance,
+  controller use, general gameplay and save/reload; measured performance remains
+  separate.
 
 The roof generator, LPG bottle, jerrycan, boxes, medical box, filler and work
 light are decorative. They grant no installed equipment, free fuel, storage,

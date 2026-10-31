@@ -1,0 +1,113 @@
+/* Companion assets for the exact vanilla passenger van. No seat/model overrides. */
+module Base
+{
+    vehicle VanSeats
+    {
+        part CVUIBed
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = Base.Mattress,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUIMicrowave
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = Base.Mov_Microwave;Base.Mov_Microwave2,
+            container { capacity = 5, test = CamperVanUIParts.access, }
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUIGenerator
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = Base.Generator;Base.Generator_Yellow;Base.Generator_Blue;Base.Generator_Old,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+                update = CamperVanUIParts.update,
+            }
+        }
+        part CVUIBattery
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = Base.CarBattery1;Base.CarBattery2;Base.CarBattery3,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUIBattery2
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = Base.CarBattery1;Base.CarBattery2;Base.CarBattery3,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUIWater
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = CamperVanUI.WaterTank,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUISolar
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = CamperVanUI.SolarCharger,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+        part CVUIRain
+        {
+            category = nodisplay,
+            area = TruckBed,
+            itemType = CamperVanUI.RainCollector,
+            table install { test = CamperVanUIParts.panelOnly, }
+            table uninstall { test = CamperVanUIParts.panelOnly, }
+            lua
+            {
+                create = CamperVanUIParts.create,
+                init = CamperVanUIParts.init,
+            }
+        }
+    }
+}

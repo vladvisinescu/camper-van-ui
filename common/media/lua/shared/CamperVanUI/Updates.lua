@@ -5,6 +5,8 @@ local hooked = false
 
 function Updates.needed(vehicle)
     if isClient() then return false end
+    local profile = require("CamperVanUI/Definitions").profile(vehicle)
+    if profile and profile.recoveryOnly then return false end
     -- Most engine callbacks belong to vehicles without camper mounts.
     local generator = Equipment.part(vehicle, "generator")
     if not generator then return false end

@@ -4,7 +4,7 @@ local Rear = {}
 Rear.passengerId = "CVUICamperRear"
 function Rear.seat(vehicle)
     local profile = Definitions.profile(vehicle)
-    if not profile then return nil end
+    if not profile or profile.recoveryOnly then return nil end
     local fallback
     for _, id in ipairs(profile.rear) do
         local index = vehicle:getScript():getPassengerIndex(id)
@@ -18,7 +18,7 @@ end
 function Rear.occupiedBy(player)
     local vehicle = player and player:getVehicle()
     local profile = Definitions.profile(vehicle)
-    if not profile then return false end
+    if not profile or profile.recoveryOnly then return false end
     local current = vehicle:getSeat(player)
     for _, id in ipairs(profile.rear) do
         local seat = vehicle:getScript():getPassengerIndex(id)

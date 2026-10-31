@@ -61,6 +61,8 @@ local source={equipment={battery={charge=.7}},nativeBeds={"BedOne"},bad=function
 package.loaded["CamperVanUI/VehicleSnapshot"]={profile=function() return true end,
     accessible=function(player) return not player.dead end,
     read=function(_,_,readOnly) assert(readOnly);return source end}
+local removed=false
+getCell=function() return {getVehicles=function() return {contains=function(_,v) return v==vehicle and not removed end} end} end
 local player={getVehicle=function() return vehicle end,getPlayerNum=function() return 0 end}
 local opened=0
 local window={instances={},toggle=function(who,target) assert(who==player and target==vehicle);opened=opened+1 end}
@@ -78,8 +80,10 @@ player.dead=true
 assert(not API.getTelemetry(player) and not API.openDashboard(player))
 player.dead=false
 vehicle.getMovingObjectIndex=function() return -1 end
+assert(API.getTelemetry(player), "synthetic index -1 does not override actual loaded-set membership")
+removed=true
 assert(not API.getTelemetry(player), "a removed vehicle with an old square is unavailable")
-vehicle.getMovingObjectIndex=function() return 0 end
+removed=false
 vehicle.getSquare=function() return nil end
 assert(not API.getTelemetry(player), "unloaded telemetry must not fabricate last-known or live data")
 events.close()

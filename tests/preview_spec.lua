@@ -136,3 +136,15 @@ vehicle.isStopped = function() return false end
 ISVehicleMenu.showRadialMenuOutside(player)
 assert(#slices == 3, 'no microwave access while moving')
 print('preview_spec: passed (live snapshot and radial integration)')
+
+local profile=require('CamperVanUI/Definitions').getProfile(name)
+profile.recoveryOnly=true
+vehicle.isStopped=function() return true end
+visible=false
+ISVehicleMenu.showRadialMenuOutside(player)
+assert(#slices==3 and slices[2]=='Recover equipment' and slices[3]=='Recover food')
+vehicle.getPartById=originalParts
+ISVehicleMenu.showRadialMenuOutside(player)
+assert(#slices==1,'empty exterior-only vehicles expose no camper entry or equipment menu')
+profile.recoveryOnly=nil
+print('recovery radial: empty exterior-only vehicle stays native; existing equipment has recovery-only shortcuts')

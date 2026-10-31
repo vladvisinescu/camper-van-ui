@@ -27,10 +27,10 @@ function CVUIT2Parts.checkOperate(vehicle, part) return T2.canOperate(vehicle, p
 function CVUIT2Parts.tracked() return tracked end
 Events.OnSpawnVehicleEnd.Add(CVUIT2Parts.track)
 
--- Internal profile: the addon is deliberately opt-in, requiring CamperVanUI.
--- Its normal bootstrap supplies empty mount slots and all existing validation.
+-- Retain the shipped mounts/profile for lossless recovery of saved equipment.
+-- New facility installation and operation are deliberately disabled.
 local Definitions = require "CamperVanUI/Definitions"
 Definitions.profiles[T2.scriptName] = {
-    name = "Volkswagen T2 Survival", cargoPart = "TruckBed",
+    name = "Volkswagen T2 equipment recovery", cargoPart = "TruckBed", recoveryOnly = true,
     area = "SeatRearRight", door = "DoorMiddleRight", rear = {"CVUICamperRear"},
 }

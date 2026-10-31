@@ -6,6 +6,12 @@ CamperVanUI_APIClient. API version is independent of the mod version. Always
 check hasCapability; getCapabilities returns a copy. No new mod dependency is
 introduced. There are no public gameplay mutation methods.
 
+## Scope decision — 31 October 2026
+
+Read-only telemetry and compatibility registration are active. Further dashboard-
+access integration is permanently **Won't do** (COD-218). The shipped dashboard
+methods and capability below remain available for existing consumers.
+
 ## Client presentation
 
 `getTelemetry(player, vehicle?)` defaults to the player's current vehicle.
@@ -62,7 +68,19 @@ item type. Batteries must be native drainables; water must have an empty native
 40 L FluidContainer, retaining current capacity rules. A transient native item
 is used only at boot for validation, never retained or installed. The actual
 items and their metadata remain owned by the native installation/service path.
+Tank installation records its real empty dry weight on the vehicle part; mounted
+fluid mass adds to that value and removal restores it. Legacy mounts fall back to
+their native script dry weight. Compatible tanks are not forced to the core tank's
+8-unit dry weight.
 Optional item mods stay optional; missing scripts return useful rejection codes.
+
+## Additional vehicle addon
+
+The user selected the vanilla `Base.VanSeats` passenger van. `addons/VanSeats`
+supplies the native mounts and registers that exact script through the public
+contract. It preserves native seats and existing cargo. Install it separately on
+server and clients; it is not silently enabled by the core mod. T2 remains
+exterior-only.
 
 ## Examples and acceptance
 

@@ -1,5 +1,32 @@
 # AGENTS.md
 
+## Scoped closeout resumption — 2026-10-31
+
+The user explicitly resumed read-only telemetry and compatible-item/profile
+registration under COD-41/46/47, plus COD-209/210/212 and supporting COD-211
+rebuild validation. Native tests in new disposable Mac PZ Testing fixtures are
+authorized; coordinate ownership and preserve normal Mac data, live Blender and
+current Deck sessions. Do not infer a broader PZ MCP project resumption.
+
+The user chose the exact vanilla `Base.VanSeats` passenger van as one additional
+vehicle. Its optional addon must preserve all six seats/native seat indices and
+existing cargo. Only the native middle seats have usable outside positions;
+registration alone does not supply missing vehicle-script assets.
+
+Further dashboard-access integration is permanently Won't do (COD-218). Retain
+already-shipped API methods/capability for existing consumers; do not remove them.
+The user approved T2 exterior-only with existing-item recovery: prohibit new
+facility installs/operation/simulation, preserve mounted items and allow safe
+removal, native tank draining and food retrieval. No new T2 facility compatibility
+or interior map is authorized.
+
+User-observed Deck appearance, controller use, general gameplay and save/quit/
+reload have passed for the tested setup. Preserve those results; run only specific
+new regressions with a concrete reason. Deploy runtime changes through scoped
+checksum sync only while the game is closed, preserving enabled lists and saves.
+See docs/closeout-20261031.md for current evidence and remaining work.
+
+
 ## Shared MCP native acceptance — 2026-10-29
 
 The authorized fresh disposable NeatUI-absent fixture passed shared read-only
