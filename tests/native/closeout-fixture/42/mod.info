@@ -1,0 +1,4 @@
+name=Private CamperVanUI closeout fixture
+id=CVUICloseoutFixture
+require=\CamperVanUI
+loadModAfter=CamperVanUI,CamperVanUI_VanSeats,CamperVanUI_T2Preview

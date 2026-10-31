@@ -1,0 +1,28 @@
+00:00.218  blend            | Read blend: "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-rebuild-closeout-20261031-native/assets/T2_Prepared_Bake.blend"
+/Users/visinescu/Zomboid/mods/CamperVanUI/tools/vw-t2/authoring/bake-game-atlas.py:60: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:continue
+BAKE_BEGIN Albedo
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE Albedo
+BAKE_BEGIN Roughness
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE Roughness
+BAKE_BEGIN Metallic
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE Metallic
+BAKE_BEGIN Opacity
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE Opacity
+BAKE_BEGIN SemanticID
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE SemanticID
+BAKE_BEGIN Normal
+Info: Baking map saved to internal image, save it externally or pack it
+BAKE_DONE Normal
+/Users/visinescu/Zomboid/mods/CamperVanUI/tools/vw-t2/authoring/bake-game-atlas.py:139: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True;nodes,links=mat.node_tree.nodes,mat.node_tree.links
+Info: Saved as "T2_Atlased.blend"
+ATLAS_COMPLETE 652 88847
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:30:33)
+
+Blender quit

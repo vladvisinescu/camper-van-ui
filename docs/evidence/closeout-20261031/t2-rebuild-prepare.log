@@ -1,0 +1,658 @@
+00:00.321  blend            | Read blend: "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-deck-prep-20261030/T2_Plating_Cages_Antenna_REVIEW.blend"
+REDUCED T2 source | DoorFrontRight {'before': 5440, 'after': 3640, 'error_m': 1.7881393432617188e-07}
+REDUCED T2 source | DoorFrontLeft {'before': 5440, 'after': 3642, 'error_m': 1.7881393432617188e-07}
+REDUCED T2 source | Body {'before': 46412, 'after': 26281, 'error_m': 8.156259241332009e-07}
+REDUCED T2 source | WheelRearRight {'before': 1280, 'after': 1196, 'error_m': 9.424321660844726e-07}
+REDUCED T2 source | WheelRearLeft {'before': 1280, 'after': 1196, 'error_m': 9.62942522164667e-07}
+REDUCED T2 source | WheelFrontRight {'before': 1280, 'after': 1196, 'error_m': 8.38711684991722e-07}
+REDUCED T2 source | SlidingRight {'before': 2250, 'after': 995, 'error_m': 2.1490760104825313e-07}
+REDUCED T2 source | WheelFrontLeft {'before': 1280, 'after': 1196, 'error_m': 8.534086646250216e-07}
+REDUCED T2 source | RearHatch {'before': 1632, 'after': 1112, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 source | GlassWindshield {'before': 512, 'after': 384, 'error_m': 2.384185791015625e-07}
+REDUCED T2 source | GlassRearHatch {'before': 316, 'after': 154, 'error_m': 2.6656007889869215e-07}
+REDUCED T2 source | GlassFrontRight {'before': 324, 'after': 51, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 source | GlassRearRight {'before': 468, 'after': 51, 'error_m': 5.960464477539063e-08}
+REDUCED T2 source | GlassMiddleRight {'before': 108, 'after': 48, 'error_m': 1.1920928955078125e-07}
+REDUCED T2 source | GlassFrontLeft {'before': 324, 'after': 51, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 source | GlassRearLeft {'before': 468, 'after': 51, 'error_m': 5.960464477539063e-08}
+REDUCED T2 source | GlassMiddleLeft {'before': 108, 'after': 48, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Compact antenna | work-light mounting saddle {'before': 108, 'after': 108, 'error_m': 1.0373382153261446e-08}
+REDUCED T2 kit | Generator | bolted support tray {'before': 108, 'after': 108, 'error_m': 3.670167103564381e-08}
+REDUCED T2 kit | Generator | tray fastener {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Generator | tray fastener.001 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Generator | tray fastener.002 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Generator | tray fastener.003 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Jerrycan | bolted support tray {'before': 108, 'after': 108, 'error_m': 3.0790918259526734e-08}
+REDUCED T2 kit | Jerrycan | tray fastener {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Jerrycan | tray fastener.001 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Jerrycan | tray fastener.002 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Jerrycan | tray fastener.003 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | LPG | bolted support tray {'before': 108, 'after': 108, 'error_m': 2.6093657012893345e-08}
+REDUCED T2 kit | LPG | tray fastener {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | LPG | tray fastener.001 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | LPG | tray fastener.002 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | LPG | tray fastener.003 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Generator | upper hold-down {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Generator | hold-down return {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Generator | hold-down return.001 {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Generator | upper hold-down.001 {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Generator | hold-down return.002 {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Generator | hold-down return.003 {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Jerrycan | retaining belt {'before': 108, 'after': 108, 'error_m': 1.4908435375105e-08}
+REDUCED T2 kit | Jerrycan | retaining belt.001 {'before': 108, 'after': 108, 'error_m': 1.4908435375105e-08}
+REDUCED T2 kit | Jerrycan | retaining belt.002 {'before': 108, 'after': 108, 'error_m': 2.0023435354232788e-08}
+REDUCED T2 kit | Jerrycan | fixed cradle {'before': 108, 'after': 108, 'error_m': 1.1780402431327275e-08}
+REDUCED T2 kit | Jerrycan | retaining belt.003 {'before': 108, 'after': 108, 'error_m': 2.0023435354232788e-08}
+REDUCED T2 kit | Jerrycan | fixed cradle.001 {'before': 108, 'after': 108, 'error_m': 1.1780402431327275e-08}
+REDUCED T2 kit | LPG | retaining band {'before': 512, 'after': 512, 'error_m': 1.561181051101812e-08}
+REDUCED T2 kit | LPG | cradle upright {'before': 108, 'after': 108, 'error_m': 1.0030650976489142e-08}
+REDUCED T2 kit | LPG | cradle upright.001 {'before': 108, 'after': 108, 'error_m': 1.0030650976489142e-08}
+REDUCED T2 kit | Rack | long lower rail {'before': 108, 'after': 108, 'error_m': 1.1923839338123798e-07}
+REDUCED T2 kit | Rack | raised perimeter {'before': 108, 'after': 108, 'error_m': 1.1921292752958834e-07}
+REDUCED T2 kit | Rack | short upright {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.001 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.002 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.003 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | long lower rail.001 {'before': 108, 'after': 108, 'error_m': 1.1923839338123798e-07}
+REDUCED T2 kit | Rack | raised perimeter.001 {'before': 108, 'after': 108, 'error_m': 1.1921292752958834e-07}
+REDUCED T2 kit | Rack | short upright.004 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.005 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.006 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | short upright.007 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rack | crossbar {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.001 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.002 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.003 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.004 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.005 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.006 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.007 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | crossbar.008 {'before': 108, 'after': 108, 'error_m': 1.0900850888617697e-08}
+REDUCED T2 kit | Rack | end rail {'before': 108, 'after': 108, 'error_m': 1.1253213472173229e-08}
+REDUCED T2 kit | Rack | end rail.001 {'before': 108, 'after': 108, 'error_m': 1.1253213472173229e-08}
+REDUCED T2 kit | Rack | rubber foot pad {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot {'before': 108, 'after': 108, 'error_m': 8.33000246558413e-09}
+REDUCED T2 kit | Rack | rubber foot pad.001 {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot.001 {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Rack | rubber foot pad.002 {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot.002 {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Rack | rubber foot pad.003 {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot.003 {'before': 108, 'after': 108, 'error_m': 7.679882507716229e-09}
+REDUCED T2 kit | Rack | rubber foot pad.004 {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot.004 {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Rack | rubber foot pad.005 {'before': 108, 'after': 108, 'error_m': 8.446330745925934e-09}
+REDUCED T2 kit | Rack | contacting gutter foot.005 {'before': 108, 'after': 108, 'error_m': 7.679882507716229e-09}
+REDUCED T2 kit | Rack | support cross-bearer {'before': 108, 'after': 108, 'error_m': 8.33000246558413e-09}
+REDUCED T2 kit | Rack | support cross-bearer.001 {'before': 108, 'after': 108, 'error_m': 8.33000246558413e-09}
+REDUCED T2 kit | Rack | support cross-bearer.002 {'before': 108, 'after': 108, 'error_m': 8.33000246558413e-09}
+REDUCED T2 kit | Awning | fixed cassette {'before': 124, 'after': 124, 'error_m': 1.1944325706281234e-07}
+REDUCED T2 kit | Awning | cassette end cap {'before': 92, 'after': 92, 'error_m': 7.736145946068973e-09}
+REDUCED T2 kit | Awning | cassette end cap.001 {'before': 92, 'after': 92, 'error_m': 7.736145946068973e-09}
+REDUCED T2 kit | Awning | outer roll bar {'before': 92, 'after': 92, 'error_m': 1.192255041360113e-07}
+REDUCED T2 kit | Awning | unrolling woven canopy {'before': 1968, 'after': 1968, 'error_m': 0}
+REDUCED T2 kit | Awning | hanging outer hem {'before': 2, 'after': 2, 'error_m': 0}
+REDUCED T2 kit | Awning | front arm 1 {'before': 108, 'after': 108, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Awning | front arm 2 {'before': 108, 'after': 108, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Awning | front hinge cap {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | front hinge cap.001 {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | front hinge cap.002 {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | rear arm 1 {'before': 108, 'after': 108, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Awning | rear arm 2 {'before': 108, 'after': 108, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Awning | rear hinge cap {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | rear hinge cap.001 {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | rear hinge cap.002 {'before': 92, 'after': 92, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Awning | source-contacting housing mount {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Awning | source-contacting housing mount.001 {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Awning | source-contacting housing mount.002 {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | portable_generator {'before': 26299, 'after': 15423, 'error_m': 0.0013265032321214676}
+REDUCED T2 kit | portable_generator_dial {'before': 38, 'after': 38, 'error_m': 0}
+REDUCED T2 kit | portable_generator_switch {'before': 32, 'after': 32, 'error_m': 0}
+REDUCED T2 kit | portable_generator_toggle {'before': 50, 'after': 50, 'error_m': 0}
+REDUCED T2 kit | metal_jerrycan_green_body {'before': 3942, 'after': 2442, 'error_m': 1.8451369214744773e-06}
+REDUCED T2 kit | metal_jerrycan_green_cap {'before': 1048, 'after': 825, 'error_m': 7.736145946068973e-09}
+REDUCED T2 kit | metal_jerrycan_green_fastener {'before': 1010, 'after': 942, 'error_m': 5.090851473710245e-08}
+REDUCED T2 kit | metal_jerrycan_green_latch {'before': 3118, 'after': 2616, 'error_m': 1.088173817720417e-07}
+REDUCED T2 kit | metal_jerrycan_green_pin {'before': 518, 'after': 448, 'error_m': 6.302274613290137e-08}
+REDUCED T2 kit | small_lpg_tank {'before': 15042, 'after': 6026, 'error_m': 0.0005694831488654017}
+REDUCED T2 kit | medical_box {'before': 1290, 'after': 914, 'error_m': 1.3282945019454928e-06}
+REDUCED T2 kit | medical_box_handle {'before': 216, 'after': 216, 'error_m': 1.1064968497009886e-08}
+REDUCED T2 kit | medical_box_latch {'before': 840, 'after': 583, 'error_m': 1.1492898721598976e-07}
+REDUCED T2 kit | medical_box_latch_rings {'before': 432, 'after': 432, 'error_m': 5.1478647122849e-08}
+REDUCED T2 kit | medical_box_lid {'before': 940, 'after': 704, 'error_m': 1.4005555613039178e-06}
+REDUCED T2 kit | Medical box | contacting side bracket {'before': 108, 'after': 108, 'error_m': 3.8399412538581146e-09}
+REDUCED T2 kit | Medical box | contacting side bracket.001 {'before': 108, 'after': 108, 'error_m': 3.8399412538581146e-09}
+REDUCED T2 kit | Medical box | contacting side bracket.002 {'before': 108, 'after': 108, 'error_m': 3.8399412538581146e-09}
+REDUCED T2 kit | Medical box | contacting side bracket.003 {'before': 108, 'after': 108, 'error_m': 3.8399412538581146e-09}
+REDUCED T2 kit | Custom cooler case | rounded body {'before': 108, 'after': 108, 'error_m': 9.541398782175747e-08}
+REDUCED T2 kit | Custom cooler case | raised lid {'before': 108, 'after': 108, 'error_m': 6.773090888145816e-08}
+REDUCED T2 kit | Case | brown tie-down {'before': 108, 'after': 108, 'error_m': 2.986410407856965e-08}
+REDUCED T2 kit | Case | tie-down vertical {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Case | metal clasp {'before': 108, 'after': 108, 'error_m': 7.508562660518692e-09}
+REDUCED T2 kit | Case | tie-down vertical.001 {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Case | metal clasp.001 {'before': 108, 'after': 108, 'error_m': 7.508562660518692e-09}
+REDUCED T2 kit | Case | brown tie-down.001 {'before': 108, 'after': 108, 'error_m': 2.986410407856965e-08}
+REDUCED T2 kit | Case | tie-down vertical.002 {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Case | metal clasp.002 {'before': 108, 'after': 108, 'error_m': 7.508562660518692e-09}
+REDUCED T2 kit | Case | tie-down vertical.003 {'before': 108, 'after': 108, 'error_m': 1.5416132370660307e-08}
+REDUCED T2 kit | Case | metal clasp.003 {'before': 108, 'after': 108, 'error_m': 7.508562660518692e-09}
+REDUCED T2 kit | Case | reinforced corner {'before': 108, 'after': 108, 'error_m': 1.4908435375105e-08}
+REDUCED T2 kit | Case | reinforced corner.001 {'before': 108, 'after': 108, 'error_m': 1.4908435375105e-08}
+REDUCED T2 kit | Compact antenna | square base {'before': 108, 'after': 108, 'error_m': 1.1175870895385742e-08}
+REDUCED T2 kit | Compact antenna | lower collar {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Compact antenna | tubular body {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Compact antenna | short tip {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Compact antenna | grip collar {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Compact antenna | grip collar.001 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Compact antenna | grip collar.002 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Side -1 | continuous steel section 1 {'before': 4688, 'after': 1310, 'error_m': 3.874301910400391e-06}
+REDUCED T2 kit | Side -1 | continuous steel section 2 {'before': 2700, 'after': 224, 'error_m': 3.8355947253876366e-06}
+REDUCED T2 kit | Side -1 | continuous steel section 3 {'before': 5728, 'after': 834, 'error_m': 3.728150204551639e-06}
+REDUCED T2 kit | Side +1 | continuous steel section 1 {'before': 4688, 'after': 1310, 'error_m': 3.874301910400391e-06}
+REDUCED T2 kit | Side +1 | continuous steel section 2 {'before': 2364, 'after': 170, 'error_m': 3.760883146242122e-06}
+REDUCED T2 kit | Side +1 | continuous steel section 3 {'before': 5768, 'after': 874, 'error_m': 3.760883146242122e-06}
+REDUCED T2 kit | Window 14251 | source-fitted perimeter {'before': 1680, 'after': 360, 'error_m': 3.264680970005429e-07}
+REDUCED T2 kit | Window 14251 | coarse horizontal bar {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 14251 | coarse horizontal bar.001 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 14251 | coarse horizontal bar.002 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window guard | frame contact bracket {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.001 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.002 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window guard | frame bolt.002 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.003 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.003 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 14479 | source-fitted perimeter {'before': 720, 'after': 352, 'error_m': 4.380028997275076e-07}
+REDUCED T2 kit | Window 14479 | coarse horizontal bar {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 14479 | coarse horizontal bar.001 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 14479 | coarse horizontal bar.002 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window guard | frame contact bracket.004 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window guard | frame bolt.004 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.005 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Window guard | frame bolt.005 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.006 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Window guard | frame bolt.006 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.007 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.007 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 23383 | source-fitted perimeter {'before': 1680, 'after': 360, 'error_m': 3.6256091107134125e-07}
+REDUCED T2 kit | Window 23383 | coarse horizontal bar {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 23383 | coarse horizontal bar.001 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 23383 | coarse horizontal bar.002 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window guard | frame contact bracket.008 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.008 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.009 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Window guard | frame bolt.009 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.010 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.010 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.011 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.011 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 25441 | source-fitted perimeter {'before': 720, 'after': 352, 'error_m': 4.339283634635649e-07}
+REDUCED T2 kit | Window 25441 | coarse horizontal bar {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 25441 | coarse horizontal bar.001 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 25441 | coarse horizontal bar.002 {'before': 164, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window guard | frame contact bracket.012 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window guard | frame bolt.012 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.013 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Window guard | frame bolt.013 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.014 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window guard | frame bolt.014 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window guard | frame contact bracket.015 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window guard | frame bolt.015 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 18373 | windshield fitted perimeter {'before': 1488, 'after': 936, 'error_m': 2.682209014892578e-07}
+REDUCED T2 kit | Window 18373 | coarse horizontal bar {'before': 308, 'after': 228, 'error_m': 2.6659287755137484e-07}
+REDUCED T2 kit | Window 18373 | coarse horizontal bar.001 {'before': 308, 'after': 228, 'error_m': 1.6859679874414724e-07}
+REDUCED T2 kit | Window 18373 | coarse horizontal bar.002 {'before': 308, 'after': 228, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 18373 | frame-contact bracket {'before': 108, 'after': 108, 'error_m': 2.63417798684884e-09}
+REDUCED T2 kit | Window 18373 | bracket bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 18373 | frame-contact bracket.001 {'before': 108, 'after': 108, 'error_m': 3.951266869250958e-09}
+REDUCED T2 kit | Window 18373 | bracket bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 18373 | frame-contact bracket.002 {'before': 108, 'after': 108, 'error_m': 2.63417798684884e-09}
+REDUCED T2 kit | Window 18373 | bracket bolt.002 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 18373 | frame-contact bracket.003 {'before': 108, 'after': 108, 'error_m': 3.951266869250958e-09}
+REDUCED T2 kit | Window 18373 | bracket bolt.003 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 16545 | rear window fitted perimeter {'before': 1104, 'after': 488, 'error_m': 4.805480102731963e-07}
+REDUCED T2 kit | Window 16545 | coarse horizontal bar {'before': 308, 'after': 92, 'error_m': 3.424026147058612e-07}
+REDUCED T2 kit | Window 16545 | coarse horizontal bar.001 {'before': 308, 'after': 92, 'error_m': 2.384185791015625e-07}
+REDUCED T2 kit | Window 16545 | coarse horizontal bar.002 {'before': 308, 'after': 92, 'error_m': 2.6656007889869215e-07}
+REDUCED T2 kit | Window 16545 | frame-contact bracket {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window 16545 | bracket bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 16545 | frame-contact bracket.001 {'before': 108, 'after': 108, 'error_m': 2.2812651767623038e-09}
+REDUCED T2 kit | Window 16545 | bracket bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 16545 | frame-contact bracket.002 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window 16545 | bracket bolt.002 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 16545 | frame-contact bracket.003 {'before': 108, 'after': 108, 'error_m': 2.2812651767623038e-09}
+REDUCED T2 kit | Window 16545 | bracket bolt.003 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 14301 | cab side fitted perimeter {'before': 1296, 'after': 360, 'error_m': 2.1490760104825313e-07}
+REDUCED T2 kit | Window 14301 | coarse horizontal bar {'before': 308, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 14301 | coarse horizontal bar.001 {'before': 308, 'after': 44, 'error_m': 1.6858739115832577e-07}
+REDUCED T2 kit | Window 14301 | coarse horizontal bar.002 {'before': 308, 'after': 44, 'error_m': 1.6858739115832577e-07}
+REDUCED T2 kit | Window 14301 | frame-contact bracket {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window 14301 | bracket bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 14301 | frame-contact bracket.001 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Window 14301 | bracket bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 14301 | frame-contact bracket.002 {'before': 108, 'after': 108, 'error_m': 2.2812651767623038e-09}
+REDUCED T2 kit | Window 14301 | bracket bolt.002 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 14301 | frame-contact bracket.003 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Window 14301 | bracket bolt.003 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 22877 | cab side fitted perimeter {'before': 1296, 'after': 360, 'error_m': 2.528810796320613e-07}
+REDUCED T2 kit | Window 22877 | coarse horizontal bar {'before': 308, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 22877 | coarse horizontal bar.001 {'before': 308, 'after': 44, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Window 22877 | coarse horizontal bar.002 {'before': 308, 'after': 44, 'error_m': 1.6858739115832577e-07}
+REDUCED T2 kit | Window 22877 | frame-contact bracket {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window 22877 | bracket bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 22877 | frame-contact bracket.001 {'before': 108, 'after': 108, 'error_m': 2.63417798684884e-09}
+REDUCED T2 kit | Window 22877 | bracket bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 22877 | frame-contact bracket.002 {'before': 108, 'after': 108, 'error_m': 2.2812651767623038e-09}
+REDUCED T2 kit | Window 22877 | bracket bolt.002 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Window 22877 | frame-contact bracket.003 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Window 22877 | bracket bolt.003 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | curved crossbar {'before': 164, 'after': 92, 'error_m': 2.5463114639023843e-07}
+REDUCED T2 kit | Front bumper guard | curved crossbar.001 {'before': 164, 'after': 156, 'error_m': 2.528810796320613e-07}
+REDUCED T2 kit | Front bumper guard | curved crossbar.002 {'before': 164, 'after': 164, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 kit | Front bumper guard | upright {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | upright.001 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | upright.002 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | upright.003 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | contacting bumper mount {'before': 108, 'after': 108, 'error_m': 1.1175870895385742e-08}
+REDUCED T2 kit | Front bumper guard | attachment bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | contacting bumper mount.001 {'before': 108, 'after': 108, 'error_m': 1.1175870895385742e-08}
+REDUCED T2 kit | Front bumper guard | attachment bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | curved crossbar {'before': 164, 'after': 140, 'error_m': 2.6656007889869215e-07}
+REDUCED T2 kit | Rear engine guard | curved crossbar.001 {'before': 164, 'after': 140, 'error_m': 2.980232238769531e-07}
+REDUCED T2 kit | Rear engine guard | curved crossbar.002 {'before': 164, 'after': 140, 'error_m': 2.6656007889869215e-07}
+REDUCED T2 kit | Rear engine guard | upright {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | upright.001 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | upright.002 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | upright.003 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | contacting bumper mount {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rear engine guard | attachment bolt {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear engine guard | contacting bumper mount.001 {'before': 108, 'after': 108, 'error_m': 7.902533738501916e-09}
+REDUCED T2 kit | Rear engine guard | attachment bolt.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | lower diagonal brace {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | chassis tie {'before': 108, 'after': 108, 'error_m': 2.1801701777235394e-08}
+REDUCED T2 kit | Front bumper guard | triangular mount gusset {'before': 8, 'after': 8, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | lower diagonal brace.001 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | Front bumper guard | chassis tie.001 {'before': 108, 'after': 108, 'error_m': 2.9802322387695312e-08}
+REDUCED T2 kit | Front bumper guard | triangular mount gusset.001 {'before': 8, 'after': 8, 'error_m': 0}
+REDUCED T2 kit | modular-box-06 {'before': 74, 'after': 74, 'error_m': 0}
+REDUCED T2 kit | modular-tube-a01 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | modular-tube-a02 {'before': 144, 'after': 120, 'error_m': 1.4901839762160307e-08}
+REDUCED T2 kit | modular-tube-b04 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | modular-tube-b05 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | modular-tube-b06 {'before': 144, 'after': 120, 'error_m': 8.381903171539307e-09}
+REDUCED T2 kit | modular-box-group-04.000 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | modular-box-group-04.001 {'before': 44, 'after': 44, 'error_m': 0}
+REDUCED T2 kit | modular-box-group-04.002 {'before': 84, 'after': 82, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | modular-box-group-04.003 {'before': 78, 'after': 78, 'error_m': 0}
+REDUCED T2 kit | modular-box-group-04.004 {'before': 84, 'after': 82, 'error_m': 1.9199706269290573e-09}
+REDUCED T2 kit | modular-box-group-04.005 {'before': 84, 'after': 82, 'error_m': 1.9199706269290573e-09}
+REDUCED T2 kit | modular-box-group-04.006 {'before': 84, 'after': 82, 'error_m': 1.9199706269290573e-09}
+REDUCED T2 kit | modular-tube-b01 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | modular-tube-b02 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | modular-tube-b03 {'before': 24, 'after': 24, 'error_m': 0}
+REDUCED T2 kit | Electrical | contacting box stand-off {'before': 108, 'after': 108, 'error_m': 2.8325071177448535e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.001 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.002 {'before': 108, 'after': 108, 'error_m': 1.1406325883811519e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.003 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip {'before': 320, 'after': 320, 'error_m': 2.1324635390840285e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount {'before': 108, 'after': 108, 'error_m': 1.9199706269290573e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.001 {'before': 320, 'after': 320, 'error_m': 2.1324635390840285e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.001 {'before': 108, 'after': 108, 'error_m': 3.754281330259346e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.004 {'before': 108, 'after': 108, 'error_m': 1.1406325883811519e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.005 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.006 {'before': 108, 'after': 108, 'error_m': 1.1406325883811519e-09}
+REDUCED T2 kit | Electrical | contacting box stand-off.007 {'before': 108, 'after': 108, 'error_m': 1.862645149230957e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.002 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.002 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.003 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.003 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.004 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.004 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.005 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.005 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.006 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.006 {'before': 108, 'after': 108, 'error_m': 2.0825006163960325e-09}
+REDUCED T2 kit | Electrical | conduit retaining clip.007 {'before': 320, 'after': 320, 'error_m': 1.974600039034158e-09}
+REDUCED T2 kit | Electrical | contacting conduit clip mount.007 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Conduit return | modular-tube-a01 {'before': 480, 'after': 440, 'error_m': 6.828570064953965e-08}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-a01 {'before': 92, 'after': 92, 'error_m': 2.63417798684884e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-a01 {'before': 480, 'after': 480, 'error_m': 1.1964890234139602e-07}
+REDUCED T2 kit | Conduit return | modular-tube-a02 {'before': 480, 'after': 434, 'error_m': 1.2287812012345967e-07}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-a02 {'before': 92, 'after': 92, 'error_m': 3.357931266378955e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-a02 {'before': 480, 'after': 480, 'error_m': 1.1937015642615734e-07}
+REDUCED T2 kit | Conduit return | modular-tube-b05 {'before': 480, 'after': 480, 'error_m': 1.2287812012345967e-07}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-b05 {'before': 92, 'after': 92, 'error_m': 1.9199706269290573e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-b05 {'before': 480, 'after': 480, 'error_m': 1.0201820543898066e-07}
+REDUCED T2 kit | Conduit return | modular-tube-b01 {'before': 480, 'after': 442, 'error_m': 6.664001972467304e-08}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-b01 {'before': 92, 'after': 92, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-b01 {'before': 480, 'after': 480, 'error_m': 1.0985542786556834e-07}
+REDUCED T2 kit | Conduit return | modular-tube-b02 {'before': 480, 'after': 440, 'error_m': 6.664001972467304e-08}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-b02 {'before': 92, 'after': 92, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-b02 {'before': 480, 'after': 480, 'error_m': 1.0985542786556834e-07}
+REDUCED T2 kit | Conduit return | modular-tube-b03 {'before': 480, 'after': 442, 'error_m': 6.664001972467304e-08}
+REDUCED T2 kit | Conduit return | joint sleeve modular-tube-b03 {'before': 92, 'after': 92, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Conduit return | body-entry seal modular-tube-b03 {'before': 480, 'after': 480, 'error_m': 1.0985542786556834e-07}
+REDUCED T2 kit | Recovery | welded mount lug {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Recovery | shackle cross pin {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Recovery | pin hex head {'before': 20, 'after': 20, 'error_m': 0}
+REDUCED T2 kit | Recovery | faded red bow shackle {'before': 452, 'after': 444, 'error_m': 2.4027400513659813e-07}
+REDUCED T2 kit | Recovery | welded mount lug.001 {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Recovery | shackle cross pin.001 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Recovery | pin hex head.001 {'before': 20, 'after': 20, 'error_m': 0}
+REDUCED T2 kit | Recovery | faded red bow shackle.001 {'before': 452, 'after': 444, 'error_m': 2.4027400513659813e-07}
+REDUCED T2 kit | Work light | rail clamp {'before': 108, 'after': 108, 'error_m': 7.450580596923828e-09}
+REDUCED T2 kit | Work light | lower mounting neck {'before': 108, 'after': 108, 'error_m': 7.679882507716229e-09}
+REDUCED T2 kit | Work light | cast housing {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Work light | reflector face {'before': 108, 'after': 108, 'error_m': 8.399119622026774e-09}
+REDUCED T2 kit | Work light | sealed unlit optic {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.001 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.002 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.003 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.004 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.005 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.006 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | sealed unlit optic.007 {'before': 108, 'after': 108, 'error_m': 2.7939677238464355e-09}
+REDUCED T2 kit | Work light | top protective visor {'before': 108, 'after': 108, 'error_m': 1.4901161193847656e-08}
+REDUCED T2 kit | Work light | protective bar {'before': 76, 'after': 76, 'error_m': 0}
+REDUCED T2 kit | Work light | protective bar.001 {'before': 76, 'after': 76, 'error_m': 0}
+REDUCED T2 kit | Work light | sealed roof cable entry {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Work light | secured power cable {'before': 108, 'after': 108, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 kit | Work light | cable retaining clip {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Work light | cable retaining clip.001 {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Work light | cable saddle rail tie {'before': 108, 'after': 108, 'error_m': 1.5017125321037383e-08}
+REDUCED T2 kit | Work light | entry cable saddle {'before': 108, 'after': 108, 'error_m': 3.725290298461914e-09}
+REDUCED T2 kit | Water filler | steel mounting flange {'before': 124, 'after': 124, 'error_m': 1.1175870895385742e-08}
+REDUCED T2 kit | Water filler | rubber seal {'before': 124, 'after': 124, 'error_m': 5.26835597369768e-09}
+REDUCED T2 kit | Water filler | blue closed cap {'before': 124, 'after': 124, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Water filler | top hinge {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Water filler | keyed cap lock {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Water filler | key slot {'before': 108, 'after': 108, 'error_m': 4.939083586563697e-10}
+REDUCED T2 kit | Water filler | flange screw {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Water filler | flange screw.001 {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Water filler | flange screw.002 {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | backed mounting plate {'before': 108, 'after': 108, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek.001 {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | strap drum {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | folded lever {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | short folded webbing tail {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | backed mounting plate.001 {'before': 108, 'after': 108, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek.002 {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek.003 {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | strap drum.001 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | folded lever.001 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | short folded webbing tail.001 {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | backed mounting plate.002 {'before': 108, 'after': 108, 'error_m': 4.165001232792065e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek.004 {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | raised side cheek.005 {'before': 108, 'after': 108, 'error_m': 3.73255915064874e-09}
+REDUCED T2 kit | Cargo ratchet | strap drum.002 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | folded lever.002 {'before': 60, 'after': 60, 'error_m': 0}
+REDUCED T2 kit | Cargo ratchet | short folded webbing tail.002 {'before': 28, 'after': 28, 'error_m': 0}
+REDUCED T2 kit | Awning detail | moving rail rubber cap {'before': 92, 'after': 92, 'error_m': 5.26835597369768e-09}
+REDUCED T2 kit | Awning detail | moving rail rubber cap.001 {'before': 92, 'after': 92, 'error_m': 5.26835597369768e-09}
+REDUCED T2 kit | Awning detail | webbing pull loop {'before': 52, 'after': 52, 'error_m': 0}
+REDUCED T2 kit | Awning detail | pull-loop rail clip {'before': 108, 'after': 108, 'error_m': 2.63417798684884e-09}
+REDUCED T2 kit | Front | fitted plate 1.1 {'before': 13954, 'after': 9584, 'error_m': 3.5762786865234375e-07}
+REDUCED T2 kit | Front | fitted plate 1.2 {'before': 5148, 'after': 1846, 'error_m': 6.072999667594559e-07}
+REDUCED T2 kit | Front | fitted plate 1.3 {'before': 11344, 'after': 7758, 'error_m': 3.039252476355614e-07}
+REDUCED T2 kit | Rear | fitted plate 1.1 {'before': 2680, 'after': 1744, 'error_m': 2.731428025981586e-07}
+REDUCED T2 kit | Rear | fitted plate 1.2 {'before': 9646, 'after': 4650, 'error_m': 1.4105033869782346e-06}
+REDUCED T2 kit | Rear | fitted plate 1.3 {'before': 2680, 'after': 1736, 'error_m': 2.731428025981586e-07}
+REDUCED T2 kit | Rear | fitted plate 2.1 {'before': 884, 'after': 660, 'error_m': 2.6656007889869215e-07}
+REDUCED T2 kit | Rear | fitted plate 2.2 {'before': 1048, 'after': 432, 'error_m': 4.339283634635649e-07}
+REDUCED T2 kit | Rear | fitted plate 2.3 {'before': 884, 'after': 650, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 kit | Wrap plating | zinc hex fastener {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.001 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.002 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.003 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.004 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.005 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.006 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.007 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.008 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.009 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.010 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.011 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.012 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.013 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.014 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.015 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.016 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.017 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.018 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.019 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.020 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.021 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.022 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.023 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.024 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.025 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.026 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.027 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.028 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.029 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.030 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.031 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.032 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.033 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.034 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.035 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.036 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.037 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.038 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.039 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.040 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.041 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.042 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.043 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.044 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.045 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.046 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.047 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.048 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.049 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.050 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.051 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.052 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.053 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.054 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.055 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.056 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.057 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.058 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.059 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.060 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.061 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.062 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.063 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.064 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.065 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.066 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.067 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.068 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.069 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.070 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.071 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.072 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.073 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.074 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.075 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.076 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.077 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.078 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.079 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.080 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.081 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.082 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.083 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.084 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.085 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.086 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.087 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.088 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Wrap plating | zinc hex fastener.089 {'before': 68, 'after': 68, 'error_m': 0}
+REDUCED T2 kit | Headlight right | circular perimeter {'before': 960, 'after': 960, 'error_m': 1.8128045553567063e-07}
+REDUCED T2 kit | Headlight right | broad horizontal bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | broad horizontal bar.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | central vertical bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight right | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | circular perimeter {'before': 960, 'after': 960, 'error_m': 1.7881393432617188e-07}
+REDUCED T2 kit | Headlight left | broad horizontal bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | broad horizontal bar.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | central vertical bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Headlight left | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | open perimeter {'before': 80, 'after': 80, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Indicator right | single protective bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator right | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | open perimeter {'before': 80, 'after': 80, 'error_m': 5.960464477539063e-08}
+REDUCED T2 kit | Indicator left | single protective bar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Indicator left | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | open perimeter {'before': 80, 'after': 80, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 kit | Rear lamp right | spaced crossbar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | spaced crossbar.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | vertical protector {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp right | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | open perimeter {'before': 80, 'after': 80, 'error_m': 2.4575624024691933e-07}
+REDUCED T2 kit | Rear lamp left | spaced crossbar {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | spaced crossbar.001 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | vertical protector {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | stand-off bracket 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | mounting bolt 1 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | stand-off bracket 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | mounting bolt 2 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | stand-off bracket 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | mounting bolt 3 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | stand-off bracket 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Rear lamp left | mounting bolt 4 {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.001 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.002 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.003 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.004 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.005 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.006 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.001 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.002 | DoorFrontRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.007 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.008 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.009 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.010 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.011 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.012 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.013 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.014 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.015 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.016 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.017 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.018 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.003 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.004 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.005 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.006 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.007 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.008 | SlidingRight {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.019 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.020 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.021 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.022 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.023 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.024 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.025 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.026 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.027 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.028 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.009 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.010 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.011 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.012 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.029 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.030 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.031 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.032 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.033 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.034 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.035 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.013 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.014 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.015 | DoorFrontLeft {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.036 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.037 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.038 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.039 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.040 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.041 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.042 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.043 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.044 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.045 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.046 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.047 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.016 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.017 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.018 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.019 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.020 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.021 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.048 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.049 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.050 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.051 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.052 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.053 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.054 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.055 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.056 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | visible fastener.057 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.022 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.023 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.024 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Side plating | seam fastener.025 | Fixed {'before': 36, 'after': 36, 'error_m': 0}
+REDUCED T2 kit | Finish | armor fastener backing washers | DoorFrontRight {'before': 1280, 'after': 1280, 'error_m': 1.6858739115832577e-07}
+REDUCED T2 kit | Finish | armor fastener backing washers | SlidingRight {'before': 2304, 'after': 2304, 'error_m': 1.7881393432617188e-07}
+REDUCED T2 kit | Finish | armor fastener backing washers | Fixed {'before': 5888, 'after': 5888, 'error_m': 2.528810796320613e-07}
+REDUCED T2 kit | Finish | armor fastener backing washers | DoorFrontLeft {'before': 1280, 'after': 1280, 'error_m': 1.6858739115832577e-07}
+REDUCED T2 kit | Finish | sparse rust at armor fixings | DoorFrontRight {'before': 240, 'after': 170, 'error_m': 1.3328003944934608e-07}
+REDUCED T2 kit | Finish | sparse rust at armor fixings | SlidingRight {'before': 240, 'after': 103, 'error_m': 6.664001972467304e-08}
+REDUCED T2 kit | Finish | sparse rust at armor fixings | Fixed {'before': 560, 'after': 350, 'error_m': 6.106424876861638e-08}
+REDUCED T2 kit | Finish | sparse rust at armor fixings | DoorFrontLeft {'before': 80, 'after': 76, 'error_m': 8.429369557916289e-08}
+Info: Saved as "T2_Prepared_Bake.blend"
+PREPARED 276759 174408
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:30:33)
+
+Blender quit

@@ -1,0 +1,16 @@
+PASS Base.83gmcG1500lwb native cargo/access/mounts and stable furnished-bed release/restore; baseline=220
+PASS Base.83gmcG1500aTeam native cargo/access/mounts and stable furnished-bed release/restore; baseline=220
+PASS Base.Trailer87Scamp13 native cargo/access/mounts and stable furnished-bed release/restore; baseline=35
+PASS Base.Trailer87Scamp16 native cargo/access/mounts and stable furnished-bed release/restore; baseline=50
+PASS Base.Trailer61Bambi16 native cargo/access/mounts and stable furnished-bed release/restore; baseline=55
+PASS Base.Trailer54FlyingCloud22 native cargo/access/mounts and stable furnished-bed release/restore; baseline=65
+PASS Base.Trailer61Airflyte native cargo/access/mounts and stable furnished-bed release/restore; baseline=65
+PASS Base.Trailer61Astrodome native cargo/access/mounts and stable furnished-bed release/restore; baseline=65
+PASS Base.83gmcG1500lwb native cargo/access/mounts and stable furnished-bed release/restore; baseline=220
+PASS Base.83gmcG1500aTeam native cargo/access/mounts and stable furnished-bed release/restore; baseline=220
+PASS Base.Trailer87Scamp13 native cargo/access/mounts and stable furnished-bed release/restore; baseline=35
+PASS Base.Trailer87Scamp16 native cargo/access/mounts and stable furnished-bed release/restore; baseline=50
+PASS Base.Trailer61Bambi16 native cargo/access/mounts and stable furnished-bed release/restore; baseline=55
+PASS Base.Trailer54FlyingCloud22 native cargo/access/mounts and stable furnished-bed release/restore; baseline=65
+PASS Base.Trailer61Airflyte native cargo/access/mounts and stable furnished-bed release/restore; baseline=65
+PASS Base.Trailer61Astrodome native cargo/access/mounts and stable furnished-bed release/restore; baseline=65

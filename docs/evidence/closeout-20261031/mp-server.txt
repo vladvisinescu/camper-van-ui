@@ -1,0 +1,11 @@
+PREPARED real VanSeats/native compatible items for closeoutA
+PREPARED real VanSeats/native compatible items for closeoutA
+PASS server real timed-action install, condition/charge/fluid/dry mass and cross-floor rejection; item IDs 489277173/240808432
+PASS server native timed-action battery removal/reinstall retains original ID/condition/charge
+PASS server real timed-action install, condition/charge/fluid/dry mass and cross-floor rejection; item IDs 489277173/240808432
+PASS server native timed-action battery removal/reinstall retains original ID/condition/charge
+PASS T2 server closeoutA open=true native door/movement/operate guard and cross-floor/facility rejection
+PASS real peer item-ownership rejection preserves both camper batteries
+PASS T2 server closeoutB open=true native door/movement/operate guard and cross-floor/facility rejection
+PASS T2 server closeoutA open=false native door/movement/operate guard and cross-floor/facility rejection
+PASS T2 server closeoutB open=false native door/movement/operate guard and cross-floor/facility rejection

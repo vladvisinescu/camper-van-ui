@@ -1,0 +1,38 @@
+START client=true username=Bob
+START client=true username=Bob
+START client=true username=Bob
+PHASE seed
+RECEIPT prepared
+PHASE loaded
+PHASE battery
+PHASE tank
+RECEIPT verified
+PHASE observe
+PASS primary real telemetry and registered item/fluid synchronization
+PHASE removed
+PHASE reinstalled
+RECEIPT roundtripVerified
+PASS authoritative roundtrip receipt
+START client=true username=closeoutA
+PHASE seed
+RECEIPT prepared
+PHASE loaded
+RECEIPT verified
+PHASE observe
+PASS primary real telemetry and registered item/fluid synchronization
+PHASE removed
+PHASE reinstalled
+RECEIPT roundtripVerified
+PASS authoritative roundtrip receipt
+PHASE t2seed
+RECEIPT t2prepared
+PHASE t2loaded
+PHASE t2open
+PASS T2 client closeoutA observes open=true native state and operation guard
+RECEIPT t2verified
+PHASE t2peer
+RECEIPT t2peerOpen
+PHASE t2closed
+PASS T2 client closeoutA observes open=false native state and operation guard
+RECEIPT t2verified
+PASS T2 replicated extension/stow, server guards and exterior-only policy

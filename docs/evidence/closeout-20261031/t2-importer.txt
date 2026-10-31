@@ -1,0 +1,1 @@
+T2_NATIVE_PASS: 20 FBXs, actual vehicle loader, aligned 2K atlas, floor/shell, 55-bone awning, 7 corruption controls

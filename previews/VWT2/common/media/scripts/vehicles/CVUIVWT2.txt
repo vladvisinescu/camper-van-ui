@@ -695,13 +695,25 @@ module Base
         {
             model Default { file = CVUIT2_GlassRearLeft, }
             window { openable = false, }
-            lua { init = CVUIT2Parts.init, }
+            area = TireRearLeft,
+            category = door,
+            itemType = Base.RearWindow2,
+            specificItem = false,
+            lua { create = Vehicles.Create.Window, init = CVUIT2Parts.init, }
+            table install { items { 1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, } } time = 300, skills = Mechanics:3, recipes = Basic Mechanics, test = Vehicles.InstallTest.Default, complete = Vehicles.InstallComplete.Window, }
+            table uninstall { items { 1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, } } time = 300, skills = Mechanics:3, recipes = Basic Mechanics, test = Vehicles.UninstallTest.Default, complete = Vehicles.UninstallComplete.Default, }
         }
         part WindowRearRight
         {
             model Default { file = CVUIT2_GlassRearRight, }
             window { openable = false, }
-            lua { init = CVUIT2Parts.init, }
+            area = TireRearRight,
+            category = door,
+            itemType = Base.RearWindow2,
+            specificItem = false,
+            lua { create = Vehicles.Create.Window, init = CVUIT2Parts.init, }
+            table install { items { 1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, } } time = 300, skills = Mechanics:3, recipes = Basic Mechanics, test = Vehicles.InstallTest.Default, complete = Vehicles.InstallComplete.Window, }
+            table uninstall { items { 1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, } } time = 300, skills = Mechanics:3, recipes = Basic Mechanics, test = Vehicles.UninstallTest.Default, complete = Vehicles.UninstallComplete.Default, }
         }
         part CVUIT2WindowMiddleLeft
         {

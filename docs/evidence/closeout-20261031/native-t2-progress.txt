@@ -1,0 +1,8 @@
+FAIL assertion failed
+PASS native damaged-tank fluid recovery (1 L remaining) and original battery/tank removal
+PASS native phase extended; visual observation separate
+PASS native phase stowed; visual observation separate
+PASS native phase glass-removed-doors-open; visual observation separate
+FAIL assertion failed
+PASS fresh native T2: all eight real glass items independently removable/restorable
+PASS native phase eight-panes-restored; visual observation separate

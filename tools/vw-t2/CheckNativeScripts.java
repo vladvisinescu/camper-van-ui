@@ -64,7 +64,8 @@ public class CheckNativeScripts {
         for(String id:List.of("Windshield","WindshieldRear","WindowFrontLeft","WindowFrontRight",
             "WindowRearLeft","WindowRearRight","CVUIT2WindowMiddleLeft","CVUIT2WindowMiddleRight")) {
             var part=vehicle.getPartById(id);need(part!=null&&part.window!=null,"Missing native pane: "+id);
-            need(part.models!=null&&part.models.size()==1,"Missing separate glass model");panes++;
+            need(part.models!=null&&part.models.size()==1,"Missing separate glass model");
+            need(part.itemType!=null&&!part.itemType.isEmpty(),"Missing native glass item: "+id);panes++;
         }
         need(vehicle.getPartById("CVUIT2WindowMiddleRight").parent.equals("DoorMiddleRight"),"Sliding pane detached");
         need(vehicle.getPartById("WindshieldRear").parent.equals("DoorRear"),"Hatch pane detached");

@@ -1,0 +1,19 @@
+PASS COD-209 native cross-floor access/telemetry/install rejection without item/cargo changes
+PASS COD-209 filled-tank bypass; compatible native battery/tank installation retains objects and condition
+FAIL unavailable_or_inaccessible
+CHECKPOINT prior observed installation/removal retained; preparing explicit identity baseline without replay
+PASS native save/reload: registered condition/charge/tainted fluid, dry mass and VanSeats cargo retained
+PENDING cross-boot item IDs: baseline established this boot
+OBSERVE loaded membership=true movingObjectIndex=0
+PASS COD-209 native floors above/below, fractional same-floor access and mutation-free removal rejection
+PASS native save/reload: registered condition/charge/tainted fluid, dry mass and VanSeats cargo retained
+PASS native save/reload: original registered battery and tank IDs retained
+OBSERVE loaded membership=true movingObjectIndex=0
+PASS COD-209 native floors above/below, fractional same-floor access and mutation-free removal rejection
+PASS native save/reload: registered condition/charge/tainted fluid, dry mass and VanSeats cargo retained
+PASS native save/reload: original registered battery and tank IDs retained
+OBSERVE loaded membership=true movingObjectIndex=0
+PASS COD-209 native floors above/below, fractional same-floor access and mutation-free removal rejection
+PASS native save/reload: registered condition/charge/tainted fluid, dry mass and VanSeats cargo retained
+PASS native save/reload: original registered battery and tank IDs retained
+OBSERVE loaded membership=true movingObjectIndex=0

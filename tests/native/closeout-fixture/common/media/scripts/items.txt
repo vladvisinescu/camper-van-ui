@@ -1,0 +1,28 @@
+module CVUICloseout
+{
+    item Battery
+    {
+        ItemType = base:drainable,
+        Weight = 5,
+        ConditionMax = 100,
+        UseDelta = 0.00001,
+        UseWhileEquipped = false,
+        KeepOnDeplete = true,
+        Tags = base:carbattery,
+        Icon = CarBattery,
+    }
+    item Tank
+    {
+        ItemType = base:normal,
+        Weight = 14,
+        ConditionMax = 100,
+        Icon = CarGastank,
+        component FluidContainer
+        {
+            ContainerName = CloseoutTank,
+            Capacity = 40,
+            RainFactor = 0,
+            TransferRate = 2,
+        }
+    }
+}

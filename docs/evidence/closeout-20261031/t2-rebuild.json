@@ -1,0 +1,23 @@
+{
+  "scope": "Fresh background Blender intermediate regeneration; not gameplay acceptance",
+  "stages": [
+    "prepare",
+    "bake",
+    "rig"
+  ],
+  "liveBlenderUsed": false,
+  "outputs": {
+    "T2_Prepared_Bake.blend": {
+      "bytes": 100456779,
+      "sha256": "99eb500a896e54717898c998352f6f566ecbc6f25101ab933a7bdb7a116b9745"
+    },
+    "T2_Atlased.blend": {
+      "bytes": 122825807,
+      "sha256": "884497a90a1f903575151db8d60de60950e4230491981752e9c51a64b24d8848"
+    },
+    "T2_Game_Source.blend": {
+      "bytes": 122744661,
+      "sha256": "07ec07d71cd60bb011d4fb72c8b25b0d93020324cb89e9292fd674e1e8130c48"
+    }
+  }
+}

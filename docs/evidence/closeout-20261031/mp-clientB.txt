@@ -1,0 +1,18 @@
+START client=true username=Bob
+PHASE seed
+RECEIPT prepared
+PHASE loaded
+PASS peer real loaded read-only telemetry: charge/tainted fluid/cargo synchronized
+RECEIPT peerVerified
+PASS peer server rejection receipt
+PHASE t2seed
+RECEIPT t2prepared
+PHASE t2loaded
+PHASE t2open
+PASS T2 client closeoutB observes open=true native state and operation guard
+RECEIPT t2verified
+RECEIPT t2peerOpen
+PHASE t2closed
+PASS T2 client closeoutB observes open=false native state and operation guard
+RECEIPT t2verified
+PASS T2 replicated extension/stow, server guards and exterior-only policy
