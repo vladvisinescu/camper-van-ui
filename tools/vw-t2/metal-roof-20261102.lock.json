@@ -1,0 +1,18 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "1f8eed518e2fcc28be6583ef2c0c357612dd5df06769b6215bbf637925211e9f",
+  "ready_sha256": "2299f8c4f05e1fd4244abe3c1a25bee7d87fdbdaae21311a0753a311efa2e1d6",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "1be1f725f0de1318b3df2ebacb07dbaa69b6e2a9ae096208fbb3141575cc5314",
+    "T2_SemanticID_4k.png": "7a80b2e71bfb6e1908d22754b8e7c88037fdfa8527309a44ff6f9adb7ef1b79d"
+  },
+  "changes": [
+    "Purchased metal and fabric materials",
+    "Tight panel seams and fixed-front welds",
+    "Continuous custom bar assemblies",
+    "Rack shortened 380 mm with refitted front feet",
+    "Awning moved 100 mm inward and 55 mm down with fixed flashing and compressed gasket"
+  ],
+  "game_testing": false
+}

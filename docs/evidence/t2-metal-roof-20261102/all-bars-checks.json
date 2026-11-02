@@ -1,0 +1,1201 @@
+{
+  "scope": "Private Blender review; no export or deployment",
+  "source": "/Users/visinescu/Zomboid/mods/RVInteriorRepair/.local/t2-connected-guards-20261102/Before_All_Bars.blend",
+  "protected_meshes_unchanged": 457,
+  "assemblies": [
+    {
+      "object": "Window 14251 | continuous fitted guard",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1606,
+      "triangles": 3224
+    },
+    {
+      "object": "Window 14479 | continuous fitted guard",
+      "motion_owner": "SlidingRight",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1111,
+      "triangles": 2234
+    },
+    {
+      "object": "Window 23383 | continuous fitted guard",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1607,
+      "triangles": 3226
+    },
+    {
+      "object": "Window 25441 | continuous fitted guard",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1115,
+      "triangles": 2242
+    },
+    {
+      "object": "Window 18373 | continuous fitted guard",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1725,
+      "triangles": 3462
+    },
+    {
+      "object": "Window 16545 | continuous fitted guard",
+      "motion_owner": "RearHatch",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1559,
+      "triangles": 3130
+    },
+    {
+      "object": "Window 14301 | continuous fitted guard",
+      "motion_owner": "DoorFrontRight",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1647,
+      "triangles": 3306
+    },
+    {
+      "object": "Window 22877 | continuous fitted guard",
+      "motion_owner": "DoorFrontLeft",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1643,
+      "triangles": 3298
+    },
+    {
+      "object": "Rear engine guard | continuous welded frame",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1486,
+      "triangles": 2992
+    },
+    {
+      "object": "Indicator right | continuous welded cage",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 511,
+      "triangles": 1026
+    },
+    {
+      "object": "Indicator left | continuous welded cage",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 511,
+      "triangles": 1026
+    },
+    {
+      "object": "Rear lamp right | continuous welded cage",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 2070,
+      "triangles": 4160
+    },
+    {
+      "object": "Rear lamp left | continuous welded cage",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 2070,
+      "triangles": 4160
+    },
+    {
+      "object": "Rack | continuous welded skeleton",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 3651,
+      "triangles": 7370
+    },
+    {
+      "object": "Work light | protective bar",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92
+    },
+    {
+      "object": "Work light | protective bar.001",
+      "motion_owner": "Fixed",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92
+    }
+  ],
+  "all_custom_metal_audit": [
+    {
+      "object": "Compact antenna | work-light mounting saddle",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Generator | bolted support tray",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Jerrycan | bolted support tray",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "LPG | bolted support tray",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Jerrycan | fixed cradle",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Jerrycan | fixed cradle.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "LPG | cradle upright",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "LPG | cradle upright.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot.004",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rack | contacting gutter foot.005",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | fixed cassette",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 64,
+      "triangles": 124,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | outer roll bar",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | front arm 1",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | front arm 2",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | rear arm 1",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | rear arm 2",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | source-contacting housing mount",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | source-contacting housing mount.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning | source-contacting housing mount.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Medical box | contacting side bracket",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Medical box | contacting side bracket.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Medical box | contacting side bracket.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Medical box | contacting side bracket.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | metal clasp",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | metal clasp.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | metal clasp.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | metal clasp.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | reinforced corner",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Case | reinforced corner.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Compact antenna | square base",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Compact antenna | tubular body",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 32,
+      "triangles": 60,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Compact antenna | short tip",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 24,
+      "triangles": 44,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | contacting bumper mount",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | contacting bumper mount.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rear engine guard | contacting bumper mount",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Rear engine guard | contacting bumper mount.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | lower diagonal brace",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 24,
+      "triangles": 44,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | chassis tie",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | triangular mount gusset",
+      "components": 1,
+      "nonmanifold_edges": 3,
+      "vertices": 3,
+      "triangles": 1,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | lower diagonal brace.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 24,
+      "triangles": 44,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | chassis tie.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | triangular mount gusset.001",
+      "components": 1,
+      "nonmanifold_edges": 3,
+      "vertices": 3,
+      "triangles": 1,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.004",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.005",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.006",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting box stand-off.007",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.003",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.004",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.004",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.005",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.005",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.006",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.006",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | conduit retaining clip.007",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 160,
+      "triangles": 320,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Electrical | contacting conduit clip mount.007",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-a01",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-a02",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-b05",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-b01",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-b02",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Conduit return | joint sleeve modular-tube-b03",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Recovery | welded mount lug",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Recovery | welded mount lug.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | rail clamp",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | lower mounting neck",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | cast housing",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | top protective visor",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | cable retaining clip",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | cable retaining clip.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | cable saddle rail tie",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Work light | entry cable saddle",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Water filler | steel mounting flange",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 64,
+      "triangles": 124,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | backed mounting plate",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | folded lever",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 32,
+      "triangles": 60,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | backed mounting plate.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | folded lever.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 32,
+      "triangles": 60,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | backed mounting plate.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Cargo ratchet | folded lever.002",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 32,
+      "triangles": 60,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Awning detail | pull-loop rail clip",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 8,
+      "triangles": 12,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Front bumper guard | continuous welded frame",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1939,
+      "triangles": 3898,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Headlight right | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1562,
+      "triangles": 3144,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Headlight left | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1584,
+      "triangles": 3188,
+      "disposition": "inspected; separate mount or mechanical member"
+    },
+    {
+      "object": "Window 14251 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1606,
+      "triangles": 3224,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 14479 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1111,
+      "triangles": 2234,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 23383 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1607,
+      "triangles": 3226,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 25441 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1115,
+      "triangles": 2242,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 18373 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1725,
+      "triangles": 3462,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 16545 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1559,
+      "triangles": 3130,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 14301 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1647,
+      "triangles": 3306,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Window 22877 | continuous fitted guard",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1643,
+      "triangles": 3298,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Rear engine guard | continuous welded frame",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 1486,
+      "triangles": 2992,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Indicator right | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 511,
+      "triangles": 1026,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Indicator left | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 511,
+      "triangles": 1026,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Rear lamp right | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 2070,
+      "triangles": 4160,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Rear lamp left | continuous welded cage",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 2070,
+      "triangles": 4160,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Rack | continuous welded skeleton",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 3651,
+      "triangles": 7370,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Work light | protective bar",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "repaired assembly"
+    },
+    {
+      "object": "Work light | protective bar.001",
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "vertices": 48,
+      "triangles": 92,
+      "disposition": "repaired assembly"
+    }
+  ],
+  "replaced_source_objects": [
+    "Awning detail | moving rail rubber cap",
+    "Awning detail | moving rail rubber cap.001",
+    "Awning detail | pull-loop rail clip",
+    "Awning detail | webbing pull loop",
+    "Awning | cassette end cap",
+    "Awning | cassette end cap.001",
+    "Awning | fixed cassette",
+    "Awning | front arm 1",
+    "Awning | front arm 2",
+    "Awning | front hinge cap",
+    "Awning | front hinge cap.001",
+    "Awning | front hinge cap.002",
+    "Awning | hanging outer hem",
+    "Awning | outer roll bar",
+    "Awning | rear arm 1",
+    "Awning | rear arm 2",
+    "Awning | rear hinge cap",
+    "Awning | rear hinge cap.001",
+    "Awning | rear hinge cap.002",
+    "Awning | source-contacting housing mount",
+    "Awning | source-contacting housing mount.001",
+    "Awning | source-contacting housing mount.002",
+    "Awning | unrolling woven canopy",
+    "Indicator left | open perimeter",
+    "Indicator left | single protective bar",
+    "Indicator left | stand-off bracket 1",
+    "Indicator left | stand-off bracket 2",
+    "Indicator left | stand-off bracket 3",
+    "Indicator left | stand-off bracket 4",
+    "Indicator right | open perimeter",
+    "Indicator right | single protective bar",
+    "Indicator right | stand-off bracket 1",
+    "Indicator right | stand-off bracket 2",
+    "Indicator right | stand-off bracket 3",
+    "Indicator right | stand-off bracket 4",
+    "Rack | contacting gutter foot",
+    "Rack | contacting gutter foot.003",
+    "Rack | crossbar",
+    "Rack | crossbar.001",
+    "Rack | crossbar.002",
+    "Rack | crossbar.003",
+    "Rack | crossbar.004",
+    "Rack | crossbar.005",
+    "Rack | crossbar.006",
+    "Rack | crossbar.007",
+    "Rack | crossbar.008",
+    "Rack | end rail",
+    "Rack | end rail.001",
+    "Rack | long lower rail",
+    "Rack | long lower rail.001",
+    "Rack | raised perimeter",
+    "Rack | raised perimeter.001",
+    "Rack | rubber foot pad",
+    "Rack | rubber foot pad.003",
+    "Rack | short upright",
+    "Rack | short upright.001",
+    "Rack | short upright.002",
+    "Rack | short upright.003",
+    "Rack | short upright.004",
+    "Rack | short upright.005",
+    "Rack | short upright.006",
+    "Rack | short upright.007",
+    "Rack | support cross-bearer",
+    "Rack | support cross-bearer.001",
+    "Rack | support cross-bearer.002",
+    "Rear engine guard | curved crossbar",
+    "Rear engine guard | curved crossbar.001",
+    "Rear engine guard | curved crossbar.002",
+    "Rear engine guard | upright",
+    "Rear engine guard | upright.001",
+    "Rear engine guard | upright.002",
+    "Rear engine guard | upright.003",
+    "Rear lamp left | open perimeter",
+    "Rear lamp left | spaced crossbar",
+    "Rear lamp left | spaced crossbar.001",
+    "Rear lamp left | stand-off bracket 1",
+    "Rear lamp left | stand-off bracket 2",
+    "Rear lamp left | stand-off bracket 3",
+    "Rear lamp left | stand-off bracket 4",
+    "Rear lamp left | vertical protector",
+    "Rear lamp right | open perimeter",
+    "Rear lamp right | spaced crossbar",
+    "Rear lamp right | spaced crossbar.001",
+    "Rear lamp right | stand-off bracket 1",
+    "Rear lamp right | stand-off bracket 2",
+    "Rear lamp right | stand-off bracket 3",
+    "Rear lamp right | stand-off bracket 4",
+    "Rear lamp right | vertical protector",
+    "Sphere",
+    "Sphere.001",
+    "Sphere.002",
+    "Sphere.003",
+    "Window 14251 | coarse horizontal bar",
+    "Window 14251 | coarse horizontal bar.001",
+    "Window 14251 | coarse horizontal bar.002",
+    "Window 14251 | source-fitted perimeter",
+    "Window 14301 | cab side fitted perimeter",
+    "Window 14301 | coarse horizontal bar",
+    "Window 14301 | coarse horizontal bar.001",
+    "Window 14301 | coarse horizontal bar.002",
+    "Window 14301 | frame-contact bracket",
+    "Window 14301 | frame-contact bracket.001",
+    "Window 14301 | frame-contact bracket.002",
+    "Window 14301 | frame-contact bracket.003",
+    "Window 14479 | coarse horizontal bar",
+    "Window 14479 | coarse horizontal bar.001",
+    "Window 14479 | coarse horizontal bar.002",
+    "Window 14479 | source-fitted perimeter",
+    "Window 16545 | coarse horizontal bar",
+    "Window 16545 | coarse horizontal bar.001",
+    "Window 16545 | coarse horizontal bar.002",
+    "Window 16545 | frame-contact bracket",
+    "Window 16545 | frame-contact bracket.001",
+    "Window 16545 | frame-contact bracket.002",
+    "Window 16545 | frame-contact bracket.003",
+    "Window 16545 | rear window fitted perimeter",
+    "Window 18373 | coarse horizontal bar",
+    "Window 18373 | coarse horizontal bar.001",
+    "Window 18373 | coarse horizontal bar.002",
+    "Window 18373 | frame-contact bracket",
+    "Window 18373 | frame-contact bracket.001",
+    "Window 18373 | frame-contact bracket.002",
+    "Window 18373 | frame-contact bracket.003",
+    "Window 18373 | windshield fitted perimeter",
+    "Window 22877 | cab side fitted perimeter",
+    "Window 22877 | coarse horizontal bar",
+    "Window 22877 | coarse horizontal bar.001",
+    "Window 22877 | coarse horizontal bar.002",
+    "Window 22877 | frame-contact bracket",
+    "Window 22877 | frame-contact bracket.001",
+    "Window 22877 | frame-contact bracket.002",
+    "Window 22877 | frame-contact bracket.003",
+    "Window 23383 | coarse horizontal bar",
+    "Window 23383 | coarse horizontal bar.001",
+    "Window 23383 | coarse horizontal bar.002",
+    "Window 23383 | source-fitted perimeter",
+    "Window 25441 | coarse horizontal bar",
+    "Window 25441 | coarse horizontal bar.001",
+    "Window 25441 | coarse horizontal bar.002",
+    "Window 25441 | source-fitted perimeter",
+    "Window guard | frame contact bracket",
+    "Window guard | frame contact bracket.001",
+    "Window guard | frame contact bracket.002",
+    "Window guard | frame contact bracket.003",
+    "Window guard | frame contact bracket.004",
+    "Window guard | frame contact bracket.005",
+    "Window guard | frame contact bracket.006",
+    "Window guard | frame contact bracket.007",
+    "Window guard | frame contact bracket.008",
+    "Window guard | frame contact bracket.009",
+    "Window guard | frame contact bracket.010",
+    "Window guard | frame contact bracket.011",
+    "Window guard | frame contact bracket.012",
+    "Window guard | frame contact bracket.013",
+    "Window guard | frame contact bracket.014",
+    "Window guard | frame contact bracket.015",
+    "Work light | protective bar",
+    "Work light | protective bar.001"
+  ]
+}

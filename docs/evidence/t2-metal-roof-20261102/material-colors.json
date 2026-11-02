@@ -1,0 +1,204 @@
+{
+  "scope": "Runtime atlas color/alpha check, not in-game rendering",
+  "owners": [
+    {
+      "owner": "Front bumper guard | continuous welded frame",
+      "finish": "dark",
+      "interior_pixels": 8335,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Rear engine guard | continuous welded frame",
+      "finish": "dark",
+      "interior_pixels": 4508,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 241
+    },
+    {
+      "owner": "Rack | continuous welded skeleton",
+      "finish": "dark",
+      "interior_pixels": 19603,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 241
+    },
+    {
+      "owner": "Awning | fixed cassette",
+      "finish": "silver",
+      "interior_pixels": 8783,
+      "median_rgb": [
+        163.0,
+        160.0,
+        175.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Headlight right | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 33,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Headlight left | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 23,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 14251 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1796,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 228
+    },
+    {
+      "owner": "Window 14479 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1537,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 23383 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1203,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 25441 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1561,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 18373 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1563,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 16545 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1607,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 14301 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1196,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Window 22877 | continuous fitted guard",
+      "finish": "dark",
+      "interior_pixels": 1107,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 240
+    },
+    {
+      "owner": "Indicator right | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 801,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Indicator left | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 905,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    },
+    {
+      "owner": "Rear lamp right | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 41,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 241
+    },
+    {
+      "owner": "Rear lamp left | continuous welded cage",
+      "finish": "dark",
+      "interior_pixels": 32,
+      "median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "minimum_alpha": 255
+    }
+  ],
+  "white_hardware_control_rejected": true
+}

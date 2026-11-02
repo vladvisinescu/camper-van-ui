@@ -1,0 +1,342 @@
+{
+  "stations": [
+    {
+      "x": -0.59,
+      "y": -1.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -1.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -1.15,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -1.15,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -1.05,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -1.05,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.95,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.95,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.85,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.85,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.75,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.75,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.6499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.6499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.5499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.5499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.44999999999999996,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.44999999999999996,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.35,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.35,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.1499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.1499999999999999,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": -0.04999999999999982,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": -0.04999999999999982,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.050000000000000044,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.050000000000000044,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.15000000000000013,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.15000000000000013,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.3500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.3500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.4500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.4500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.55,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.55,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.6500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.6500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.75,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.75,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.8500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.8500000000000001,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 0.9500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 0.9500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 1.0500000000000003,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 1.0500000000000003,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 1.1500000000000004,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 1.1500000000000004,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 1.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 1.25,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 1.35,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 1.35,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.59,
+      "y": 1.4500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    },
+    {
+      "x": -0.61,
+      "y": 1.4500000000000002,
+      "body_overlap_m": 0.001,
+      "flashing_overlap_m": 0.0025
+    }
+  ],
+  "closed_gasket_mesh": true,
+  "scope": "Geometry overlap only; no game rain simulation"
+}

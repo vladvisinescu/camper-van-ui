@@ -188,14 +188,18 @@ def build(source, awning, game_media, source_lock=None, appearance_lock=None, co
              ('WindowRearLeft', 'RearLeft', None), ('WindowRearRight', 'RearRight', None),
              ('CVUIT2WindowMiddleLeft', 'MiddleLeft', None), ('CVUIT2WindowMiddleRight', 'MiddleRight', 'DoorMiddleRight')]
     for part, surface, parent in glass:
+        standalone_window = part.startswith('CVUIT2Window') or part in ('WindowRearLeft', 'WindowRearRight')
         blocks.append('        part %s\n        {\n            model Default { file = CVUIT2_Glass%s, }\n'
-                      '            window { openable = false, }\n            lua { init = CVUIT2Parts.init, }' % (part, surface))
+                      '            window { openable = false, }' % (part, surface))
+        if not standalone_window:
+            blocks.append('            lua { init = CVUIT2Parts.init, }')
         if parent:
             blocks.append('            parent = %s,' % parent)
-        if part.startswith('CVUIT2Window'):
+        if standalone_window:
             blocks.append('            area = %s,\n            category = door,\n            itemType = Base.RearWindow2,\n'
                           '            specificItem = false,\n            lua { create = Vehicles.Create.Window, init = CVUIT2Parts.init, }'
-                          % ('SeatRearRight' if surface.endswith('Right') else 'TireRearLeft'))
+                          % ('SeatRearRight' if part == 'CVUIT2WindowMiddleRight' else
+                             'TireRearRight' if part == 'WindowRearRight' else 'TireRearLeft'))
             for action in ('install', 'uninstall'):
                 complete = 'Vehicles.InstallComplete.Window' if action == 'install' else 'Vehicles.UninstallComplete.Default'
                 blocks.append('            table %s { items { 1 { tags = base:screwdriver, count = 1, keep = true, equip = primary, } }'

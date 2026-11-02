@@ -1,0 +1,210 @@
+{
+  "rack": {
+    "front_trim_m": 0.38,
+    "old_nominal_length_m": 3.08,
+    "new_nominal_length_m": 2.7,
+    "front_feet": [
+      {
+        "side": -1,
+        "roof_anchor": [
+          -0.5024999976158142,
+          -0.949999988079071,
+          1.85686194896698
+        ],
+        "normal": [
+          -0.4095952808856964,
+          -0.004294242709875107,
+          0.9122572541236877
+        ],
+        "pad_contact_gap_m": 0.001
+      },
+      {
+        "side": 1,
+        "roof_anchor": [
+          0.5024999976158142,
+          -0.949999988079071,
+          1.856863021850586
+        ],
+        "normal": [
+          0.4095925986766815,
+          -0.004289146978408098,
+          0.9122583866119385
+        ],
+        "pad_contact_gap_m": 0.001
+      }
+    ],
+    "cargo_moved": false
+  },
+  "awning": {
+    "translation_m": [
+      0.10000000149011612,
+      0.0,
+      -0.054999999701976776
+    ],
+    "pose_checks": [
+      {
+        "frame": 1,
+        "max_translation_error_m": 4.1039107304574284e-07
+      },
+      {
+        "frame": 25,
+        "max_translation_error_m": 4.1039107304574284e-07
+      },
+      {
+        "frame": 50,
+        "max_translation_error_m": 4.1039107304574284e-07
+      },
+      {
+        "frame": 100,
+        "max_translation_error_m": 4.1039107304574284e-07
+      },
+      {
+        "frame": 135,
+        "max_translation_error_m": 4.1039107304574284e-07
+      }
+    ],
+    "weather_seal_stations": [
+      {
+        "y": -1.25,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -1.15,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -1.05,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.95,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.85,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.75,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.6499999999999999,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.5499999999999999,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.44999999999999996,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.35,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.25,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.1499999999999999,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": -0.04999999999999982,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.050000000000000044,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.15000000000000013,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.25,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.3500000000000001,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.4500000000000002,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.55,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.6500000000000001,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.75,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.8500000000000001,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 0.9500000000000002,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 1.0500000000000003,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 1.1500000000000004,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 1.25,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 1.35,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      },
+      {
+        "y": 1.4500000000000002,
+        "roof_contact_gap_m": 0.0015,
+        "cassette_overlap_m": 0.001
+      }
+    ],
+    "rain_simulation_claimed": false
+  }
+}

@@ -499,18 +499,18 @@ module Base
         invertX = false,
         scale = 0.1,
     }
-    model CVUIT2_RoofEquipment
+    model CVUIT2_ExteriorEquipment
     {
-        mesh = vehicles/CVUIT2/T2_RoofEquipment|T2_RoofEquipment,
+        mesh = vehicles/CVUIT2/T2_ExteriorEquipment|T2_ExteriorEquipment,
         texture = Vehicles/CVUIT2,
         shader = vehicle,
         static = true,
         invertX = false,
         scale = 0.1,
     }
-    model CVUIT2_ExteriorEquipment
+    model CVUIT2_RoofEquipment
     {
-        mesh = vehicles/CVUIT2/T2_ExteriorEquipment|T2_ExteriorEquipment,
+        mesh = vehicles/CVUIT2/T2_RoofEquipment|T2_RoofEquipment,
         texture = Vehicles/CVUIT2,
         shader = vehicle,
         static = true,
@@ -719,7 +719,6 @@ module Base
         {
             model Default { file = CVUIT2_GlassMiddleLeft, }
             window { openable = false, }
-            lua { init = CVUIT2Parts.init, }
             area = TireRearLeft,
             category = door,
             itemType = Base.RearWindow2,
@@ -732,7 +731,6 @@ module Base
         {
             model Default { file = CVUIT2_GlassMiddleRight, }
             window { openable = false, }
-            lua { init = CVUIT2Parts.init, }
             parent = DoorMiddleRight,
             area = SeatRearRight,
             category = door,

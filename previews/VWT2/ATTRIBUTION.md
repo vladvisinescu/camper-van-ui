@@ -20,3 +20,6 @@ No publishing is authorized by this asset-preparation task.
 Original T2 acquisition and hashes: provenance/t2-source.json.
 Accepted master SHA-256:
 8fb14c8af29d02ad91f640d76c02752d6062f877b1ba7619447af6bcd331b539
+
+
+2026-11-02 private derivative: BlackDeer Studio Style Mat metal materials and user-supplied Material Pack 5 Le Havre fabric baked into the vehicle atlas. Source material libraries are not included. No public distribution is authorized by this preview.

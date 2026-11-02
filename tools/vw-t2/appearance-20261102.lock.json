@@ -1,0 +1,56 @@
+{
+  "scope": "T2 restrained contact shading and material readability",
+  "ready_sha256": "2299f8c4f05e1fd4244abe3c1a25bee7d87fdbdaae21311a0753a311efa2e1d6",
+  "albedo_sha256": "1be1f725f0de1318b3df2ebacb07dbaa69b6e2a9ae096208fbb3141575cc5314",
+  "semantic_sha256": "7a80b2e71bfb6e1908d22754b8e7c88037fdfa8527309a44ff6f9adb7ef1b79d",
+  "ao_sha256": "0067de843df9ec6c5d0f90432852870bf898b9937f1803e941c1d2f66506d72d",
+  "settings": {
+    "ao_strength": {
+      "Paint": 0.42,
+      "Armor": 0.36,
+      "Metal": 0.33,
+      "Rubber": 0.2,
+      "Equipment": 0.35
+    },
+    "white_paint_rolloff": 0.075,
+    "armor_contrast": 0.02,
+    "metal_lift": 0,
+    "glass_tone_mix": 0.18,
+    "glass_tone": [
+      0.2,
+      0.28,
+      0.32
+    ],
+    "guard_gray": [
+      0.25,
+      0.27,
+      0.29
+    ],
+    "guard_owner_prefixes": [
+      "Front bumper guard |",
+      "Rear engine guard |",
+      "Headlight left |",
+      "Headlight right |",
+      "Indicator left |",
+      "Indicator right |",
+      "Rear lamp left |",
+      "Rear lamp right |",
+      "Window ",
+      "Rack |",
+      "Work light |",
+      "Case |",
+      "Compact antenna |",
+      "Cargo ratchet |",
+      "Generator | bolted",
+      "Jerrycan | bolted",
+      "Jerrycan | fixed cradle",
+      "LPG | bolted",
+      "LPG | cradle",
+      "Medical box |",
+      "Electrical | contacting",
+      "Electrical | conduit retaining",
+      "Recovery | welded",
+      "Conduit return | joint sleeve"
+    ]
+  }
+}

@@ -52,10 +52,10 @@ def enhance(base,semantic,ao,palette,settings,guard_mask=None):
         rgb[selected]=treated[selected]
         report[name]=dict(pixels=int(selected.sum()),mean_ao=float(ao[selected].mean()) if selected.any() else 1.)
     # Give bright paint headroom instead of exporting large near-white areas.
-    luma=rgb@np.array([.2126,.7152,.0722],dtype=np.float32)
+    luma=rgb[...,0]*.2126+rgb[...,1]*.7152+rgb[...,2]*.0722
     paint=roles['Paint'];white=np.clip((luma-.62)/.26,0,1)
     rgb[paint]*=(1-settings['white_paint_rolloff']*white[paint,None])
-    armor=roles['Armor'];luma=rgb@np.array([.2126,.7152,.0722],dtype=np.float32)
+    armor=roles['Armor'];luma=rgb[...,0]*.2126+rgb[...,1]*.7152+rgb[...,2]*.0722
     contrast=np.clip(1+settings['armor_contrast']*(luma-.25)/.25,.94,1.06)
     rgb[armor]*=contrast[armor,None]
     metal=roles['Metal']
@@ -68,11 +68,12 @@ def enhance(base,semantic,ao,palette,settings,guard_mask=None):
         assert selected.any()
         # Preserve small material/shading variations around a graphite base,
         # with a lower bound that keeps the metal distinguishable from black.
-        luma=rgb@np.array([.2126,.7152,.0722],dtype=np.float32)
+        luma=rgb[...,0]*.2126+rgb[...,1]*.7152+rgb[...,2]*.0722
         variation=np.clip((np.maximum(luma,.01)/.40)**.4,.75,1.20)
         rgb[selected]=np.array(settings['guard_gray'])*variation[selected,None]
         report['front_rear_graphite']=dict(pixels=int(selected.sum()),
             mean_rgb=list(map(float,rgb[selected].mean(axis=0)*255)))
+    assert np.isfinite(rgb).all(),'Material treatment produced non-finite colors'
     out[...,:3]=np.rint(np.clip(rgb,0,1)*255).astype(np.uint8)
     untouched=np.ones(ao.shape,dtype=bool)
     for name in [*settings['ao_strength'],'Glass']:untouched &= ~roles[name]
