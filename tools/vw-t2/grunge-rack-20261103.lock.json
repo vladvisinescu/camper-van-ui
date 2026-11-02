@@ -1,0 +1,17 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "fecbd25930489755cdc6263f007f4e091fa11dfbdace5138c1989acba7936843",
+  "ready_sha256": "97a26165f1910f74527dc817bb4330a482a0ecead95f00362499d1764b255155",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "f68a09dadb591c1506719047e79c589720205a223ad213005f293bd638e0c30b",
+    "T2_SemanticID_4k.png": "3a1c9429011fa436b8030028e7e8988c30312ef3d8e61febca4aa4463a05fd15"
+  },
+  "changes": [
+    "Grungy blue armor with frozen original edge-distance fields",
+    "Rack shortened another 700 mm to 2.0 m with fitted front feet",
+    "Dark weathered taupe enamel storage box",
+    "Existing connected graphite bars, closer awning and roof seal retained"
+  ],
+  "game_testing": false
+}

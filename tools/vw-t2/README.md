@@ -136,3 +136,12 @@ and automatic script execution disabled, leaving live Blender and game files
 untouched. The macOS Blender executable is currently expected at
 `/Applications/Blender.app/Contents/MacOS/Blender`.
 These checkpoints are regenerable; the current READY and review files are kept.
+
+## Grunge, compact rack and enamel derivative — 2026-11-03
+
+See [the delivery record](../../docs/t2-grunge-rack-20261103.md). Freeze panel
+boundary-distance fields with `freeze-armor-weathering.py` before optimization;
+use `grunge-rack-20261103.lock.json` and `appearance-20261103.lock.json` together
+with their exact retained READY and contact AO. The source PBR bake is not the
+finished hardware albedo; the independent metal-color check must pass on the
+final runtime PNG.
