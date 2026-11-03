@@ -145,3 +145,10 @@ use `grunge-rack-20261103.lock.json` and `appearance-20261103.lock.json` togethe
 with their exact retained READY and contact AO. The source PBR bake is not the
 finished hardware albedo; the independent metal-color check must pass on the
 final runtime PNG.
+
+## Petrol/beige and darker charcoal derivative — 2026-11-03
+
+See [the delivery record](../../docs/t2-petrol-beige-20261103.md). Use
+`petrol-beige-20261103.lock.json` and `petrol-appearance-20261103.lock.json`
+with their matching local READY/atlas/AO. Reacquire named mesh data layers after
+mode switches; do not retain RNA CustomData handles across UV edit operations.

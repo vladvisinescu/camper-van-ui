@@ -1,0 +1,244 @@
+{
+  "scope": "Runtime atlas color comparison, not in-game illumination",
+  "owners": [
+    {
+      "owner": "Front bumper guard | continuous welded frame",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Rear engine guard | continuous welded frame",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Rack | continuous welded skeleton",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Headlight right | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Headlight left | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 14251 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 14479 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 23383 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 25441 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 18373 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 16545 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 14301 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Window 22877 | continuous fitted guard",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Indicator right | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Indicator left | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Rear lamp right | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    },
+    {
+      "owner": "Rear lamp left | continuous welded cage",
+      "previous_median_rgb": [
+        76.0,
+        83.0,
+        89.0
+      ],
+      "new_median_rgb": [
+        24.0,
+        26.0,
+        28.0
+      ],
+      "brightness_ratio": 0.31451612903225806
+    }
+  ],
+  "all_under_65_percent_previous": true
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "6ef211460a542e94163f89e4e3fe61b20158b93689a7431b98828e3c6c18f19c",
+  "ready_sha256": "03edaeb65d5d80a84dc04e29284287e193d91b2fc9e8e6d7e0b1b1e2dd8a32e4",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "10f8eb677245b549636f5ac741432d44ad24045e91abd6457528b4627680f945",
+    "T2_SemanticID_4k.png": "3a1c9429011fa436b8030028e7e8988c30312ef3d8e61febca4aa4463a05fd15"
+  },
+  "changes": [
+    "Petrol-blue paint and darker beige painted roof",
+    "Matte charcoal hardware with a darker runtime albedo",
+    "Existing grunge, 2.0 m rack, taupe box, fitted guards and close-body awning retained"
+  ],
+  "game_testing": false
+}

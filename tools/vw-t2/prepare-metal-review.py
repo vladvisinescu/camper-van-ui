@@ -18,7 +18,8 @@ if stage=='prepare':
     area.type='NODE_EDITOR';area.ui_type='ShaderNodeTree'
     for mat in list(bpy.data.materials):
         if not mat.use_nodes or not mat.name.startswith('T2 | Style Mat'):continue
-        owner=next(o for o in bpy.context.scene.objects if o.type=='MESH' and mat in o.data.materials[:])
+        owner=next((o for o in bpy.context.scene.objects if o.type=='MESH' and mat in o.data.materials[:]),None)
+        if owner is None:continue  # Replaced finishes may remain as unused datablocks.
         bpy.context.view_layer.objects.active=owner
         owner.active_material_index=list(owner.data.materials).index(mat)
         space=area.spaces.active;space.shader_type='OBJECT';space.pin=True
