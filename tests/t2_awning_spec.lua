@@ -1,4 +1,4 @@
-package.path = "previews/VWT2/common/media/lua/shared/?.lua;common/media/lua/shared/?.lua;" .. package.path
+package.path = "packages/VolkswagenT2/common/media/lua/shared/?.lua;" .. package.path
 local events = {}
 Events = setmetatable({}, {__index = function(t, key)
     local event = {Add = function(fn) events[key] = fn end}; rawset(t, key, event); return event
@@ -31,8 +31,20 @@ local dead, occupant, playerZ = false, nil, 0
 local player = {isDead=function() return dead end, getVehicle=function() return occupant end,
     getZ=function() return playerZ end}
 function getVehicleById(id) return id==42 and vehicle or nil end
-dofile("previews/VWT2/common/media/lua/server/CVUIT2_Awning.lua")
+dofile("packages/VolkswagenT2/common/media/lua/server/CVUIT2_Awning.lua")
 CVUIT2Parts.createAwning(vehicle, part)
+events.OnGameBoot() -- The standalone package must boot without CamperVanUI.
+local marker, sends = nil, 0
+function instanceItem(kind) assert(kind == "VWT2.CamperSpace"); return {} end
+local seat = {
+    getInventoryItem = function() return marker end,
+    setInventoryItem = function(_, item) marker = item end,
+    getItemContainer = function() return nil end,
+}
+local van = {transmitPartItem = function() sends = sends + 1 end}
+CVUIT2Parts.initPlace(van, seat)
+CVUIT2Parts.initPlace(van, seat)
+assert(marker and sends == 1 and not CVUIT2Parts.noStorage())
 local function reject()
     local count=transmissions
     assert(not CVUIT2Awning.apply(player, vehicle, true))

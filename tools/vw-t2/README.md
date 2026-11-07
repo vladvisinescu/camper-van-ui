@@ -16,7 +16,7 @@ stock shader's **60-bone** guard rather than the authoring package's 64.
    failure. Never run this exporter through the live Blender MCP.
 2. Run `build-preview.py ASSET_DIRECTORY DERIVED_AWNING_DIRECTORY GAME_MEDIA`
    with Python containing Pillow/numpy. It validates source checksums and writes
-   only `previews/VWT2/`, including model registration, measured wheels, native
+   only `packages/VolkswagenT2/`, including model registration, measured wheels, native
    mask conversion, attribution and asset hashes. Existing output files listed
    by this builder are regenerated; it performs no recursive deletion.
 3. With the same Pillow/numpy Python, run
@@ -152,3 +152,73 @@ See [the delivery record](../../docs/t2-petrol-beige-20261103.md). Use
 `petrol-beige-20261103.lock.json` and `petrol-appearance-20261103.lock.json`
 with their matching local READY/atlas/AO. Reacquire named mesh data layers after
 mode switches; do not retain RNA CustomData handles across UV edit operations.
+
+## Priority 2K UV repack — 2026-11-03
+
+See [the repack record and matched renders](../../docs/t2-uv-repack-20261103.md).
+The bake stage accepts an explicit optional repack configuration; omitting it
+preserves the original workflow. Start with a fresh copy of the retained
+petrol/beige `T2_Prepared_Bake.blend` in a new local directory, then run:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender \
+  --background --factory-startup --disable-autoexec --threads 4 \
+  .local/NEW_REPACK/assets/T2_Prepared_Bake.blend --python-exit-code 1 \
+  --python tools/vw-t2/prepare-metal-review.py -- bake \
+  .local/NEW_REPACK/assets REVIEW_MASTER_SHA256 \
+  --uv-repack tools/vw-t2/uv-repack-20261103.json
+```
+
+Replace the output directory and review-master SHA with the actual copied
+source. `atlas_repack.py` scales connected islands by semantic priority and packs
+them with cardinal rotation and gutters. It preserves `SourceUV` and checks
+position, topology and custom-normal hashes before/after. Its report and corner
+archive are saved beside the source. Minimum island size protects small zinc
+bolts, and exact inspected source-region IDs select both license plates.
+The weights are relative priorities: actual density is measured after packing.
+
+Changing UVs requires fresh Albedo, Roughness, Metallic, Opacity, SemanticID and
+Normal bakes, then the normal rig/export/roof/corner and native awning-reduction
+stages. Do not reuse an old color/material atlas or tangent-space normal map.
+`check-uv-layout.py` independently rasterizes triangle interiors at 4K and rejects
+overlapping islands. Run it in background Blender on the repacked Atlased file.
+Run `check-metal-materials.py` on the final packaged albedo; its 20 checks include
+dark frames and grouped zinc bolts, with white/black corruption controls.
+
+For unchanged geometry only, `remap-contact-ao.py` transports the existing scalar
+AO using old/new corner archives, checking identical geometry hashes and triangle
+indices. Its positional arguments are `OLD_CORNERS NEW_CORNERS OLD_AO OLD_READY
+NEW_READY OUTPUT_DIR`. It does not ray-trace new AO; geometry changes require
+`bake-contact-ao.py` instead. The source archive must use the original pre-strip
+UVs and matching mesh/corner ordering, not an arbitrary exported FBX.
+
+The current retained work is `.local/t2-uv-repack-20261103/`, including its READY,
+all source channels, derived awning, AO transfer, local rebuild/package scripts,
+validation logs and editable runtime review. Build with the paired
+`uv-repack-20261103.lock.json` and `appearance-uv-repack-20261103.lock.json`, plus
+that exact AO. Native atlas/mask/light/wear maps must all be regenerated together.
+Runtime dimensions remain unchanged; importer checks are file validation and do
+not establish in-game appearance or performance.
+
+## Collision inheritance correction — 2026-11-03
+
+`build-preview.py` now strips the private baseline's `VanCollision` reference:
+its compound shapes were authored for the vanilla model's 1.82 scale and also
+disable chassis collision. The T2 uses scale 1.0. Its vehicle template explicitly
+enables the existing 1.85 × 1.50 × 4.40 m chassis instead. Removing the reference
+prevents retaining unwanted custom boxes alongside the corrected chassis.
+
+`CheckNativeScripts.java` checks effective loader state, dimensions and placement,
+not just declared source text. The three additional negative controls reject
+disabled/undersized chassis and reintroduced vanilla compound boxes, bringing
+the native file harness total to ten. See
+[diagnosis and local validation](../../docs/t2-collision-20261103.md).
+
+The user-authorized native Mac pass subsequently checked three low-speed contact
+cases using the exact corrected script: front-to-rear, front-to-front and
+front-to-side. `tests/native/t2_collision_fixture.lua` is a fixed-command,
+world-gated development helper retained outside deployable roots. It records
+body outlines via native `getWorldPos`; `VehiclePoly` fields are not Lua-exposed,
+and B42's file writer rejects `.csv`, so the raw comma-separated samples use
+`.txt` in the private cache. See the linked diagnosis for screenshots, measured
+results, source preservation, startup/cleanup evidence and acceptance limits.

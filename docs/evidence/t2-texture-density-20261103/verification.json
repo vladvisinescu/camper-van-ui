@@ -1,0 +1,38 @@
+{
+  "protected_files": 68,
+  "protected_files_changed": [],
+  "source_to_atlas_coordinate_error": 0,
+  "positions_and_normals_identical": true,
+  "dense_front_faces": 266,
+  "same_cameras_and_lighting": true,
+  "cases": {
+    "A": {
+      "size": [
+        2048,
+        2048
+      ],
+      "panel_width_px": 68,
+      "rgba8_color_map_mib": 16
+    },
+    "B": {
+      "size": [
+        4096,
+        4096
+      ],
+      "panel_width_px": 136,
+      "rgba8_color_map_mib": 64
+    },
+    "C": {
+      "size": [
+        2048,
+        2048
+      ],
+      "panel_width_px": 252,
+      "rgba8_color_map_mib": 16,
+      "other_uv_u_scale": 0.875
+    }
+  },
+  "memory_scope": "Uncompressed RGBA8 color map only, before mipmaps; not measured VRAM",
+  "native_acceptance": false,
+  "deployed": false
+}

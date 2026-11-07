@@ -1,0 +1,163 @@
+{
+  "scope": "Blender review only. No native export, game, installed data or Deck access.",
+  "source": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-petrol-beige-20261103/T2_Reviewed_Source.blend",
+  "source_sha256": "6ef211460a542e94163f89e4e3fe61b20158b93689a7431b98828e3c6c18f19c",
+  "original_model_used": true,
+  "original_front_rear_guards_unchanged": [
+    "Front bumper guard | continuous welded frame",
+    "Rear engine guard | continuous welded frame"
+  ],
+  "original_guard_signatures": {
+    "Front bumper guard | continuous welded frame": "bc40457ee2b811409c55d5366d0e26eb2523ef2e8371ba2a85053c0e49c22f32",
+    "Rear engine guard | continuous welded frame": "3713e806a073667a853ef931d4766c90c2df33b3f5d9b516e0aabc3866d1af10"
+  },
+  "actual_body_panels": [
+    "Body refinement | Rear engine panel",
+    "Body refinement | Right rear quarter",
+    "Body refinement | Rear upper hatch",
+    "Body refinement | Front center",
+    "Body refinement | Front right",
+    "Body refinement | Rear right",
+    "Body refinement | Right cab door",
+    "Body refinement | Right middle panel",
+    "Body refinement | Left rear quarter",
+    "Body refinement | Front left",
+    "Body refinement | Rear left",
+    "Body refinement | Left cab door",
+    "Body refinement | Left middle panel"
+  ],
+  "correspondence": [
+    {
+      "panel": "Rear engine panel",
+      "max_original_surface_error_m": 2.731428025981586e-07
+    },
+    {
+      "panel": "Right rear quarter",
+      "max_original_surface_error_m": 0.000360209058271721
+    },
+    {
+      "panel": "Rear upper hatch",
+      "max_original_surface_error_m": 2.52827703661751e-05
+    },
+    {
+      "panel": "Front center",
+      "max_original_surface_error_m": 1.0669772564142477e-05
+    },
+    {
+      "panel": "Warm ivory window band",
+      "max_original_surface_error_m": 0.00018099002772942185
+    },
+    {
+      "panel": "Front right",
+      "max_original_surface_error_m": 0.00018099002772942185
+    },
+    {
+      "panel": "Rear right",
+      "max_original_surface_error_m": 0.0004740188014693558
+    },
+    {
+      "panel": "Right cab door",
+      "max_original_surface_error_m": 8.452854672214016e-05
+    },
+    {
+      "panel": "Right middle panel",
+      "max_original_surface_error_m": 1.8166983863920905e-05
+    },
+    {
+      "panel": "Left rear quarter",
+      "max_original_surface_error_m": 0.0003601845819503069
+    },
+    {
+      "panel": "Front left",
+      "max_original_surface_error_m": 0.00018099002772942185
+    },
+    {
+      "panel": "Rear left",
+      "max_original_surface_error_m": 0.000473871041322127
+    },
+    {
+      "panel": "Left cab door",
+      "max_original_surface_error_m": 8.508122118655592e-05
+    },
+    {
+      "panel": "Left middle panel",
+      "max_original_surface_error_m": 1.8706774426391348e-05
+    }
+  ],
+  "refitted_supports": [
+    "Medical box | contacting side bracket",
+    "Medical box | contacting side bracket.001",
+    "Medical box | contacting side bracket.002",
+    "Medical box | contacting side bracket.003",
+    "Electrical | contacting box stand-off",
+    "Electrical | contacting box stand-off.001",
+    "Electrical | contacting box stand-off.002",
+    "Electrical | contacting box stand-off.003",
+    "Electrical | contacting conduit clip mount",
+    "Electrical | contacting conduit clip mount.001",
+    "Electrical | contacting box stand-off.004",
+    "Electrical | contacting box stand-off.005",
+    "Electrical | contacting box stand-off.006",
+    "Electrical | contacting box stand-off.007",
+    "Electrical | contacting conduit clip mount.002",
+    "Electrical | contacting conduit clip mount.003",
+    "Electrical | contacting conduit clip mount.004",
+    "Electrical | contacting conduit clip mount.005",
+    "Electrical | contacting conduit clip mount.006",
+    "Electrical | contacting conduit clip mount.007"
+  ],
+  "selective_reductions": [
+    {
+      "object": "portable_generator",
+      "before": 26299,
+      "after": 18934,
+      "ratio": 0.72,
+      "maximum_vertex_surface_error_m": 0.000656832242384553
+    },
+    {
+      "object": "metal_jerrycan_green_body",
+      "before": 3942,
+      "after": 2443,
+      "ratio": 0.62,
+      "maximum_vertex_surface_error_m": 8.903130947146565e-05
+    },
+    {
+      "object": "metal_jerrycan_green_cap",
+      "before": 1048,
+      "after": 648,
+      "ratio": 0.62,
+      "maximum_vertex_surface_error_m": 3.9007358282106e-05
+    },
+    {
+      "object": "metal_jerrycan_green_fastener",
+      "before": 1010,
+      "after": 625,
+      "ratio": 0.62,
+      "maximum_vertex_surface_error_m": 0.00010835941066034138
+    },
+    {
+      "object": "metal_jerrycan_green_latch",
+      "before": 3118,
+      "after": 1932,
+      "ratio": 0.62,
+      "maximum_vertex_surface_error_m": 7.353001274168491e-05
+    },
+    {
+      "object": "metal_jerrycan_green_pin",
+      "before": 518,
+      "after": 321,
+      "ratio": 0.62,
+      "maximum_vertex_surface_error_m": 0.00010078460036311299
+    },
+    {
+      "object": "small_lpg_tank",
+      "before": 15042,
+      "after": 7219,
+      "ratio": 0.48,
+      "maximum_vertex_surface_error_m": 0.00027289867284707725
+    }
+  ],
+  "triangles_before": 306271,
+  "triangles_after": 266778,
+  "reduction_percent": 12.89478925526739
+}

@@ -42,13 +42,25 @@ public class CheckNativeScripts {
         need(vehicle.getSeats()==3 && vehicle.getPassengerCount()==3 && vehicle.getPassengerIndex("FrontLeft")==0
             && vehicle.getPassengerIndex("FrontRight")==1 && vehicle.getPassengerIndex("CVUICamperRear")==2,"Seat order");
         need(vehicle.getWheelCount()==4 && Math.abs(vehicle.getModelScale()-1)<1e-6,"Wheel/physics scale");
+        var collisionFlag=VehicleScript.class.getDeclaredField("useChassisPhysicsCollision");collisionFlag.setAccessible(true);
+        need(collisionFlag.getBoolean(vehicle) && vehicle.hasPhysicsChassisShape(),"T2 chassis collision disabled");
+        need(vehicle.getPhysicsShapeCount()==0,"Inherited vanilla compound collider would use the wrong scale");
+        var shape=vehicle.getPhysicsChassisShape();var extent=vehicle.getExtents();var center=vehicle.getCenterOfMassOffset();
+        need(Math.abs(shape.x-1.85f)<1e-5 && Math.abs(shape.y-1.50f)<1e-5 && Math.abs(shape.z-4.40f)<1e-5
+            && shape.distance(extent)<1e-5,"T2 collision footprint does not match the declared full-size body");
+        need(Math.abs(center.x)<1e-5 && Math.abs(center.z)<1e-5 && Math.abs(center.y-.75f)<1e-5,"T2 collider center shifted");
         need(vehicle.getSkinCount()==1,"Inherited vanilla skin would replace the T2 atlas");
         for(String id:List.of("Engine","GasTank","Battery","Muffler","SeatFrontLeft","SeatFrontRight",
             "BrakeFrontLeft","BrakeFrontRight","BrakeRearLeft","BrakeRearRight",
             "SuspensionFrontLeft","SuspensionFrontRight","SuspensionRearLeft","SuspensionRearRight"))
             need(vehicle.getPartById(id)!=null,"Native mechanics lost: "+id);
         need(vehicle.getPartById("TruckBed").container.capacity==160,"Cargo baseline");
-        need(vehicle.getPartById("CVUICamperPlace").container.capacity==0,"Seat marker storage");
+        var place=vehicle.getPartById("CVUICamperPlace");
+        need(place.container.capacity==0,"Seat marker storage");
+        need(place.itemType.equals(List.of("VWT2.CamperSpace")),"Standalone seat marker");
+        var markerPath=Path.of(args[2]);
+        var marker=ScriptParser.parse(Files.readString(markerPath)).getBlock("module","VWT2");
+        need(marker!=null && marker.getBlock("item","CamperSpace")!=null,"Missing packaged seat marker");
         need(vehicle.getPartById("CVUIT2Awning").door!=null,"Awning native state missing");
         need(vehicle.getPartById("DoorMiddleRight").door!=null,"Sliding access is not a door");
         int models=0,panes=0;
@@ -69,6 +81,6 @@ public class CheckNativeScripts {
         }
         need(vehicle.getPartById("CVUIT2WindowMiddleRight").parent.equals("DoorMiddleRight"),"Sliding pane detached");
         need(vehicle.getPartById("WindshieldRear").parent.equals("DoorRear"),"Hatch pane detached");
-        System.out.printf("{\"vehicle_parts_before_camper_mounts\":%d,\"models\":%d,\"glass_panes\":%d,\"passengers\":3,\"wheels\":4,\"native_vehicle_loader\":true,\"game_testing\":false}%n",vehicle.getPartCount(),models,panes);
+        System.out.printf("{\"vehicle_parts_before_camper_mounts\":%d,\"models\":%d,\"glass_panes\":%d,\"passengers\":3,\"wheels\":4,\"native_vehicle_loader\":true,\"collision\":{\"chassis_enabled\":true,\"custom_shapes\":0,\"dimensions_m\":[1.85,1.50,4.40],\"center_m\":[0,0.75,0]},\"game_testing\":false}%n",vehicle.getPartCount(),models,panes);
     }
 }

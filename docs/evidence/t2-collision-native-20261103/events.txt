@@ -1,0 +1,6 @@
+READY disposable collision fixture; waiting for explicit fixed command
+SETUP rear driver=255 target=254 forward=-0.17777909338474274,-0.9840704202651978 scale=1 customShapes=0
+PAUSE rear peak=3.5103960037231445 minGap=-0.0060905533591721905
+SETUP front driver=254 target=255 forward=0.10554574429988861,-0.9944144487380981 scale=1 customShapes=0
+SETUP side driver=255 target=254 forward=-0.08152618259191513,-0.996671199798584 scale=1 customShapes=0
+PAUSE side peak=9.379104614257812 minGap=-0.013177456423363765

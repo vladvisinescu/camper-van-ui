@@ -3,7 +3,7 @@
 # Recovery versions are retained locally when needed; deployments create no Deck backups.
 set -euo pipefail
 REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-SOURCE="${REPO_ROOT}/previews/VWT2"
+SOURCE="${REPO_ROOT}/packages/VolkswagenT2"
 PZ_ROOT='/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid'
 DEST="${PZ_ROOT}/mods/CamperVanUI_T2Preview"
 test -d "${SOURCE}/common"
@@ -12,7 +12,7 @@ grep -qx 'id=CamperVanUI_T2Preview' "${SOURCE}/42/mod.info"
 ssh -o BatchMode=yes -o ConnectTimeout=8 steamdeck "set -eu
  test -f /home/deck/.local/share/Steam/steamapps/appmanifest_108600.acf
  test -d '${PZ_ROOT}'
- test -f '${PZ_ROOT}/mods/CamperVanUI/42/mod.info'
+ test -d '${PZ_ROOT}/mods'
  test ! -L '${DEST}'
  test ! -L '${DEST}/common'
  test ! -L '${DEST}/42'
@@ -29,6 +29,6 @@ done
 ssh steamdeck "if grep -Eq '^[[:space:]]*mod = CamperVanUI_T2Preview,' '${PZ_ROOT}/mods/default.txt'; then
  echo '[T2 deploy] Preview already globally enabled.'
 else
- echo '[T2 deploy] Enable Camper Van UI - T2 Preview in your test setup. Mod/save lists unchanged.'
+ echo '[T2 deploy] Enable Volkswagen T2 Survival in your test setup. Mod/save lists unchanged.'
 fi"
 echo '[T2 deploy] Payload current; no helper, fixture save or game launch delivered.'

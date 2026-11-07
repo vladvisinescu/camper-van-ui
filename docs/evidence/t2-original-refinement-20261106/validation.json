@@ -1,0 +1,1418 @@
+{
+  "scope": "Saved Blender authoring checks only",
+  "original_model_used": true,
+  "original_guards_exact": {
+    "Front bumper guard | continuous welded frame": true,
+    "Rear engine guard | continuous welded frame": true
+  },
+  "protected_files": 40,
+  "protected_files_changed": [],
+  "overlay_objects_remaining": [],
+  "actual_body_skin_max_original_surface_error_m": 0.0004740188014693558,
+  "original_body_standoff_m": 0,
+  "reseated_fasteners": 174,
+  "contact_samples": 21152,
+  "max_fastener_gap_m": 0.0002204055138008698,
+  "max_fastener_penetration_m": 0.00017326221652069762,
+  "max_fastener_axis_degrees": 0.027976455118293345,
+  "missing_hits": 0,
+  "triangles_before": 306271,
+  "triangles_after": 266778,
+  "reduction_percent": 12.89478925526739,
+  "rust": "Soft-edged broken oxide driven by metric distances to actual body boundaries; no free-standing rust meshes or UV-square borders",
+  "paint": "Subtle 3D paint fading and patina in fixed original-body coordinates",
+  "contacts": [
+    {
+      "name": "Refitted | Side plating | visible fastener washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.7754727821284177e-07,
+      "penetration_m": 0.00015349654609053687,
+      "axis_degrees": 0.011007635464414446
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.001 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 6.467689050992931e-08,
+      "penetration_m": 0.00015843123765080236,
+      "axis_degrees": 0.012967433906517938
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.002 washer",
+      "samples": 180,
+      "misses": 0,
+      "gap_m": 1.1732213067716657e-07,
+      "penetration_m": 0.0001122746987221035,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.003 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.082301292296364e-05,
+      "penetration_m": 3.0719652453825574e-05,
+      "axis_degrees": 0.008131127215744428
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.004 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836485924732187e-07,
+      "penetration_m": 0.0001533781689886382,
+      "axis_degrees": 0.019934539523475
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.005 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836485214189452e-07,
+      "penetration_m": 0.00015331899544435146,
+      "axis_degrees": 0.015430271468643519
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.006 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836485214189452e-07,
+      "penetration_m": 0.00015349655291174713,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.373625698013111e-05,
+      "penetration_m": 5.960463766996327e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.001 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 7.151465979404747e-07,
+      "penetration_m": 2.979777491418645e-07,
+      "axis_degrees": 0.019419361830542835
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.002 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1322339332764386e-06,
+      "penetration_m": 6.555038680744474e-07,
+      "axis_degrees": 0.025173449780020417
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.007 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.815464021452499e-08,
+      "penetration_m": 0.00015059042152643087,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.008 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836521451868975e-07,
+      "penetration_m": 0.00015325981030400726,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.009 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468808688708805e-08,
+      "penetration_m": 0.0001506550961494213,
+      "axis_degrees": 0.006929252427270755
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.010 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836475977133887e-07,
+      "penetration_m": 0.00015367409514510655,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.011 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468814062188244e-08,
+      "penetration_m": 0.00015059041061249445,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.012 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 2.367294911209683e-07,
+      "penetration_m": 0.00015325980371017067,
+      "axis_degrees": 0.0239677813650072
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.013 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468808333437437e-08,
+      "penetration_m": 0.00015070671497596777,
+      "axis_degrees": 0.019154047020960685
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.014 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836475266591151e-07,
+      "penetration_m": 0.00015355572645603388,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.015 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468793101177539e-08,
+      "penetration_m": 0.00015064856870594667,
+      "axis_degrees": 0.022663518768569323
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.016 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.775471218934399e-07,
+      "penetration_m": 0.00015325981416935974,
+      "axis_degrees": 0.01915408791225953
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.017 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1630927332362262e-07,
+      "penetration_m": 0.00015046755606817896,
+      "axis_degrees": 0.0163970487899959
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.018 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836493740702281e-07,
+      "penetration_m": 0.00015367409901045903,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.003 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.3617016015341505e-05,
+      "penetration_m": 5.960463766996327e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.004 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.7878748792554688e-07,
+      "penetration_m": 5.959583049275352e-08,
+      "axis_degrees": 0.013945818438644307
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.005 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.7877418656553345e-07,
+      "penetration_m": 5.959139670608238e-08,
+      "axis_degrees": 0.011507454067068393
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.006 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.367665146667906e-05,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.007 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1919168230178911e-07,
+      "penetration_m": 5.959584115089456e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.008 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1918279341216476e-07,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.012830074909820462
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.019 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.2284285055841337e-07,
+      "penetration_m": 0.00015059041788845207,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.020 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 2.5089599375860416e-07,
+      "penetration_m": 0.00015373326345979876,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.021 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.6206260120554816e-06,
+      "penetration_m": 0.0001483986784478475,
+      "axis_degrees": 0.016025527800052203
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.022 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468808733117726e-08,
+      "penetration_m": 0.00015064855961099965,
+      "axis_degrees": 0.019779253688073185
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.023 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.7754672398950788e-07,
+      "penetration_m": 0.00015367408786914893,
+      "axis_degrees": 0.015168264010071089
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.024 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.18364503975954e-07,
+      "penetration_m": 0.0001528313744074694,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.025 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836477398219358e-07,
+      "penetration_m": 0.00015361492023657775,
+      "axis_degrees": 0.006984103057913474
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.026 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 2.9591126349259866e-07,
+      "penetration_m": 0.0001530089205061813,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.027 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1630952201358014e-07,
+      "penetration_m": 0.0001384361607961182,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.028 washer",
+      "samples": 144,
+      "misses": 0,
+      "gap_m": 1.1836475977133887e-07,
+      "penetration_m": 0.00013085900252463034,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.009 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.367664869748099e-05,
+      "penetration_m": 5.960463411724959e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.010 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.3838336460357823e-07,
+      "penetration_m": 5.959584115089456e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.011 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1918279341216476e-07,
+      "penetration_m": 5.959139670608238e-08,
+      "axis_degrees": 0.011257827299407072
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.012 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.0990385337427142e-05,
+      "penetration_m": 7.072365341908096e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.029 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.183644187108257e-07,
+      "penetration_m": 0.00015314146708078624,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.030 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 6.467690116807034e-08,
+      "penetration_m": 0.0001257663715250601,
+      "axis_degrees": 0.010919556546551133
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.031 washer",
+      "samples": 180,
+      "misses": 0,
+      "gap_m": 1.1732142723985817e-07,
+      "penetration_m": 0.0001293209522827965,
+      "axis_degrees": 0.0034970568555893434
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.032 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.415640347854577e-05,
+      "penetration_m": 3.2816169225791114e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.033 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836440449997099e-07,
+      "penetration_m": 0.0001534965308565006,
+      "axis_degrees": 0.02422782074823111
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.034 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 5.9182202249985494e-08,
+      "penetration_m": 0.00015343736299655575,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.035 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836440449997099e-07,
+      "penetration_m": 0.0001532006294837629,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.013 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.36170123773627e-05,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.01915182129137273
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.014 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 7.747422614556854e-07,
+      "penetration_m": 2.3838224194605573e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.015 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.311008077209408e-06,
+      "penetration_m": 5.363214654607873e-07,
+      "axis_degrees": 0.016174626390273714
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.036 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.2284289141462068e-07,
+      "penetration_m": 0.00015058386998134665,
+      "axis_degrees": 0.00968715682103161
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.037 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836494451245017e-07,
+      "penetration_m": 0.00015355573532360722,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.038 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468844482299119e-08,
+      "penetration_m": 0.00015046757926029386,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.039 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 5.9182468703511404e-08,
+      "penetration_m": 0.0001533189997644513,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.040 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468824764738201e-08,
+      "penetration_m": 0.00015064858007463044,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.041 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836546320864727e-07,
+      "penetration_m": 0.00015349653449447942,
+      "axis_degrees": 0.013987539322699919
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.042 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.815481074478157e-08,
+      "penetration_m": 0.00015064857279867283,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.043 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836547741950199e-07,
+      "penetration_m": 0.00015361490545728884,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.044 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.8154558502110376e-08,
+      "penetration_m": 0.00015053225297378958,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.045 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836547741950199e-07,
+      "penetration_m": 0.0001534965440441738,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.046 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.228428647692681e-07,
+      "penetration_m": 0.0001507067331658618,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.047 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836492319616809e-07,
+      "penetration_m": 0.0001533781746729801,
+      "axis_degrees": 0.017823585139331095
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.016 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.3617016015341505e-05,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.017 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1919165388007968e-07,
+      "penetration_m": 1.1919165388007968e-07,
+      "axis_degrees": 0.005336567480570583
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.018 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.191827365687459e-07,
+      "penetration_m": 1.191827365687459e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.019 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.3617016015341505e-05,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.020 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1919164677465233e-07,
+      "penetration_m": 5.9595823387326163e-08,
+      "axis_degrees": 0.020686232885985523
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.021 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.959133986266352e-08,
+      "penetration_m": 5.959133986266352e-08,
+      "axis_degrees": 0.0181261278880312
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.048 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.8154558502110376e-08,
+      "penetration_m": 0.00015064857461766223,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.049 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836493030159545e-07,
+      "penetration_m": 0.0001530089261905232,
+      "axis_degrees": 0.015282103080454778
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.050 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.7324297303389358e-06,
+      "penetration_m": 0.00014925619620953512,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.051 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468833602113477e-08,
+      "penetration_m": 0.0001505257278040517,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.052 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836493030159545e-07,
+      "penetration_m": 0.00015331898748627282,
+      "axis_degrees": 0.016180850371531084
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.053 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.7754688030890975e-07,
+      "penetration_m": 0.00015337817548335356,
+      "axis_degrees": 0.01615582600038891
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.054 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836459634650964e-07,
+      "penetration_m": 0.00015337818081206933,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.055 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 5.918247225622508e-08,
+      "penetration_m": 0.0001535557271381549,
+      "axis_degrees": 0.012074554568516822
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.056 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 6.468832935979663e-08,
+      "penetration_m": 0.00015382286755993846,
+      "axis_degrees": 0.017820585446621958
+    },
+    {
+      "name": "Refitted | Side plating | visible fastener.057 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 1.1836547031407463e-07,
+      "penetration_m": 0.0001535557262286602,
+      "axis_degrees": 0.013540049880322282
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.022 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.3617016015341505e-05,
+      "penetration_m": -0.0,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.023 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1919163966922497e-07,
+      "penetration_m": 5.9595819834612485e-08,
+      "axis_degrees": 0.007944254642259846
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.024 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1918267972532703e-07,
+      "penetration_m": 5.959133986266352e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Side plating | seam fastener.025 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.180175704324938e-05,
+      "penetration_m": 7.112708112595734e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.7792579569686495e-05,
+      "penetration_m": 0.00012850053280999418,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.001 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.362499859742684e-06,
+      "penetration_m": 2.3104836543552665e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.002 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 5.94095098449543e-07,
+      "penetration_m": 1.2605920932884374e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.003 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 9.944685004370513e-06,
+      "penetration_m": 1.1527763760454945e-05,
+      "axis_degrees": 0.022931735496013878
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.004 washer",
+      "samples": 296,
+      "misses": 0,
+      "gap_m": 4.2833325153424084e-06,
+      "penetration_m": 0.00014445728538703406,
+      "axis_degrees": 0.020982341247527143
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.005 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.2393975197255713e-06,
+      "penetration_m": 0.0001405623688697233,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.006 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 9.293051539316366e-05,
+      "penetration_m": 4.869217980285612e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.007 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.394170017794295e-07,
+      "penetration_m": 6.179238754100425e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.008 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.94507639281494e-07,
+      "penetration_m": 7.033245822185563e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.009 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 8.659546182343547e-06,
+      "penetration_m": 0.00015692279612267157,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.010 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.7992519616427671e-06,
+      "penetration_m": 1.298504275837331e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.011 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.371922693811257e-07,
+      "penetration_m": 0.00014395325570148998,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.012 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00013884927011531545,
+      "penetration_m": 2.860678627314428e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.013 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.4423127076289575e-07,
+      "penetration_m": 2.360695106062849e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.014 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.983898937993558e-07,
+      "penetration_m": 6.709327897169715e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.015 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 2.412108326410589e-07,
+      "penetration_m": 8.513514251262677e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.016 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001396818140619871,
+      "penetration_m": 2.393786227017358e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.017 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.4015044530756313e-07,
+      "penetration_m": 2.4015044530756313e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.018 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 7.24621372683032e-07,
+      "penetration_m": 6.659877828951721e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.019 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.3912823232663527e-07,
+      "penetration_m": 0.0001537972223104589,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.020 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.4737307449941284e-06,
+      "penetration_m": 4.910378051947717e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.021 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.520086769403074e-07,
+      "penetration_m": 0.00014954077408191324,
+      "axis_degrees": 0.020918495678799196
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.022 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.4728479657000193e-06,
+      "penetration_m": 4.34108556799373e-05,
+      "axis_degrees": 0.015929852151503575
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.023 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.460367526380125e-07,
+      "penetration_m": 0.00015378468211224572,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.024 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.4737306219814172e-06,
+      "penetration_m": 2.626513939674169e-07,
+      "axis_degrees": 0.014888183123935674
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.025 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 7.401095878378783e-07,
+      "penetration_m": 0.00013461988237395417,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.026 washer",
+      "samples": 112,
+      "misses": 0,
+      "gap_m": 9.265809717362572e-05,
+      "penetration_m": 4.869217923442193e-05,
+      "axis_degrees": 0.017831561215989052
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.027 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.394170612873836e-07,
+      "penetration_m": 5.497404040966103e-05,
+      "axis_degrees": 0.007721292475773564
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.028 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.945081313323385e-07,
+      "penetration_m": 6.983795026371808e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.029 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1288455198155134e-05,
+      "penetration_m": 0.00012881738166470313,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.030 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.5311918509250972e-06,
+      "penetration_m": 2.325879415820964e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.031 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.636626660392551e-07,
+      "penetration_m": 1.1447855018609232e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.032 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.0076509795453603e-05,
+      "penetration_m": 1.1536220210217607e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.033 washer",
+      "samples": 324,
+      "misses": 0,
+      "gap_m": 4.0235927372123115e-06,
+      "penetration_m": 0.0001380791945848614,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.034 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.1990919233539898e-05,
+      "penetration_m": 0.00015538647267021588,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.035 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.8166910962236216e-06,
+      "penetration_m": 1.2890033644907817e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.036 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.4880164485475689e-05,
+      "penetration_m": 1.659276756527106e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.037 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.3600852046824485e-06,
+      "penetration_m": 8.921981564657955e-07,
+      "axis_degrees": 0.01690746528779532
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.038 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001160589052915384,
+      "penetration_m": 3.128972295485255e-06,
+      "axis_degrees": 0.025217635811709393
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.039 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.281987576679967e-07,
+      "penetration_m": 2.6651149420686693e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.040 washer",
+      "samples": 720,
+      "misses": 0,
+      "gap_m": 0.00020954267446882113,
+      "penetration_m": 0.00017326221652069762,
+      "axis_degrees": 0.015218225578141608
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.041 washer",
+      "samples": 500,
+      "misses": 0,
+      "gap_m": 0.00010335546392070682,
+      "penetration_m": 0.00012958815176489225,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.042 washer",
+      "samples": 228,
+      "misses": 0,
+      "gap_m": 2.3142924732155734e-07,
+      "penetration_m": 0.00014849901231173135,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.043 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00012073233961018559,
+      "penetration_m": 3.7656951334952282e-06,
+      "axis_degrees": 0.02239208965073322
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.044 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.498433566699987e-07,
+      "penetration_m": 2.449302871632142e-07,
+      "axis_degrees": 0.015639313746682152
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.045 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.6554185978966416e-06,
+      "penetration_m": 9.608520077364346e-07,
+      "axis_degrees": 0.021298698506054772
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.046 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.801150073063809e-07,
+      "penetration_m": 2.443854913991572e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.047 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.44653042713594e-07,
+      "penetration_m": 4.823377037777021e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.048 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00014478589014288445,
+      "penetration_m": 2.2045642147361377e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.049 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.4654981145566524e-07,
+      "penetration_m": 2.3445329588867025e-07,
+      "axis_degrees": 0.011465867690610422
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.050 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.9304209644133152e-06,
+      "penetration_m": 4.804260047563957e-07,
+      "axis_degrees": 0.023300873928694055
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.051 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.80114840328838e-07,
+      "penetration_m": 2.443854807410162e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.052 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.4465308978705025e-07,
+      "penetration_m": 4.823376698048776e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.053 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001447858851406636,
+      "penetration_m": 2.6977407543427034e-06,
+      "axis_degrees": 0.008566004904343784
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.054 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.3726956044356484e-07,
+      "penetration_m": 2.397129625908434e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.055 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00014710513481475118,
+      "penetration_m": 2.3493520018291747e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.056 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.387308781770514e-07,
+      "penetration_m": 1.4037712325887242e-08,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.057 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001467294096444416,
+      "penetration_m": 2.5487549848435265e-07,
+      "axis_degrees": 0.012974957877813904
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.058 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.457498053942686e-07,
+      "penetration_m": 9.829994254972885e-07,
+      "axis_degrees": 0.017500789468593587
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.059 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00014649423163770603,
+      "penetration_m": 9.799962814710777e-07,
+      "axis_degrees": 0.016836453771330685
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.060 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.457497290109245e-07,
+      "penetration_m": 2.457497290109245e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.061 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001465140415727456,
+      "penetration_m": 2.3512288294114114e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.062 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.397129754694305e-07,
+      "penetration_m": 2.3726954623271013e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.063 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00014687020097881032,
+      "penetration_m": 2.558565570520699e-07,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.064 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.52679932088995e-07,
+      "penetration_m": 5.364352020365004e-07,
+      "axis_degrees": 0.027976455118293345
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.065 washer",
+      "samples": 656,
+      "misses": 0,
+      "gap_m": 0.0001350177223287119,
+      "penetration_m": 0.0001411808623856814,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.066 washer",
+      "samples": 496,
+      "misses": 0,
+      "gap_m": 0.0002204055138008698,
+      "penetration_m": 0.00015481076900414337,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.067 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.5190780004559201e-05,
+      "penetration_m": 1.5740650042062043e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.068 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 1.3600881929587416e-06,
+      "penetration_m": 8.921945793272101e-07,
+      "axis_degrees": 0.01630918748367136
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.069 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.00011486413620787062,
+      "penetration_m": 2.2292750703201136e-06,
+      "axis_degrees": 0.012363963105980754
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.070 washer",
+      "samples": 304,
+      "misses": 0,
+      "gap_m": 2.314275278081368e-07,
+      "penetration_m": 0.00013997579264923843,
+      "axis_degrees": 0.013767926639376156
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.071 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 0.0001207323552989692,
+      "penetration_m": 3.7336670430931918e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.072 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.5710307092197127e-06,
+      "penetration_m": 4.1958040100098515e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.073 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.293162900457446e-06,
+      "penetration_m": 3.964677873113942e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.074 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 2.293162900457446e-06,
+      "penetration_m": 3.932798719574748e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.075 washer",
+      "samples": 644,
+      "misses": 0,
+      "gap_m": 0.00012958990703282325,
+      "penetration_m": 0.00014558116731677728,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.076 washer",
+      "samples": 532,
+      "misses": 0,
+      "gap_m": 0.00011901004029368778,
+      "penetration_m": 0.0001549263585047811,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.077 washer",
+      "samples": 532,
+      "misses": 0,
+      "gap_m": 0.0001271346280873331,
+      "penetration_m": 0.00015394959859804658,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.078 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.766496184416269e-07,
+      "penetration_m": 4.919057556662665e-05,
+      "axis_degrees": 0.0098911704778757
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.079 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.766496184416269e-07,
+      "penetration_m": 4.919057556662665e-05,
+      "axis_degrees": 0.0098911704778757
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.080 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 4.766496184416269e-07,
+      "penetration_m": 4.9691320327838184e-05,
+      "axis_degrees": 0.0098911704778757
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.081 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 9.772077778080757e-07,
+      "penetration_m": 4.908415041882108e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.082 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 9.772077778080757e-07,
+      "penetration_m": 4.957399784188965e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.083 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 9.772077778080757e-07,
+      "penetration_m": 4.9817677052033105e-05,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.084 washer",
+      "samples": 568,
+      "misses": 0,
+      "gap_m": 0.00011066744718846167,
+      "penetration_m": 0.00014828074711203953,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.085 washer",
+      "samples": 528,
+      "misses": 0,
+      "gap_m": 0.00011213281834443478,
+      "penetration_m": 0.00015565927321858908,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.086 washer",
+      "samples": 576,
+      "misses": 0,
+      "gap_m": 0.00011901004677383753,
+      "penetration_m": 0.00015933561871861457,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.087 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.143783384729204e-06,
+      "penetration_m": 4.291442177617455e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.088 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.143783384729204e-06,
+      "penetration_m": 3.996557392582645e-06,
+      "axis_degrees": 0.0
+    },
+    {
+      "name": "Refitted | Wrap plating | zinc hex fastener.089 washer",
+      "samples": 80,
+      "misses": 0,
+      "gap_m": 3.4067877088261866e-06,
+      "penetration_m": 3.996557392582645e-06,
+      "axis_degrees": 0.0
+    }
+  ]
+}

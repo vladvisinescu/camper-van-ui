@@ -1,0 +1,13 @@
+{
+  "scope": "Exact-corner transport of verified contact AO; not a new ray trace",
+  "source_ready_sha256": "432ef2db075be3eff3a1b83fb0715ce3c4f657eec158343749f1eba86aba7039",
+  "original_ready_sha256": "03edaeb65d5d80a84dc04e29284287e193d91b2fc9e8e6d7e0b1b1e2dd8a32e4",
+  "original_ao_sha256": "7756487cb063a6d9d728b6a3948ff679832fde134fcf1a21812e8366d41b13c4",
+  "geometry_and_normals_identical": true,
+  "triangle_correspondence_exact": true,
+  "size": 4096,
+  "sampled_surface_pixels": 7664976,
+  "padding_pixels": 4,
+  "distance_m": 0.12,
+  "lighting_baked": false
+}

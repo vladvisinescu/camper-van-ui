@@ -1,0 +1,42 @@
+{
+  "scope": "Installed B42 VehicleScript.Load and engine bytecode inspection; not a running game",
+  "cause": "Inherited VanCollision disables chassis and adds compound boxes for vanilla model scale 1.82, but T2 scale is 1.0",
+  "before": {
+    "model_scale": 1.0,
+    "chassis_enabled": false,
+    "custom_shapes": 3,
+    "base_box_dimensions_m": [
+      0.8956,
+      0.4451,
+      2.2857
+    ],
+    "base_box_center_m": [
+      0,
+      0.2168,
+      -0.0055
+    ]
+  },
+  "after": {
+    "model_scale": 1.0,
+    "chassis_enabled": true,
+    "custom_shapes": 0,
+    "chassis_dimensions_m": [
+      1.85,
+      1.5,
+      4.4
+    ],
+    "chassis_center_m": [
+      0,
+      0.75,
+      0
+    ]
+  },
+  "reference": {
+    "van_model_scale": 1.82,
+    "collision_template": "media/scripts/generated/vehicles/template_van_collision.txt",
+    "game_jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33"
+  },
+  "original_script_rejected_by_new_guard": true,
+  "native_collision_retest": false,
+  "deployed": false
+}

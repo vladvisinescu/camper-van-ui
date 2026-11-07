@@ -5,10 +5,10 @@ facilities remain on the actual world vehicle: no interior map or teleportation.
 No UI framework is required. Install whichever supported vehicle packs you want;
 Campers!, Arcadia and VFluid are references, not dependencies or bundled code.
 
-## Optional VW T2 vehicle preview
+## Standalone Volkswagen T2
 
-The [T2 integration preview](previews/VWT2/README.md) is a separate opt-in
-companion mod staged in this repository. It adds an exterior-only survival T2,
+The [Volkswagen T2 Survival package](packages/VolkswagenT2/README.md) is a
+separate mod staged in this repository. CamperVanUI is optional. It adds an exterior-only survival T2,
 native doors/glass/wheels and an animated awning. New camper facility
 installation/operation is disabled; existing mounted items remain recoverable,
 including tank contents and microwave food. The user accepted Deck appearance,

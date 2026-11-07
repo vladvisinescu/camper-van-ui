@@ -6,7 +6,8 @@ from pathlib import Path
 import hashlib,sys
 import bpy
 assert bpy.app.background
-stage,dest,expected=sys.argv[sys.argv.index('--')+1:]
+stage,dest,expected,*extra=sys.argv[sys.argv.index('--')+1:]
+assert not extra or (stage=='bake' and len(extra)==2 and extra[0]=='--uv-repack'),extra
 authoring=Path(__file__).resolve().parent/'authoring'
 root=Path(__file__).resolve().parents[2]
 inventory=root/'.local/vw-t2-source/game-source-inspection.json'
@@ -78,5 +79,5 @@ elif stage in {'bake','rig','export','roof','corners','verify'}:
         assert code.count('-.94')>=3 and code.count('2.075')>=3
         code=code.replace('-.94','-.84').replace('2.075','2.020')
 else:raise ValueError(stage)
-sys.argv=[str(script),'--',str(inventory),dest] if stage=='prepare' else [str(script),'--',dest]
+sys.argv=[str(script),'--',str(inventory),dest] if stage=='prepare' else [str(script),'--',dest,*extra]
 exec(compile(code,str(script),'exec'),dict(__name__='__main__',__file__=str(script)))

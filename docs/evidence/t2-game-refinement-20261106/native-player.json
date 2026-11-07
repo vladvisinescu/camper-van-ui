@@ -1,0 +1,22 @@
+{
+  "inVehicle": true,
+  "dead": false,
+  "position": {
+    "x": 8494.666015625,
+    "y": 11571.787109375,
+    "z": 0
+  },
+  "playerIndex": 0,
+  "room": {
+    "loaded": false
+  },
+  "vehicle": {
+    "sessionId": "255",
+    "position": {
+      "x": 8496,
+      "y": 11573,
+      "z": 0
+    },
+    "script": "Base.CVUIVWT2"
+  }
+}

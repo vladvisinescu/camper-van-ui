@@ -1,0 +1,499 @@
+{
+  "scope": "Standalone Volkswagen T2 Survival, approved original-body refinement",
+  "script": "Base.CVUIVWT2",
+  "preview_mod": "CamperVanUI_T2Preview",
+  "source_ready_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "source_lock_sha256": "56a0717aa4ade918b348fdb1628cb8551e69beb7893c89b462db0886fa851107",
+  "appearance": {
+    "Paint": {
+      "pixels": 1435008,
+      "mean_ao": 0.8948082327842712
+    },
+    "Armor": {
+      "pixels": 2070,
+      "mean_ao": 0.8430386781692505
+    },
+    "Metal": {
+      "pixels": 302657,
+      "mean_ao": 0.777938961982727
+    },
+    "Rubber": {
+      "pixels": 6074,
+      "mean_ao": 0.7435408234596252
+    },
+    "Equipment": {
+      "pixels": 205535,
+      "mean_ao": 0.7129418849945068
+    },
+    "front_rear_graphite": {
+      "pixels": 48811,
+      "mean_rgb": [
+        24.3022518157959,
+        26.24310302734375,
+        28.189638137817383
+      ]
+    },
+    "alpha_unchanged": true,
+    "non_target_pixels_unchanged": true,
+    "mean_rgb_change": 1.421617905298869,
+    "maximum_rgb_change": 217,
+    "lock_sha256": "7afceda2ec317ed9fdde58f028329d0ed142d3de7ced9ff88c0830db9f1091ce",
+    "ao_sha256": "7a91984ab4d873d92cc128ebcdbd789d0be3adc1ddf29181730c98b123a9a6ca"
+  },
+  "source_atlases": {
+    "T2_Albedo_4k.png": "612831fbea6ba4cf6b94bca5e219aed403799fd75df27175217eb7873b1d3275",
+    "T2_SemanticID_4k.png": "d5c2ead8dd5b76821340624d294c8a7a70286ce44f2f8f0aa3301bfc5e150095"
+  },
+  "runtime_atlas_derivation": "4K layout -> 2K; albedo Lanczos, semantic nearest; native vertical origin",
+  "vanilla_van_sha256": "65a8d8c331d7a559115ba583552e5b1b8c909aa127bbb3dd1cc554089e9926bb",
+  "model_count": 20,
+  "rendered_triangles": 226179,
+  "interior_shell": {
+    "added_triangles": 24,
+    "added_vertices": 8,
+    "native_corners": [
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.11950770876101907,
+        -0.9928332727838504
+      ],
+      [
+        6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.11950770876101911,
+        0.9928332727838505
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.1195077087610191,
+        -0.9928332727838505
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.1195077087610191,
+        0.9928332727838505
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448796,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448796,
+        0.08304547985373999,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448795,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448797,
+        0.08304547985374,
+        0.0
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        -0.11950770876101907,
+        0.9928332727838504
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.11950770876101911,
+        -0.9928332727838505
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.1195077087610191,
+        0.9928332727838505
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.1195077087610191,
+        -0.9928332727838505
+      ],
+      [
+        -7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448796,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448796,
+        0.08304547985373999,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448795,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448797,
+        0.08304547985374,
+        -0.0
+      ]
+    ],
+    "native_floor_y_m": 0.2,
+    "source_floor_z_m": 0.5335569202899934,
+    "scope": "Inset visual floor and blackout shell only; no collision, storage or interior map"
+  },
+  "textures": {
+    "CVUIT2.png": "fc4e5ff99d0ec4e8a0051f8f54d95c97ef35fdcc038a10179da7625eac5e1c91",
+    "CVUIT2_Clear.png": "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320",
+    "CVUIT2_Damage1.png": "dc9de6b631a82e16cd26d429ab274842806de5cfd10555de8442590cf5492a31",
+    "CVUIT2_Damage2.png": "f1215d2271841e1a36f590901edc701876b7465572ceb7519b20666b6fb700b3",
+    "CVUIT2_Lights.png": "f5c426e1696d5e398535728f675d13c6f254082c81198dab8f33301f283f1ca3",
+    "CVUIT2_Mask.png": "df18e641e397b6beddf0402112f549b7425e9309a6797c6f6e849463f6a5d1af",
+    "CVUIT2_Rust.png": "f6444d116513bcc14771b14a1eb0391c4d30aff1c79192e9db4376c1e6f3e52e"
+  },
+  "texture_rgba8_bytes_before_mipmaps": 62915584,
+  "models": [
+    {
+      "part": "T2_DoorFrontRight",
+      "file": "T2_DoorFrontRight_Closing.fbx",
+      "mesh": "T2_DoorFrontRight_Closing",
+      "animated": true,
+      "sha256": "d1e5b977a5f5f3258696c0ca363a5dcbde04a808e1d7383ababcded9621e6178",
+      "source_sha256": "d1e5b977a5f5f3258696c0ca363a5dcbde04a808e1d7383ababcded9621e6178"
+    },
+    {
+      "part": "T2_Body",
+      "file": "T2_Body.fbx",
+      "mesh": "T2_Body",
+      "animated": false,
+      "sha256": "7a0e1742827f333d63ac5efa870030f07594a9fc508ed86ba3a50993fa441323",
+      "source_sha256": "17b09490b6c0404c6eb463b7c0c5209dd7c91c1c3b7fe3019a8dcdca74058a7f"
+    },
+    {
+      "part": "T2_DoorFrontLeft",
+      "file": "T2_DoorFrontLeft_Closing.fbx",
+      "mesh": "T2_DoorFrontLeft_Closing",
+      "animated": true,
+      "sha256": "6a8e829aee8347d76b08544a09036a05f89e6a00075d904c910e9805619e10d8",
+      "source_sha256": "6a8e829aee8347d76b08544a09036a05f89e6a00075d904c910e9805619e10d8"
+    },
+    {
+      "part": "T2_WheelRearRight",
+      "file": "T2_WheelRearRight.fbx",
+      "mesh": "T2_WheelRearRight",
+      "animated": false,
+      "sha256": "6df4ea7d1d0e572b309be81439a03aaf412bb46b82301330fd96059f92a3ab7b",
+      "source_sha256": "6df4ea7d1d0e572b309be81439a03aaf412bb46b82301330fd96059f92a3ab7b"
+    },
+    {
+      "part": "T2_WheelRearLeft",
+      "file": "T2_WheelRearLeft.fbx",
+      "mesh": "T2_WheelRearLeft",
+      "animated": false,
+      "sha256": "7850a855fdaaae26eccda738e29c1cabffecfed3550697506671e9059e372a85",
+      "source_sha256": "7850a855fdaaae26eccda738e29c1cabffecfed3550697506671e9059e372a85"
+    },
+    {
+      "part": "T2_WheelFrontRight",
+      "file": "T2_WheelFrontRight.fbx",
+      "mesh": "T2_WheelFrontRight",
+      "animated": false,
+      "sha256": "fafe0cc385986a8baccd8f16fc5cd6aa80727002fb4c0d480aa7cc8d2f49bbff",
+      "source_sha256": "fafe0cc385986a8baccd8f16fc5cd6aa80727002fb4c0d480aa7cc8d2f49bbff"
+    },
+    {
+      "part": "T2_SlidingRight",
+      "file": "T2_SlidingRight_Closing.fbx",
+      "mesh": "T2_SlidingRight_Closing",
+      "animated": true,
+      "sha256": "28b9e3e51c21995dda01a195d2258d1b21df7044dfee777b25e84ba3c4e96a59",
+      "source_sha256": "28b9e3e51c21995dda01a195d2258d1b21df7044dfee777b25e84ba3c4e96a59"
+    },
+    {
+      "part": "T2_WheelFrontLeft",
+      "file": "T2_WheelFrontLeft.fbx",
+      "mesh": "T2_WheelFrontLeft",
+      "animated": false,
+      "sha256": "fcc419b04cdefe89f2e93a1b426233c98d5c4bed49627aa7feb20fd55381e682",
+      "source_sha256": "fcc419b04cdefe89f2e93a1b426233c98d5c4bed49627aa7feb20fd55381e682"
+    },
+    {
+      "part": "T2_GlassWindshield",
+      "file": "T2_GlassWindshield.fbx",
+      "mesh": "T2_GlassWindshield",
+      "animated": false,
+      "sha256": "1a0fd687ddb1bd934eb96f7b80be80b6e7ceef79da02b2703821298f0d04e90f",
+      "source_sha256": "1a0fd687ddb1bd934eb96f7b80be80b6e7ceef79da02b2703821298f0d04e90f"
+    },
+    {
+      "part": "T2_GlassRearHatch",
+      "file": "T2_GlassRearHatch_Closing.fbx",
+      "mesh": "T2_GlassRearHatch_Closing",
+      "animated": true,
+      "sha256": "a4be69c30e7a5ce9e828a0089e8ba37ca7c027f1772d060b398dae49c37246a3",
+      "source_sha256": "a4be69c30e7a5ce9e828a0089e8ba37ca7c027f1772d060b398dae49c37246a3"
+    },
+    {
+      "part": "T2_GlassFrontRight",
+      "file": "T2_GlassFrontRight_Closing.fbx",
+      "mesh": "T2_GlassFrontRight_Closing",
+      "animated": true,
+      "sha256": "736828b60032b5675cc73821cfd81be0fdd0a33de27f3a6a148a9ae80345f711",
+      "source_sha256": "736828b60032b5675cc73821cfd81be0fdd0a33de27f3a6a148a9ae80345f711"
+    },
+    {
+      "part": "T2_GlassRearRight",
+      "file": "T2_GlassRearRight.fbx",
+      "mesh": "T2_GlassRearRight",
+      "animated": false,
+      "sha256": "e11149cc2418a88638cc46d23fe10320674ed50338a679e94e8b8198c895b606",
+      "source_sha256": "e11149cc2418a88638cc46d23fe10320674ed50338a679e94e8b8198c895b606"
+    },
+    {
+      "part": "T2_GlassMiddleRight",
+      "file": "T2_GlassMiddleRight_Closing.fbx",
+      "mesh": "T2_GlassMiddleRight_Closing",
+      "animated": true,
+      "sha256": "b4a61563c2bc4f5b624fc90534632528e6f0cdf8cabbecf63566c53b690fb5fd",
+      "source_sha256": "b4a61563c2bc4f5b624fc90534632528e6f0cdf8cabbecf63566c53b690fb5fd"
+    },
+    {
+      "part": "T2_GlassFrontLeft",
+      "file": "T2_GlassFrontLeft_Closing.fbx",
+      "mesh": "T2_GlassFrontLeft_Closing",
+      "animated": true,
+      "sha256": "7df28e7926bf391540f17b63727d1013f959a249cbbf26bbabf3435726251da3",
+      "source_sha256": "7df28e7926bf391540f17b63727d1013f959a249cbbf26bbabf3435726251da3"
+    },
+    {
+      "part": "T2_GlassRearLeft",
+      "file": "T2_GlassRearLeft.fbx",
+      "mesh": "T2_GlassRearLeft",
+      "animated": false,
+      "sha256": "6ac238987beb0510f289c33ea73e6c682615638485c14d795c88636f3db8c5e9",
+      "source_sha256": "6ac238987beb0510f289c33ea73e6c682615638485c14d795c88636f3db8c5e9"
+    },
+    {
+      "part": "T2_GlassMiddleLeft",
+      "file": "T2_GlassMiddleLeft.fbx",
+      "mesh": "T2_GlassMiddleLeft",
+      "animated": false,
+      "sha256": "aa71356fe9f40186cbf4839caaab237007b53126a289723db0f40618322c3709",
+      "source_sha256": "aa71356fe9f40186cbf4839caaab237007b53126a289723db0f40618322c3709"
+    },
+    {
+      "part": "T2_ExteriorEquipment",
+      "file": "T2_ExteriorEquipment.fbx",
+      "mesh": "T2_ExteriorEquipment",
+      "animated": false,
+      "sha256": "61dd6e0071dfe8441cbf93de211f10791cb520891db93f323c7bddaed047bbc4",
+      "source_sha256": "61dd6e0071dfe8441cbf93de211f10791cb520891db93f323c7bddaed047bbc4"
+    },
+    {
+      "part": "T2_RoofEquipment",
+      "file": "T2_RoofEquipment.fbx",
+      "mesh": "T2_RoofEquipment",
+      "animated": false,
+      "sha256": "97bcb8dfeeb01101d9b22080129727d3f013425bf7ad4016c7c5d5e485977765",
+      "source_sha256": "97bcb8dfeeb01101d9b22080129727d3f013425bf7ad4016c7c5d5e485977765"
+    },
+    {
+      "part": "T2_RearHatch",
+      "file": "T2_RearHatch_Closing.fbx",
+      "mesh": "T2_RearHatch_Closing",
+      "animated": true,
+      "sha256": "cd4ea76ba7fb6392a12d0b9e7b88cd5170da4e04843f739db8adcfe5ecdd8bde",
+      "source_sha256": "cd4ea76ba7fb6392a12d0b9e7b88cd5170da4e04843f739db8adcfe5ecdd8bde"
+    },
+    {
+      "part": "T2_Awning",
+      "file": "CVUIT2_Awning_Closing.fbx",
+      "mesh": "CVUIT2_Awning_Closing",
+      "animated": true,
+      "sha256": "0c086daef6fccf8e7045cde6571cb1f889772c76eed7331bb64c1a4601fc49a0"
+    }
+  ],
+  "awning": {
+    "source_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+    "original_bones": 62,
+    "native_bones": 55,
+    "merged_stationary_bones": [
+      "T2Cloth_0_0",
+      "T2Cloth_0_1",
+      "T2Cloth_0_2",
+      "T2Cloth_0_3",
+      "T2Cloth_0_4",
+      "T2Awning_69",
+      "T2Awning_74"
+    ],
+    "sampled_frames": 101,
+    "maximum_deformation_change_m": 2.6656007498500226e-07,
+    "fbx_sha256": "0c086daef6fccf8e7045cde6571cb1f889772c76eed7331bb64c1a4601fc49a0",
+    "game_testing": false
+  },
+  "texture_size": 2048,
+  "lamp_pixels": {
+    "HeadlightLeft": 125,
+    "HeadlightRight": 128,
+    "RearLampLeft": 138,
+    "RearLampRight": 137
+  },
+  "random_spawn_registration": false,
+  "game_launched": false,
+  "deployed": false
+}

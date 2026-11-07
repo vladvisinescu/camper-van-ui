@@ -1,0 +1,133 @@
+{
+  "scope": "Offline matched texture-resolution/UV-density comparison",
+  "geometry": {
+    "T2_DoorFrontRight": {
+      "vertices": 3444,
+      "polygons": 6604,
+      "positions_sha256": "4dd5dd3023c9b7c80a71436d2859ec02d042b1b95c95cced36b55baa863374da",
+      "normals_sha256": "88ed42b3366973f8cd5b51cb07d9d66322c948136a818aff55640ca87ae8c8f1"
+    },
+    "T2_Body": {
+      "vertices": 33925,
+      "polygons": 65084,
+      "positions_sha256": "d6b1e2ad772d85f99b0bc0da74ca29aaf419c74ba2ad0dd4d9d9614788e28508",
+      "normals_sha256": "959cb9792a1553dcb0bc377016dfb1d2e1aa64284e5d2bbf35f11152b3268327"
+    },
+    "T2_SlidingRight": {
+      "vertices": 3491,
+      "polygons": 6776,
+      "positions_sha256": "22db2b5955e9cfc36ad554aa2255772642fb5a77a55f21bea0bcfd428436c0af",
+      "normals_sha256": "f222ac241492d3758527f1d3bf0cd1fe7174b094bc16058b7a83306da7db501d"
+    },
+    "T2_DoorFrontLeft": {
+      "vertices": 3400,
+      "polygons": 6529,
+      "positions_sha256": "3dcc661d9281b5bd4277fb4dca7ea84489e7b3f8e7147ca9707b2d47f9d450fc",
+      "normals_sha256": "3b975f4a004ba09f1bc78b1f4480a0d95d1742100846cbb6e107ef481bfc655b"
+    },
+    "T2_WheelRearRight": {
+      "vertices": 600,
+      "polygons": 1196,
+      "positions_sha256": "b22d0918864f188f5853eed5ea42dda14095c763911c72020f02eed466d33dea",
+      "normals_sha256": "84809cb21545697528be55bf7f8036fbddbd2a6a647035642faef32ed3022d10"
+    },
+    "T2_WheelRearLeft": {
+      "vertices": 600,
+      "polygons": 1196,
+      "positions_sha256": "13ef1b8c2bcc463d1f6839a9e6686512dddb9c1b53b1e66c14159aaabfe4850d",
+      "normals_sha256": "8132da8917442ed91c0da676d114663ebf3d764e90bbfaadf41b9d318d92d5ab"
+    },
+    "T2_WheelFrontRight": {
+      "vertices": 600,
+      "polygons": 1196,
+      "positions_sha256": "5f83126c0e3697ca9ec7df6884667a1f362c409f247cc844b06115294e276eb8",
+      "normals_sha256": "bd63ea2e90261d8b26fa1015cd189916e8e032308f1165fd60fe6b2f385ebea1"
+    },
+    "T2_WheelFrontLeft": {
+      "vertices": 600,
+      "polygons": 1196,
+      "positions_sha256": "3f522eb74bbf2eb856fd6aa0b835699ab2a0d5b432d13b9e3c63390c26ef7772",
+      "normals_sha256": "6e2a149a15a556789d83b6727549e705698c4664e685eae5feb9c3cea658fd85"
+    },
+    "T2_RearHatch": {
+      "vertices": 1794,
+      "polygons": 3380,
+      "positions_sha256": "01a1a151d0c64dea8e6b6bf434f6db693bee68a3a393b23b66661aadf57b3996",
+      "normals_sha256": "a0b88dd12118f3bb4ba0803771a32c6a691dac23ad950bb93ac12fda8df21e5d"
+    },
+    "T2_GlassWindshield": {
+      "vertices": 221,
+      "polygons": 384,
+      "positions_sha256": "d2535445a8b0f5b03754f676ba720899307e6c2ae5427c07cca34a7a43ad43d8",
+      "normals_sha256": "c4facb0cb2dec7d49e6379b4a4026f2ab6b592f90cfa7929540f0ad0434652d7"
+    },
+    "T2_GlassRearHatch": {
+      "vertices": 94,
+      "polygons": 154,
+      "positions_sha256": "a4c00bdc591d4c200e47d6297856ca865715f31c89409aef902664101916e5fa",
+      "normals_sha256": "1664a5a7513e3150742028b492e8b68cb86f6b24d6dc46347a8291a5e51fcfef"
+    },
+    "T2_GlassFrontRight": {
+      "vertices": 38,
+      "polygons": 51,
+      "positions_sha256": "bfe4d59fa70da8c832004b6d4ea6e4d966a6bc8626de3d4122ea60b25a4a9501",
+      "normals_sha256": "75c1e407a457144fcbad0aced2f14056543ccfced6f77c33e1cfca9c031e763c"
+    },
+    "T2_GlassRearRight": {
+      "vertices": 38,
+      "polygons": 51,
+      "positions_sha256": "b67c51b716ceb5163a39291be8a41075b894b15a774893aef56186997578c954",
+      "normals_sha256": "cc01574255296ebbf56087b9d644bb4bf42567b92c489edd882699c7a67ca54c"
+    },
+    "T2_GlassMiddleRight": {
+      "vertices": 36,
+      "polygons": 48,
+      "positions_sha256": "587d4fe4038a3fb754d0ecc2b440e5e35d968546451dad6eebe47e17de85a2f9",
+      "normals_sha256": "ed7df7514ff139dd0debf3468275b25aa00ac00f23bfe00df69d02344ed5e448"
+    },
+    "T2_GlassFrontLeft": {
+      "vertices": 38,
+      "polygons": 51,
+      "positions_sha256": "4fa8a2d494275e63cb325ed218b8db9e3b13be71fcc88b96e6c534269f43d597",
+      "normals_sha256": "9e0e58d50fd5847716b44a87eea152697d9e903cf0286dc5f1eaa0b6f9ad5f9c"
+    },
+    "T2_GlassRearLeft": {
+      "vertices": 38,
+      "polygons": 51,
+      "positions_sha256": "aa3798e329268a3757718c2855d887176a37a3d2decdb84dc786cfb866cc6032",
+      "normals_sha256": "cab2d75f22a1b0edafec47e9cf4abe62e71074565fd2d5580a7e8dd61cc9447e"
+    },
+    "T2_GlassMiddleLeft": {
+      "vertices": 36,
+      "polygons": 48,
+      "positions_sha256": "9d5e17ce78d99703d2ee05021c35b67ef9e57e52a0ce888acc2e208cca1a55f6",
+      "normals_sha256": "a15aeb18a189f34249cc8e390ae653bc3eb1d492685c6833a0575150f84ac7d2"
+    },
+    "T2_ExteriorEquipment": {
+      "vertices": 25995,
+      "polygons": 50075,
+      "positions_sha256": "3b30c8045ceaa6d0f61fa62997e355286bf2126e9b8d3d42598537a256cb614c",
+      "normals_sha256": "570614af1fb3e61e145d3a1db7dcd64e39e1def3d01d22af14b82fd5683b68a7"
+    },
+    "T2_RoofEquipment": {
+      "vertices": 26660,
+      "polygons": 41615,
+      "positions_sha256": "56dcee27405062b58c1856505928a58482144cb29fd9156d9e0e5df120241825",
+      "normals_sha256": "5f396fc966fffd730444cdb2748cc20dda04e0b64fa3b7855fe2d2f766808ccc"
+    },
+    "T2_Awning": {
+      "vertices": 1728,
+      "polygons": 3390,
+      "positions_sha256": "837a0c605f491efc4bb9029a5189a3614b2ed74fd7ff5f031f35d05ae3099c18",
+      "normals_sha256": "79b4ec20479b7d8e616b65d044732fd249c5f425e78367b259644f9e8dd2683f"
+    }
+  },
+  "total_polygons": 189075,
+  "positions_and_normals_identical": true,
+  "same_cameras_and_lighting": true,
+  "pbr_detail_disabled": true,
+  "filtering": "Linear for all three",
+  "dense_front_faces": 266,
+  "dense_front_corners": 798,
+  "dense_uv_width_px": 252
+}

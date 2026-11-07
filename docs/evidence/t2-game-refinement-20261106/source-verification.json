@@ -1,0 +1,28 @@
+{
+  "scope": "Independent offline evaluated mesh and source checks; no game acceptance",
+  "master_sha256": "58ff083b28dc2b31834e24a3464c39b8f0206780e6d6d743cd271070a64686d5",
+  "master_preserved": true,
+  "parts": 20,
+  "all_meshes_below_65000_split_vertices": true,
+  "maximum_bones_per_rig": 62,
+  "weights_normalized_max_four": true,
+  "door_closed_max_error_m": 2.7314279645418166e-07,
+  "door_endpoint_travel_m": {
+    "T2DoorFrontLeftOpening": 1.1006016226651858,
+    "T2DoorFrontLeftClosing": 1.1006016226651858,
+    "T2DoorFrontRightOpening": 1.1006021709988114,
+    "T2DoorFrontRightClosing": 1.1006021709988114,
+    "T2SlidingRightOpening": 0.9447884003308679,
+    "T2SlidingRightClosing": 0.9447884003308679,
+    "T2RearHatchOpening": 0.7084335730721063,
+    "T2RearHatchClosing": 0.7084335730721063
+  },
+  "awning_frames_checked": 101,
+  "awning_cloth_max_error_m": 0.001522185780530339,
+  "awning_rigid_max_error_m": 6.743495761743046e-07,
+  "bad_20mm_mesh_edit_rejected": true,
+  "source_surface_area_before_m2": 45.86511224672626,
+  "source_surface_area_after_m2": 45.86511203344885,
+  "new_cut_surface_coverage_preserved": true,
+  "game_testing": false
+}

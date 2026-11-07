@@ -1,0 +1,24 @@
+{
+  "generation": "f9bf882b-16a6-4a19-99a0-ec2477fa6e0d",
+  "phase": "world_ready",
+  "reason": "",
+  "sequence": 6,
+  "timings_ms": {
+    "validating_save": 29,
+    "acknowledged": 8442,
+    "start_gate_eligible": 8442,
+    "world_ready": 9404,
+    "queued": 0,
+    "loading_world": 710
+  },
+  "auto_acknowledged": true,
+  "boot_id": "32dc3453-94b4-4d7f-be3e-8ab1bf75a385",
+  "elapsed_ms": 9404,
+  "evidence_source": "native-owner-callback",
+  "operation_id": "ee9591d2-c43f-455e-933f-51b1f022edad",
+  "epoch": "e13da3d7-bc31-4809-a043-1900a385fc0e",
+  "binding_id": "6486441f-b8d1-4b6f-a1a9-184935384bc8",
+  "nativeAccepted": false,
+  "completedFrameVerified": false,
+  "replayAllowed": false
+}

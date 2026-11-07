@@ -1,0 +1,18 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "58ff083b28dc2b31834e24a3464c39b8f0206780e6d6d743cd271070a64686d5",
+  "ready_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "612831fbea6ba4cf6b94bca5e219aed403799fd75df27175217eb7873b1d3275",
+    "T2_SemanticID_4k.png": "d5c2ead8dd5b76821340624d294c8a7a70286ce44f2f8f0aa3301bfc5e150095"
+  },
+  "changes": [
+    "Approved original-body refinement replaces hovering overlay plates; inward 3 mm body thickness",
+    "Ivory window band, faded lighter petrol, body-aligned edge oxide and refitted fasteners",
+    "Thicker outer window guard frames with original inner horizontal bars, bilateral warm-grey vents",
+    "Fresh geometry ownership, all six atlas channels, contact AO and native exact-color masks; existing game contracts preserved"
+  ],
+  "game_testing": false,
+  "uv_repack_config_sha256": "95221c3380b523c19b81a12010b949e931e389e25035037d7da5998740285b88"
+}

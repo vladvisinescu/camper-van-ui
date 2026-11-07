@@ -82,6 +82,16 @@ game_uv=obj.data.uv_layers['GameUV']
 game_uv.active_render=True
 assert all(-1e-5<=c<=1.00001 for item in game_uv.data for c in item.uv)
 
+if '--uv-repack' in sys.argv:
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+    from atlas_repack import repack
+    config_path=Path(sys.argv[sys.argv.index('--uv-repack')+1]).resolve()
+    repack(obj,owners,config_path,out)
+    game_uv=obj.data.uv_layers['GameUV'];game_uv.active_render=True
+    for mat in obj.data.materials:
+        for node in mat.node_tree.nodes:
+            if node.type=='NORMAL_MAP':node.uv_map='SourceUV'
+
 materials=list(obj.data.materials);sources={};outputs={};targets={}
 for mat in materials:
     nodes,links=mat.node_tree.nodes,mat.node_tree.links

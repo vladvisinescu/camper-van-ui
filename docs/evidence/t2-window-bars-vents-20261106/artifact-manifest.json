@@ -1,0 +1,10 @@
+{
+  "scope": "Blender-only window perimeter and bilateral vent material revision",
+  "files": {
+    ".local/t2-window-bars-vents-20261106/T2_Window_Bars_Vents_REVIEW.blend": "58ff083b28dc2b31834e24a3464c39b8f0206780e6d6d743cd271070a64686d5",
+    "tools/vw-t2/rebuild/window-bars-vents.py": "0ce7a8e60715f149ee41687bf7d83b3e622751bee31a542518b7ae66fa6dfc57",
+    "tools/vw-t2/rebuild/verify-window-bars-vents.py": "36139c2c580132d534515bfcdd091aa2f55027690425d0227abfba1c310eb5cf",
+    "tools/vw-t2/rebuild/render-window-bars-vents.py": "605de4fd6230ef0617c220733beeec7dd17658e4c8534d739614ebf38c8b7dd4",
+    "docs/evidence/t2-window-bars-vents-20261106/validation.json": "365aa78c610e7ed91fb2bc913c6d65b34e8e2a42a9ee7ddd2b20a3ddb234db79"
+  }
+}

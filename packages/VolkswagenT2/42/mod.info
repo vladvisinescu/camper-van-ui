@@ -1,0 +1,6 @@
+name=Volkswagen T2 Survival
+id=CamperVanUI_T2Preview
+description=Standalone Volkswagen T2 survival vehicle with native seating, maintenance, and a deployable awning. No random spawns.
+loadModAfter=CamperVanUI
+versionMin=42.21.0
+modversion=0.1.0-dev

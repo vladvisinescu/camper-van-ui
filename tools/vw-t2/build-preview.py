@@ -15,14 +15,16 @@ from PIL import Image, ImageDraw, ImageFilter
 from interior_shell import add_interior
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / 'previews/VWT2'
+OUT = ROOT / 'packages/VolkswagenT2'
 MEDIA = OUT / 'common/media'
 SIZE = 2048
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def build(source, awning, game_media, source_lock=None, appearance_lock=None, contact_ao=None):
+def build(source, awning, game_media, source_lock=None, appearance_lock=None, contact_ao=None, output=None):
+    OUT = output.resolve() if output else ROOT / 'packages/VolkswagenT2'
+    MEDIA = OUT / 'common/media'
     exports = json.loads((source / 'exports.json').read_text())
     reference = json.loads((source / 'integration-reference.json').read_text())
     atlas = json.loads((source / 'atlas.json').read_text())
@@ -148,6 +150,11 @@ def build(source, awning, game_media, source_lock=None, appearance_lock=None, co
     assert 'vehicle Van' in van_body
     van_body, skins_removed = re.subn(r'\s+skin\s*\{[^{}]*\}', '', van_body)
     assert skins_removed == 1, 'Re-audit the vanilla baseline before inheriting skins'
+    # B42's VanCollision disables the chassis and adds compound boxes authored
+    # for the vanilla model's 1.82 scale. At the T2's 1.0 scale those boxes are
+    # roughly half-size. Keep the native mechanics, use the T2 chassis instead.
+    van_body, collision_templates_removed = re.subn(r'\s*template\s*=\s*VanCollision\s*,', '', van_body)
+    assert collision_templates_removed == 1, 'Re-audit the vanilla collision baseline'
     # The generated B42 Van is a vehicle, not a named vehicle template. Give
     # its reference body a private template ID instead of guessing an alias.
     van_body = van_body.replace('vehicle Van', 'template vehicle CVUIT2VanBase', 1)
@@ -221,6 +228,10 @@ def build(source, awning, game_media, source_lock=None, appearance_lock=None, co
         image.paste((0, 0, 0, 255), (0, 0, 8, 8))
         image.save(textures / 'CVUIT2.png')
     (scripts / 'CVUIVWT2.txt').write_text('\n'.join(blocks))
+    marker = ROOT / 'packages/VolkswagenT2/common/media/scripts/vehicles/VWT2CamperSpace.txt'
+    destination = scripts / marker.name
+    if destination != marker:
+        shutil.copy2(marker, destination)
     language = MEDIA / 'lua/shared/Translate/EN'
     language.mkdir(parents=True, exist_ok=True)
     (language / 'IG_UI.json').write_text(json.dumps({
@@ -262,6 +273,7 @@ if __name__ == '__main__':
                         help='Explicit checksum lock for a reviewed derivative; original pins remain the default')
     parser.add_argument('--appearance-lock', type=Path)
     parser.add_argument('--contact-ao', type=Path)
+    parser.add_argument('--output', type=Path, help='Separate review candidate; defaults to the opt-in preview')
     args = parser.parse_args()
     build(args.source.resolve(), args.awning.resolve(), args.game_media.resolve(), args.source_lock,
-          args.appearance_lock, args.contact_ao)
+          args.appearance_lock, args.contact_ao, args.output)

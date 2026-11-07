@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scope": "T2 visible-surface 2K UV repack",
+  "margin_4k_px": 4,
+  "minimum_island_extent_2k_before_pack": 4,
+  "license_source_regions": [412, 440, 524, 540, 628, 664, 740, 756],
+  "density_weights": {
+    "license": 520,
+    "armor": 360,
+    "body_paint": 360,
+    "wheels": 180,
+    "roof_props": 210,
+    "structural_metal": 180,
+    "cloth": 80,
+    "rubber": 75,
+    "glass": 45,
+    "optics": 100,
+    "hardware": 45
+  }
+}

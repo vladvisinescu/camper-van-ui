@@ -1,0 +1,3 @@
+Exception in thread "main" java.lang.AssertionError: T2 chassis collision disabled
+	at CheckNativeScripts.need(CheckNativeScripts.java:8)
+	at CheckNativeScripts.main(CheckNativeScripts.java:46)

@@ -1,0 +1,14 @@
+{
+  "scope": "Only opt-in T2 common/42 payload; no game launch",
+  "game_closed_preflight": true,
+  "game_closed_after": true,
+  "common_checksum_parity": true,
+  "build42_checksum_parity": true,
+  "protected_selection_files": 4,
+  "protected_selection_hashes_unchanged": true,
+  "preview_already_globally_enabled": true,
+  "asset_manifest_sha256": "2a054c2c78d399c1d14f807621501f80097d575ccc71087b957ed2bc1b1690c1",
+  "source_ready_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "helpers_delivered": false,
+  "deck_game_launched": false
+}

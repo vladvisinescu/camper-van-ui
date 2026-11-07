@@ -1,0 +1,9 @@
+{
+  "scope": "Independent UV triangle-interior raster, not a game render",
+  "resolution": 4096,
+  "triangles_sampled": 125564,
+  "degenerate_uv_triangles": 364,
+  "occupied_pixels": 7863003,
+  "inter_island_overlap_pixels": 0,
+  "finite_in_bounds": true
+}

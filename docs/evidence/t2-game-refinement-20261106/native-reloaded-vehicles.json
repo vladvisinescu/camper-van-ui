@@ -1,0 +1,18 @@
+{
+  "handleLifetimeMs": 30000,
+  "scanned": 1,
+  "scope": "loaded-only",
+  "vehicles": [
+    {
+      "handle": "685426fc-aef2-4628-b7e4-0505a4a0ebeb:1",
+      "sessionId": "255",
+      "position": {
+        "x": 8487,
+        "y": 11564,
+        "z": 0
+      },
+      "script": "Base.CVUIVWT2"
+    }
+  ],
+  "truncated": false
+}

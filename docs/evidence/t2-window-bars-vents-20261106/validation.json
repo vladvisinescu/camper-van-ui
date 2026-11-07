@@ -1,0 +1,81 @@
+{
+  "scope": "Offline Blender source checks only",
+  "frames": [
+    {
+      "object": "Window 25441 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 292,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 23383 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 292,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 22877 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 508,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 18373 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 508,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 16545 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 508,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 14479 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 292,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 14301 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 508,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    },
+    {
+      "object": "Window 14251 | continuous fitted guard",
+      "visible_inner_core_vertices_unchanged": 292,
+      "maximum_inner_core_displacement_m": 0.0,
+      "inverted_triangles": 0,
+      "nonmanifold_edges": 0,
+      "topology_unchanged": true
+    }
+  ],
+  "frame_count": 8,
+  "visible_inner_core_vertices_unchanged": 3200,
+  "vent_faces_per_side": {
+    "left": 978,
+    "right": 978
+  },
+  "only_vent_material_indices_changed": true,
+  "body_geometry_unchanged": true,
+  "frame_topology_unchanged": true,
+  "extra_frame_triangles": 0,
+  "protected_files": 42,
+  "protected_files_changed": []
+}

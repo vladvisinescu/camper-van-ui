@@ -1,0 +1,123 @@
+{
+  "scope": "T2 visible-surface 2K UV repack",
+  "config": {
+    "version": 1,
+    "scope": "T2 visible-surface 2K UV repack",
+    "margin_4k_px": 4,
+    "minimum_island_extent_2k_before_pack": 4,
+    "license_source_regions": [
+      412,
+      440,
+      524,
+      540,
+      628,
+      664,
+      740,
+      756
+    ],
+    "density_weights": {
+      "license": 520,
+      "armor": 360,
+      "body_paint": 360,
+      "wheels": 180,
+      "roof_props": 210,
+      "structural_metal": 180,
+      "cloth": 80,
+      "rubber": 75,
+      "glass": 45,
+      "optics": 100,
+      "hardware": 45
+    }
+  },
+  "islands": 10778,
+  "geometry_unchanged": true,
+  "geometry_hashes": {
+    "positions": "a74dd661fa8668bc5d1ca612d0d987336b5083c4dd43bdbd9b882152d73b6258",
+    "normals": "a5570a834346e611f1e119d1f0123a63abd0c403ead68fe7bd3ac11adb1b8182",
+    "topology": "f4d0fe2f2890cdbd9c4478680b130f220dbaab5d0323dda853d351b6d64b967a"
+  },
+  "summary": {
+    "armor": {
+      "islands": 791,
+      "world_area": 18.425001087353518,
+      "uv_area": 0.16403284685816494,
+      "density_2k": 193.23758551644838
+    },
+    "body_paint": {
+      "islands": 412,
+      "world_area": 26.649905714390652,
+      "uv_area": 0.23723276851635777,
+      "density_2k": 193.22773023550366
+    },
+    "cloth": {
+      "islands": 141,
+      "world_area": 9.977501932340829,
+      "uv_area": 0.004397271993904911,
+      "density_2k": 42.99428261848017
+    },
+    "glass": {
+      "islands": 9,
+      "world_area": 3.7004175367890877,
+      "uv_area": 0.0005146946141221242,
+      "density_2k": 24.153462580409247
+    },
+    "hardware": {
+      "islands": 3432,
+      "world_area": 6.38499532876592,
+      "uv_area": 0.0023595347958445534,
+      "density_2k": 39.36976781095263
+    },
+    "license": {
+      "islands": 12,
+      "world_area": 0.19679779517491625,
+      "uv_area": 0.0036551131577340357,
+      "density_2k": 279.1066932456229
+    },
+    "optics": {
+      "islands": 12,
+      "world_area": 0.0373858183359852,
+      "uv_area": 2.5679009739265624e-05,
+      "density_2k": 53.674207727886944
+    },
+    "roof_props": {
+      "islands": 4170,
+      "world_area": 8.244264954166495,
+      "uv_area": 0.025545398431796894,
+      "density_2k": 114.00143611939627
+    },
+    "rubber": {
+      "islands": 150,
+      "world_area": 2.080826692710019,
+      "uv_area": 0.0008213209222933116,
+      "density_2k": 40.68819650016242
+    },
+    "structural_metal": {
+      "islands": 1089,
+      "world_area": 9.737282465590832,
+      "uv_area": 0.02173681254340986,
+      "density_2k": 96.76292725553121
+    },
+    "wheels": {
+      "islands": 60,
+      "world_area": 4.410024280997277,
+      "uv_area": 0.009814315863241406,
+      "density_2k": 96.61386974532527
+    }
+  },
+  "blender_version": "5.1.2",
+  "normal_maps_require_rebake": true,
+  "post_strip_density_factor": 0.9872230624332071,
+  "runtime_density_2k": {
+    "armor": 190.77,
+    "body_paint": 190.76,
+    "cloth": 42.44,
+    "glass": 23.84,
+    "hardware": 38.87,
+    "license": 275.54,
+    "optics": 52.99,
+    "roof_props": 112.54,
+    "rubber": 40.17,
+    "structural_metal": 95.53,
+    "wheels": 95.38
+  }
+}

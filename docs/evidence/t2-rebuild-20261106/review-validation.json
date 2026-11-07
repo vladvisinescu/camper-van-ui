@@ -1,0 +1,5790 @@
+{
+  "scope": "Saved Blender review only; surface samples are not structural/native acceptance",
+  "frames": [
+    1,
+    31,
+    61,
+    121
+  ],
+  "fasteners_per_frame": 144,
+  "contact_samples": 36864,
+  "max_gap_m": 1.3900204010042216e-06,
+  "max_penetration_m": 6.928503739800362e-05,
+  "max_axis_error_degrees": 0.02704158781487204,
+  "missing_hits": 0,
+  "records": [
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.815 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.815 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.610 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.610 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.405 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -1.201 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -0.996 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door -0.791 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.697 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.697 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.467 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.467 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.238 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.238 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.008 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel -0.008 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel 0.221 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel 0.221 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel 0.451 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel 0.451 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.002 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.230 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.458 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.815 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.815 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.610 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.610 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.405 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -1.201 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -0.996 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door -0.791 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1920928955078125e-07,
+      "maximum_penetration_m": 3.993511199951172e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.697 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.697 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.467 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.467 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.238 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.238 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.008 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel -0.008 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel 0.221 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel 0.221 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel 0.451 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel 0.451 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.002 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.230 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.458 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 2.9641475233765924e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4574616830363993e-07,
+      "maximum_penetration_m": 2.30767142284094e-07,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4020383504463894e-07,
+      "maximum_penetration_m": 2.357973016842152e-07,
+      "axis_error_degrees": 0.02704158781487204
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": 2.402684362579066e-07,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.446103977149505e-07,
+      "maximum_penetration_m": 2.402038639104376e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 3.2098802162372486e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2913229713594774e-07,
+      "maximum_penetration_m": 1.647311265173812e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3900204010042216e-06,
+      "maximum_penetration_m": 6.928503739800362e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.0388445588205286e-06,
+      "maximum_penetration_m": 3.5443901409693e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.653739912261699e-07,
+      "maximum_penetration_m": 2.2234645769003691e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.2280203236514353e-06,
+      "maximum_penetration_m": 1.141350357497517e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 9.70258347804398e-07,
+      "maximum_penetration_m": 2.4554836830503746e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.617899444098959e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3885826239133934e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3842561057418887e-07,
+      "maximum_penetration_m": 2.3842561057418887e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3841817698919132e-07,
+      "maximum_penetration_m": 2.3842989580087626e-07,
+      "axis_error_degrees": 0.020427450529712253
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.381461712275268e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.737676187289373e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4554836830503746e-07,
+      "maximum_penetration_m": 4.790129866094617e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4560407396734263e-07,
+      "maximum_penetration_m": 1.0169050785269196e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.436964177121581e-07,
+      "maximum_penetration_m": 3.0989170215767192e-06,
+      "axis_error_degrees": 0.016794067191290757
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.646881824830416e-07,
+      "maximum_penetration_m": 2.4452628366589124e-07,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3501849710783063e-07,
+      "maximum_penetration_m": 6.623829785823432e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 1,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.815 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": 1.332303209977681e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.815 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3315636948618703e-07,
+      "maximum_penetration_m": 1.3315636948618703e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.610 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.412706319177005e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.610 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.411367088228644e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.405 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5842034883917222e-07,
+      "maximum_penetration_m": 1.0804028960365031e-07,
+      "axis_error_degrees": 0.0098911704778757
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -1.201 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.584203346283175e-07,
+      "maximum_penetration_m": 1.0804031091993238e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -0.996 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5842042344615948e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door -0.791 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.6646063844282253e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4113671059922126e-07,
+      "maximum_penetration_m": 1.3315636948618703e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5833239430662616e-07,
+      "maximum_penetration_m": 1.5833239430662616e-07,
+      "axis_error_degrees": 0.007868377930037687
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.664606419955362e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.664606419955362e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.697 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.697 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.467 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.467 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.238 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.238 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.008 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel -0.008 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel 0.221 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel 0.221 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel 0.451 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel 0.451 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": 5.9571561905613635e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.002 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.230 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.458 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.815 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": 1.332303209977681e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.815 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3315636948618703e-07,
+      "maximum_penetration_m": 1.3315636948618703e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.610 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.412706319177005e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.610 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.411367088228644e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.405 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5842033107560383e-07,
+      "maximum_penetration_m": 1.0804031091993238e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -1.201 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5842033107560383e-07,
+      "maximum_penetration_m": 1.0804031091993238e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -0.996 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.5842046252600994e-07,
+      "maximum_penetration_m": 1.0804019723309466e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door -0.791 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.664606419955362e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.6631273897237406e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.332303209977681e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.0798041927273516e-07,
+      "maximum_penetration_m": 1.583323019360705e-07,
+      "axis_error_degrees": 0.007868377930037687
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.664606562063909e-07,
+      "maximum_penetration_m": 3.9839796500018565e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.664606562063909e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.697 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.697 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.467 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.467 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.238 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.238 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.008 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel -0.008 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel 0.221 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel 0.221 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel 0.451 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel 0.451 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.002 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.230 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.458 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 2.9641475233765924e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4574616830363993e-07,
+      "maximum_penetration_m": 2.30767142284094e-07,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4020383504463894e-07,
+      "maximum_penetration_m": 2.357973016842152e-07,
+      "axis_error_degrees": 0.02704158781487204
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": 2.402684362579066e-07,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.446103977149505e-07,
+      "maximum_penetration_m": 2.402038639104376e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 3.2098802162372486e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2913229713594774e-07,
+      "maximum_penetration_m": 1.647311265173812e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3900204010042216e-06,
+      "maximum_penetration_m": 6.928503739800362e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.0388445588205286e-06,
+      "maximum_penetration_m": 3.5443901409693e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.653739912261699e-07,
+      "maximum_penetration_m": 2.2234645769003691e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.2280203236514353e-06,
+      "maximum_penetration_m": 1.141350357497517e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 9.70258347804398e-07,
+      "maximum_penetration_m": 2.4554836830503746e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.617899444098959e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3885826239133934e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3842561057418887e-07,
+      "maximum_penetration_m": 2.3842561057418887e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3841817698919132e-07,
+      "maximum_penetration_m": 2.3842989580087626e-07,
+      "axis_error_degrees": 0.020427450529712253
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.381461712275268e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.737676187289373e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4554836830503746e-07,
+      "maximum_penetration_m": 4.790129866094617e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4560407396734263e-07,
+      "maximum_penetration_m": 1.0169050785269196e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.436964177121581e-07,
+      "maximum_penetration_m": 3.0989170215767192e-06,
+      "axis_error_degrees": 0.016794067191290757
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.646881824830416e-07,
+      "maximum_penetration_m": 2.4452628366589124e-07,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3501849710783063e-07,
+      "maximum_penetration_m": 6.623829785823432e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 31,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.815 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.815 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.610 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.610 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.405 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -1.201 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -0.996 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door -0.791 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.697 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.697 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.467 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.467 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.238 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.238 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.008 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel -0.008 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel 0.221 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel 0.221 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel 0.451 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel 0.451 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.002 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.230 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.458 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.815 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.815 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.610 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.610 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.405 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -1.201 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -0.996 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door -0.791 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1920928955078125e-07,
+      "maximum_penetration_m": 3.993511199951172e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.697 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.697 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.467 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.467 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.238 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.238 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.008 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel -0.008 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel 0.221 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel 0.221 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel 0.451 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel 0.451 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.002 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.230 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.458 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 2.9641475233765924e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4574616830363993e-07,
+      "maximum_penetration_m": 2.30767142284094e-07,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4020383504463894e-07,
+      "maximum_penetration_m": 2.357973016842152e-07,
+      "axis_error_degrees": 0.02704158781487204
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": 2.402684362579066e-07,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.446103977149505e-07,
+      "maximum_penetration_m": 2.402038639104376e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 3.2098802162372486e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2913229713594774e-07,
+      "maximum_penetration_m": 1.647311265173812e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3900204010042216e-06,
+      "maximum_penetration_m": 6.928503739800362e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.0388445588205286e-06,
+      "maximum_penetration_m": 3.5443901409693e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.653739912261699e-07,
+      "maximum_penetration_m": 2.2234645769003691e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.2280203236514353e-06,
+      "maximum_penetration_m": 1.141350357497517e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 9.70258347804398e-07,
+      "maximum_penetration_m": 2.4554836830503746e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.617899444098959e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3885826239133934e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3842561057418887e-07,
+      "maximum_penetration_m": 2.3842561057418887e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3841817698919132e-07,
+      "maximum_penetration_m": 2.3842989580087626e-07,
+      "axis_error_degrees": 0.020427450529712253
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.381461712275268e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.737676187289373e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4554836830503746e-07,
+      "maximum_penetration_m": 4.790129866094617e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4560407396734263e-07,
+      "maximum_penetration_m": 1.0169050785269196e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.436964177121581e-07,
+      "maximum_penetration_m": 3.0989170215767192e-06,
+      "axis_error_degrees": 0.016794067191290757
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.646881824830416e-07,
+      "maximum_penetration_m": 2.4452628366589124e-07,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3501849710783063e-07,
+      "maximum_penetration_m": 6.623829785823432e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 61,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.815 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.815 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.610 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.610 0.409 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.405 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -1.201 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -0.996 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door -0.791 1.24 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -1.826 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.64 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 0.88 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Cab door seam -0.780 1.07 washer",
+      "target": "Body | Right Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.697 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.697 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.467 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.467 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.238 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.238 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.008 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel -0.008 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel 0.221 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel 0.221 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel 0.451 1.24 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel 0.451 0.409 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Right Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 0.545 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 0.773 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.002 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.230 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.458 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.687 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 1.24 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter 1.915 0.409 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Right Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Right Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.815 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.815 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.021361407744288248
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.610 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.610 0.409 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006600550070232402
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.405 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -1.201 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -0.996 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door -0.791 1.24 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -1.826 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.64 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 0.88 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1920928955078125e-07,
+      "maximum_penetration_m": 3.993511199951172e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Cab door seam -0.780 1.07 washer",
+      "target": "Body | Left Cab door",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.697 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.697 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914310960037255e-07,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020982341247527143
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.467 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.467 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.9571558352899956e-08,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.238 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.238 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.008 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel -0.008 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.02100054718716258
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel 0.221 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel 0.221 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 5.957155480018628e-08,
+      "maximum_penetration_m": 5.957155480018628e-08,
+      "axis_error_degrees": 0.020945881895080024
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel 0.451 1.24 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel 0.451 0.409 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006715350851892553
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914312381122727e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam -0.708 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.64 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 0.88 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Middle panel seam 0.462 1.07 washer",
+      "target": "Body | Left Middle panel",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 0.545 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007156161010114065
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 0.773 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006994113714435575
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.002 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.230 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.458 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.687 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.007819656855134518
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 1.24 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter 1.915 0.409 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": 5.9571558352899956e-08,
+      "axis_error_degrees": 0.006304408905221911
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 0.534 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.64 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.1914311670579991e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 0.88 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Left Rear quarter seam 1.926 1.07 washer",
+      "target": "Body | Left Rear quarter",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 0.0,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 2.9641475233765924e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4574616830363993e-07,
+      "maximum_penetration_m": 2.30767142284094e-07,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 0.415 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4020383504463894e-07,
+      "maximum_penetration_m": 2.357973016842152e-07,
+      "axis_error_degrees": 0.02704158781487204
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 1 -0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 -0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.385317365571904e-07,
+      "maximum_penetration_m": 2.385317365571904e-07,
+      "axis_error_degrees": 0.01571513879765106
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 0.127 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3853235356363633e-07,
+      "maximum_penetration_m": 2.3853235356363633e-07,
+      "axis_error_degrees": 0.011794469089608274
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 0.415 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402684362579066e-07,
+      "maximum_penetration_m": 2.402684362579066e-07,
+      "axis_error_degrees": 0.013313088266181909
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 2 0.382 1.2400 washer",
+      "target": "Body | Front integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4026580947023035e-07,
+      "maximum_penetration_m": 2.368138041219936e-07,
+      "axis_error_degrees": 0.012363963105980754
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.446103977149505e-07,
+      "maximum_penetration_m": 2.402038639104376e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.475 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402159169356821e-07,
+      "maximum_penetration_m": 2.402159169356821e-07,
+      "axis_error_degrees": 0.018832227589116284
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.457326822025152e-07,
+      "maximum_penetration_m": 3.2098802162372486e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.715 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2913229713594774e-07,
+      "maximum_penetration_m": 1.647311265173812e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675959211411282e-07,
+      "maximum_penetration_m": 3.7411702180634165e-08,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Front integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Front integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.675005307788524e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.3900204010042216e-06,
+      "maximum_penetration_m": 6.928503739800362e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.0388445588205286e-06,
+      "maximum_penetration_m": 3.5443901409693e-06,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.653739912261699e-07,
+      "maximum_penetration_m": 2.2234645769003691e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 1.2280203236514353e-06,
+      "maximum_penetration_m": 1.141350357497517e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 1 -0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 1",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 9.70258347804398e-07,
+      "maximum_penetration_m": 2.4554836830503746e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.617899444098959e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3885826239133934e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 -0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3842561057418887e-07,
+      "maximum_penetration_m": 2.3842561057418887e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.000 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3841817698919132e-07,
+      "maximum_penetration_m": 2.3842989580087626e-07,
+      "axis_error_degrees": 0.020427450529712253
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.381461712275268e-07,
+      "maximum_penetration_m": 2.3885826239133934e-07,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.247 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3815388772163715e-07,
+      "maximum_penetration_m": -0.0,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.402719514460472e-07,
+      "maximum_penetration_m": 2.737676187289373e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.495 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4027073730614745e-07,
+      "maximum_penetration_m": 2.6415612239816255e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 0.415 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4554836830503746e-07,
+      "maximum_penetration_m": 4.790129866094617e-07,
+      "axis_error_degrees": 0.02295021634444363
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 2 0.742 1.1680 washer",
+      "target": "Body | Rear integrated panel 2",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.455220720065654e-07,
+      "maximum_penetration_m": 2.3360330203558988e-07,
+      "axis_error_degrees": 0.017132009856553852
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.4560407396734263e-07,
+      "maximum_penetration_m": 1.0169050785269196e-05,
+      "axis_error_degrees": 0.018979413360697948
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.835 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.2942190014418884e-07,
+      "maximum_penetration_m": 1.1151165608680458e-05,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.436964177121581e-07,
+      "maximum_penetration_m": 3.0989170215767192e-06,
+      "axis_error_degrees": 0.016794067191290757
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.895 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.646881824830416e-07,
+      "maximum_penetration_m": 2.4452628366589124e-07,
+      "axis_error_degrees": 0.012114160322359619
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 0.415 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.3501849710783063e-07,
+      "maximum_penetration_m": 6.623829785823432e-05,
+      "axis_error_degrees": 0.0
+    },
+    {
+      "frame": 121,
+      "washer": "Fixing | Body | Rear integrated panel 3 0.955 1.2400 washer",
+      "target": "Body | Rear integrated panel 3",
+      "samples": 64,
+      "misses": 0,
+      "maximum_gap_m": 2.35493420319699e-07,
+      "maximum_penetration_m": 6.435880277422257e-05,
+      "axis_error_degrees": 0.024228320780105533
+    }
+  ],
+  "protected_files": 42,
+  "protected_files_changed": [],
+  "panes": [
+    "Glass | FrontRight",
+    "Glass | MiddleRight",
+    "Glass | RearRight",
+    "Glass | FrontLeft",
+    "Glass | MiddleLeft",
+    "Glass | RearLeft",
+    "Glass | Windshield",
+    "Glass | RearHatch"
+  ],
+  "duplicate_legacy_shell_objects": []
+}

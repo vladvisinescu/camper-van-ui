@@ -1,0 +1,17 @@
+{
+  "scope": "Approved-to-game closed-pose geometry and ownership; file-only",
+  "fastener_locations": 174,
+  "mesh_owners": 348,
+  "maximum_bidirectional_surface_error_m": 3.4323168165428797e-06,
+  "maximum_retained_vertex_error_m": 2.920019426255749e-07,
+  "surface_comparison_tolerance_m": 5e-06,
+  "heads_and_washers_share_native_part": true,
+  "approved_geometry_preserved": true,
+  "native_parts": {
+    "T2_DoorFrontLeft": 12,
+    "T2_DoorFrontRight": 12,
+    "T2_ExteriorEquipment": 264,
+    "T2_RearHatch": 24,
+    "T2_SlidingRight": 36
+  }
+}

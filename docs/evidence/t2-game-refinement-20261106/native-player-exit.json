@@ -1,0 +1,13 @@
+{
+  "inVehicle": false,
+  "dead": false,
+  "position": {
+    "x": 8494.666015625,
+    "y": 11571.787109375,
+    "z": 0
+  },
+  "playerIndex": 0,
+  "room": {
+    "loaded": false
+  }
+}

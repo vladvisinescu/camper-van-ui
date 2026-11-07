@@ -1,0 +1,106 @@
+{
+  "parts": 20,
+  "geometry_and_normals_identical": true,
+  "hashes": {
+    "T2_DoorFrontRight": {
+      "positions": "4dd5dd3023c9b7c80a71436d2859ec02d042b1b95c95cced36b55baa863374da",
+      "normals": "88ed42b3366973f8cd5b51cb07d9d66322c948136a818aff55640ca87ae8c8f1",
+      "topology": "7f672a537c7912136ac87326859bf93ccdb9e18b8232ed3fecf18bf74da3bfec"
+    },
+    "T2_Body": {
+      "positions": "d6b1e2ad772d85f99b0bc0da74ca29aaf419c74ba2ad0dd4d9d9614788e28508",
+      "normals": "959cb9792a1553dcb0bc377016dfb1d2e1aa64284e5d2bbf35f11152b3268327",
+      "topology": "123b8faf5f6b5488b123c2f056b5bf99e3a695bc0b590326be5f015dd63150c2"
+    },
+    "T2_SlidingRight": {
+      "positions": "22db2b5955e9cfc36ad554aa2255772642fb5a77a55f21bea0bcfd428436c0af",
+      "normals": "f222ac241492d3758527f1d3bf0cd1fe7174b094bc16058b7a83306da7db501d",
+      "topology": "1630db832c6f874d91a57ff4746d59c704e3989ca580c3e245107d1550ebd84a"
+    },
+    "T2_DoorFrontLeft": {
+      "positions": "3dcc661d9281b5bd4277fb4dca7ea84489e7b3f8e7147ca9707b2d47f9d450fc",
+      "normals": "3b975f4a004ba09f1bc78b1f4480a0d95d1742100846cbb6e107ef481bfc655b",
+      "topology": "ed7d5e3b78795380e8b3af5458c4f3a6bc57b25f575db9cec4706ada3c5ae19f"
+    },
+    "T2_WheelRearRight": {
+      "positions": "b22d0918864f188f5853eed5ea42dda14095c763911c72020f02eed466d33dea",
+      "normals": "84809cb21545697528be55bf7f8036fbddbd2a6a647035642faef32ed3022d10",
+      "topology": "1fdfbe02f85907a0d97f7b216e291733817141125b3f82a8d69feeef55a9401e"
+    },
+    "T2_WheelRearLeft": {
+      "positions": "13ef1b8c2bcc463d1f6839a9e6686512dddb9c1b53b1e66c14159aaabfe4850d",
+      "normals": "8132da8917442ed91c0da676d114663ebf3d764e90bbfaadf41b9d318d92d5ab",
+      "topology": "05b1b52771c39e28587d566118baac9405d0ece6923dbaac03bc8597f1c2c238"
+    },
+    "T2_WheelFrontRight": {
+      "positions": "5f83126c0e3697ca9ec7df6884667a1f362c409f247cc844b06115294e276eb8",
+      "normals": "bd63ea2e90261d8b26fa1015cd189916e8e032308f1165fd60fe6b2f385ebea1",
+      "topology": "e46a7c5a4c57a78870cb72b849fc97aa0ef370d432009283d6b7b204d93df882"
+    },
+    "T2_WheelFrontLeft": {
+      "positions": "3f522eb74bbf2eb856fd6aa0b835699ab2a0d5b432d13b9e3c63390c26ef7772",
+      "normals": "6e2a149a15a556789d83b6727549e705698c4664e685eae5feb9c3cea658fd85",
+      "topology": "dcf0714a402c0b91238b9505898e1ffa38099399fa74678a1bd4acc4fde2a8e5"
+    },
+    "T2_RearHatch": {
+      "positions": "01a1a151d0c64dea8e6b6bf434f6db693bee68a3a393b23b66661aadf57b3996",
+      "normals": "a0b88dd12118f3bb4ba0803771a32c6a691dac23ad950bb93ac12fda8df21e5d",
+      "topology": "5298a60ae565e5465bd5348248c98a1bd13f6ca2bdf5c9cd6565f960a5e05968"
+    },
+    "T2_GlassWindshield": {
+      "positions": "d2535445a8b0f5b03754f676ba720899307e6c2ae5427c07cca34a7a43ad43d8",
+      "normals": "c4facb0cb2dec7d49e6379b4a4026f2ab6b592f90cfa7929540f0ad0434652d7",
+      "topology": "4768669c3f8db9c36ebd6b86d016006fb3856500ae9e495de45a298f209dbef3"
+    },
+    "T2_GlassRearHatch": {
+      "positions": "a4c00bdc591d4c200e47d6297856ca865715f31c89409aef902664101916e5fa",
+      "normals": "1664a5a7513e3150742028b492e8b68cb86f6b24d6dc46347a8291a5e51fcfef",
+      "topology": "c50c2055d8103bb094e890a2fce56accf435747a700aec03d4e7bdcac3bec654"
+    },
+    "T2_GlassFrontRight": {
+      "positions": "bfe4d59fa70da8c832004b6d4ea6e4d966a6bc8626de3d4122ea60b25a4a9501",
+      "normals": "75c1e407a457144fcbad0aced2f14056543ccfced6f77c33e1cfca9c031e763c",
+      "topology": "3682edb99d0d172894ff4f478e54241526711a1bbbb8fe6c780536213e0867c7"
+    },
+    "T2_GlassRearRight": {
+      "positions": "b67c51b716ceb5163a39291be8a41075b894b15a774893aef56186997578c954",
+      "normals": "cc01574255296ebbf56087b9d644bb4bf42567b92c489edd882699c7a67ca54c",
+      "topology": "c75c089f2ba1f0cc509c89e403a858a1fbb87e27b9e5258bdf5dd309f685b709"
+    },
+    "T2_GlassMiddleRight": {
+      "positions": "587d4fe4038a3fb754d0ecc2b440e5e35d968546451dad6eebe47e17de85a2f9",
+      "normals": "ed7df7514ff139dd0debf3468275b25aa00ac00f23bfe00df69d02344ed5e448",
+      "topology": "515e8ce5a51522e55c34645e2d64539a7f2df4711baf84bfdb3ec7cb360fb44b"
+    },
+    "T2_GlassFrontLeft": {
+      "positions": "4fa8a2d494275e63cb325ed218b8db9e3b13be71fcc88b96e6c534269f43d597",
+      "normals": "9e0e58d50fd5847716b44a87eea152697d9e903cf0286dc5f1eaa0b6f9ad5f9c",
+      "topology": "b40a488086a2e424fdaa91eb3cc11d43dcbcb5f6e27d5a1e54f7eb7b3ae0a1c5"
+    },
+    "T2_GlassRearLeft": {
+      "positions": "aa3798e329268a3757718c2855d887176a37a3d2decdb84dc786cfb866cc6032",
+      "normals": "cab2d75f22a1b0edafec47e9cf4abe62e71074565fd2d5580a7e8dd61cc9447e",
+      "topology": "11dae924da0192ba56aecc9b8a59a7d481a03e00382f68420abdf6dd32261059"
+    },
+    "T2_GlassMiddleLeft": {
+      "positions": "9d5e17ce78d99703d2ee05021c35b67ef9e57e52a0ce888acc2e208cca1a55f6",
+      "normals": "a15aeb18a189f34249cc8e390ae653bc3eb1d492685c6833a0575150f84ac7d2",
+      "topology": "cc5097b535b6ab426bf0d6e0eea17943add6045899de2e4d4716c41085e894f6"
+    },
+    "T2_ExteriorEquipment": {
+      "positions": "3b30c8045ceaa6d0f61fa62997e355286bf2126e9b8d3d42598537a256cb614c",
+      "normals": "570614af1fb3e61e145d3a1db7dcd64e39e1def3d01d22af14b82fd5683b68a7",
+      "topology": "12245a078545cef3b981f5ee929bf2f2c90ba55b6428f5e3152a26da96c40953"
+    },
+    "T2_RoofEquipment": {
+      "positions": "56dcee27405062b58c1856505928a58482144cb29fd9156d9e0e5df120241825",
+      "normals": "5f396fc966fffd730444cdb2748cc20dda04e0b64fa3b7855fe2d2f766808ccc",
+      "topology": "3575114bf4e69d603cfc3b6ff82b2f36253e55afd0b80c0deced6cb201fe4ed7"
+    },
+    "T2_Awning": {
+      "positions": "837a0c605f491efc4bb9029a5189a3614b2ed74fd7ff5f031f35d05ae3099c18",
+      "normals": "79b4ec20479b7d8e616b65d044732fd249c5f425e78367b259644f9e8dd2683f",
+      "topology": "332735d5e6719a04713f47272ace5dac26725fac7a5dbf44f1193f6e03b9fb24"
+    }
+  }
+}

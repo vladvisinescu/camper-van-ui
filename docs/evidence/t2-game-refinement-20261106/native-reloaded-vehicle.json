@@ -1,0 +1,283 @@
+{
+  "partCount": 52,
+  "parts": [
+    {
+      "container": {
+        "type": "TruckBed",
+        "itemCount": 1
+      },
+      "condition": 100,
+      "itemType": "Base.NormalTrunk2",
+      "id": "TruckBed"
+    },
+    {
+      "container": {
+        "type": "SeatFrontLeft",
+        "itemCount": 0
+      },
+      "condition": 100,
+      "itemType": "Base.NormalCarSeat2",
+      "id": "SeatFrontLeft"
+    },
+    {
+      "container": {
+        "type": "SeatFrontRight",
+        "itemCount": 0
+      },
+      "condition": 100,
+      "itemType": "Base.NormalCarSeat2",
+      "id": "SeatFrontRight"
+    },
+    {
+      "container": {
+        "type": "GloveBox",
+        "itemCount": 0
+      },
+      "condition": 100,
+      "itemType": "Base.GloveBox2",
+      "id": "GloveBox"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.SmallGasTank2",
+      "id": "GasTank"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.CarBattery2",
+      "id": "Battery"
+    },
+    {
+      "condition": 100,
+      "id": "Engine"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.OldCarMuffler2",
+      "id": "Muffler"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.EngineDoor2",
+      "id": "EngineDoor"
+    },
+    {
+      "condition": 100,
+      "id": "Heater"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.Windshield2",
+      "id": "Windshield"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearWindshield2",
+      "id": "WindshieldRear"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.FrontWindow2",
+      "id": "WindowFrontLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.FrontWindow2",
+      "id": "WindowFrontRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.FrontCarDoor2",
+      "id": "DoorFrontLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.FrontCarDoor2",
+      "id": "DoorFrontRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearCarDoorDouble2",
+      "id": "DoorRear"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.OldTire2",
+      "id": "TireFrontLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.OldTire2",
+      "id": "TireFrontRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.OldTire2",
+      "id": "TireRearLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.OldTire2",
+      "id": "TireRearRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernBrake2",
+      "id": "BrakeFrontLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernBrake2",
+      "id": "BrakeFrontRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernBrake2",
+      "id": "BrakeRearLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernBrake2",
+      "id": "BrakeRearRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernSuspension2",
+      "id": "SuspensionFrontLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernSuspension2",
+      "id": "SuspensionFrontRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernSuspension2",
+      "id": "SuspensionRearLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.ModernSuspension2",
+      "id": "SuspensionRearRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RadioRed",
+      "id": "Radio"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.LightBulb",
+      "id": "HeadlightLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.LightBulb",
+      "id": "HeadlightRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.LightBulb",
+      "id": "HeadlightRearLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.LightBulb",
+      "id": "HeadlightRearRight"
+    },
+    {
+      "condition": 100,
+      "id": "PassengerCompartment"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearCarDoor2",
+      "id": "DoorMiddleRight"
+    },
+    {
+      "container": {
+        "type": "CVUICamperPlace",
+        "itemCount": 0
+      },
+      "condition": 100,
+      "itemType": "CamperVanUI.CamperSpace",
+      "id": "CVUICamperPlace"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIT2Awning"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearWindow2",
+      "id": "WindowRearLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearWindow2",
+      "id": "WindowRearRight"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearWindow2",
+      "id": "CVUIT2WindowMiddleLeft"
+    },
+    {
+      "condition": 100,
+      "itemType": "Base.RearWindow2",
+      "id": "CVUIT2WindowMiddleRight"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIT2_ExteriorEquipment"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIT2_RoofEquipment"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIBed"
+    },
+    {
+      "container": {
+        "type": "microwave",
+        "itemCount": 0
+      },
+      "condition": 100,
+      "id": "CVUIMicrowave"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIGenerator"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIBattery"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIBattery2"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIWater"
+    },
+    {
+      "condition": 100,
+      "id": "CVUISolar"
+    },
+    {
+      "condition": 100,
+      "id": "CVUIRain"
+    }
+  ],
+  "truncated": false,
+  "sessionId": "255",
+  "position": {
+    "x": 8487,
+    "y": 11564,
+    "z": 0
+  },
+  "script": "Base.CVUIVWT2"
+}

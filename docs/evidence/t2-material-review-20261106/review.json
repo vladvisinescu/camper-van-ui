@@ -1,0 +1,109 @@
+{
+  "scope": "Blender-only review; no game test or deployment",
+  "ki5_source": "/Users/visinescu/Library/Application Support/Steam/steamapps/workshop/content/108600/3346905070/mods/77firebird",
+  "ki5_reference_parts": 25,
+  "candidate_face_roles": {
+    "retained": 132856,
+    "guard": 28186,
+    "petrol": 59491,
+    "matched_wheel": 4784,
+    "glass": 838
+  },
+  "normal_audit": {
+    "T2_DoorFrontRight": {
+      "corners": 28044,
+      "opposed_fraction": 0.001426330052774212
+    },
+    "T2_Body": {
+      "corners": 252945,
+      "opposed_fraction": 0.0036925023226393088
+    },
+    "T2_DoorFrontLeft": {
+      "corners": 28032,
+      "opposed_fraction": 0.0016409817351598173
+    },
+    "T2_WheelRearRight": {
+      "corners": 3588,
+      "opposed_fraction": 0.0
+    },
+    "T2_WheelRearLeft": {
+      "corners": 3588,
+      "opposed_fraction": 0.0
+    },
+    "T2_WheelFrontRight": {
+      "corners": 3588,
+      "opposed_fraction": 0.0
+    },
+    "T2_SlidingRight": {
+      "corners": 31314,
+      "opposed_fraction": 0.0019160758766047135
+    },
+    "T2_WheelFrontLeft": {
+      "corners": 3588,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassWindshield": {
+      "corners": 1152,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassRearHatch": {
+      "corners": 462,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassFrontRight": {
+      "corners": 153,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassRearRight": {
+      "corners": 153,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassMiddleRight": {
+      "corners": 144,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassFrontLeft": {
+      "corners": 153,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassRearLeft": {
+      "corners": 153,
+      "opposed_fraction": 0.0
+    },
+    "T2_GlassMiddleLeft": {
+      "corners": 144,
+      "opposed_fraction": 0.0
+    },
+    "T2_ExteriorEquipment": {
+      "corners": 125049,
+      "opposed_fraction": 0.004702156754552216
+    },
+    "T2_RoofEquipment": {
+      "corners": 159219,
+      "opposed_fraction": 0.008108328779856675
+    },
+    "T2_Awning": {
+      "corners": 10170,
+      "opposed_fraction": 0.0
+    },
+    "T2_RearHatch": {
+      "corners": 26433,
+      "opposed_fraction": 0.010592819581583627
+    }
+  },
+  "protected_files": 312,
+  "protected_files_unchanged": true,
+  "source_ready_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "candidate_albedo_sha256": "31f92ba968a55dc1d0802e23a52c4df7c43715e1be620aed2da81577b932de52",
+  "material_changes": [
+    "Blue-grey gradient glazing",
+    "Lighter graphite guards",
+    "One shared procedural tire/hub palette for all axles",
+    "Baked multiscale paint patina and restrained scuffing"
+  ],
+  "render_method": "Identical Standard color management and diffuse/PBR studio for T2 and KI5. Candidate color variation baked into existing 2K UVs; no added geometry.",
+  "limitations": [
+    "Cannot certify native glass visibility or lighting from Blender renders",
+    "KI5 custom damn_vehicle_shader is not executed in Blender"
+  ]
+}

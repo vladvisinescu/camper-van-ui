@@ -1,0 +1,29 @@
+{
+  "scope": "Offline TextureCraft study only; no game or deployment",
+  "protected_files": 42,
+  "protected_files_changed": [],
+  "texture_size": [
+    2048,
+    2048
+  ],
+  "changed_texels": 28508,
+  "max_channel_delta": 101,
+  "selected_part_coverage": {
+    "gltf_rows": {
+      "selected_texels": 39816,
+      "changed_inside": 28508,
+      "changed_outside": 0,
+      "changed_outside_4px_gutter": 0
+    },
+    "flipped_rows": {
+      "selected_texels": 39816,
+      "changed_inside": 268,
+      "changed_outside": 28240,
+      "changed_outside_4px_gutter": 28039
+    }
+  },
+  "atlas_orientation": "gltf_rows",
+  "original_roundtrip_mean_error_on_surface": 9.88382891936963,
+  "same_mesh_before_after": true,
+  "mesh_sha256": "ed3744f46111aef10b9be81b3d3869590a777f092b6ee158bcedc40cbec8a758"
+}

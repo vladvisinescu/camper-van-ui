@@ -1,4 +1,4 @@
-package.path = "previews/VWT2/common/media/lua/shared/?.lua;common/media/lua/shared/?.lua;" .. package.path
+package.path = "packages/VolkswagenT2/common/media/lua/shared/?.lua;common/media/lua/shared/?.lua;" .. package.path
 local events = {}
 Events = setmetatable({}, {__index = function(t, key)
     local event = {Add=function(fn) events[key]=fn end};rawset(t,key,event);return event
@@ -26,7 +26,7 @@ local vehicle = {getScript=function() return {getFullName=function() return T2.s
     getPartById=function(_,id) return parts[id] end,getSquare=function() return present and {} or nil end}
 require "CVUIT2_Parts"
 for _,p in pairs(parts) do CVUIT2Parts.init(vehicle,p) end
-dofile("previews/VWT2/common/media/lua/client/CVUIT2_Controls.lua")
+dofile("packages/VolkswagenT2/common/media/lua/client/CVUIT2_Controls.lua")
 local function tick() for _=1,15 do events.OnTick() end end
 tick();assert(#calls==8)
 tick();assert(#calls==16)

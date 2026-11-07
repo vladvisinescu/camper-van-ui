@@ -16,6 +16,7 @@
         textureRust = Vehicles/CVUIT2_Rust,
         extents = 1.85 1.50 4.40,
         physicsChassisShape = 1.85 1.50 4.40,
+        useChassisPhysicsCollision = true,
         centerOfMassOffset = 0.0 0.75 0.0,
         shadowExtents = 1.85 4.40,
         shadowOffset = 0.0 0.0,
@@ -69,9 +70,9 @@
         {
             category = nodisplay,
             area = SeatRearRight,
-            itemType = CamperVanUI.CamperSpace,
-            container { capacity = 0, seat = CVUICamperRear, test = CamperVanUIRear.noStorage, }
-            lua { create = CamperVanUIRear.createPlace, init = CamperVanUIRear.initPlace, }
+            itemType = VWT2.CamperSpace,
+            container { capacity = 0, seat = CVUICamperRear, test = CVUIT2Parts.noStorage, }
+            lua { create = CVUIT2Parts.initPlace, init = CVUIT2Parts.initPlace, }
         }
         part TruckBed { container { capacity = 160, test = Vehicles.ContainerAccess.TruckBedOpenInside, } }
         part DoorMiddleRight

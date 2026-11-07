@@ -1,0 +1,29 @@
+{
+  "source_ready_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "distance_m": 0.12,
+  "samples": 32,
+  "size": 4096,
+  "groups": [
+    [
+      "T2_Body",
+      "T2_ExteriorEquipment",
+      "T2_RoofEquipment"
+    ],
+    [
+      "T2_DoorFrontRight"
+    ],
+    [
+      "T2_DoorFrontLeft"
+    ],
+    [
+      "T2_SlidingRight"
+    ],
+    [
+      "T2_RearHatch"
+    ]
+  ],
+  "glass_excluded": true,
+  "cross_motion_shadows": false,
+  "geometry_modified": false,
+  "lighting_baked": false
+}

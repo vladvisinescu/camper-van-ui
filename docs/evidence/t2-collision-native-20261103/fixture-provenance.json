@@ -1,0 +1,13 @@
+{
+  "scope": "Read-only provenance verification after marker auto-review rejection",
+  "registered_source_disposable_fixture": true,
+  "world": "PZDevBridge_FixtureSmoke",
+  "world_id": "d6ab1dcd-c556-4077-bc60-8b3bc80c933b",
+  "source_cache": "/Users/visinescu/Documents/Codex/2026-10-25/pz-game-mcp-research/outputs/pz-dev-mcp/.local/fixture-game/UserData",
+  "source_marker_matches_frozen_contract": true,
+  "source_save_files_unchanged": 530,
+  "clone_save_changed_files": [
+    "mods.txt"
+  ],
+  "normal_gameplay_save_imported": false
+}

@@ -1,7 +1,0 @@
-name=Camper Van UI - T2 Preview
-id=CamperVanUI_T2Preview
-description=Opt-in VW T2 survival vehicle integration preview. Requires Camper Van UI. Native appearance, driving and multiplayer acceptance pending. No random spawns.
-require=\CamperVanUI
-loadModAfter=CamperVanUI
-versionMin=42.21.0
-modversion=0.1.0-dev

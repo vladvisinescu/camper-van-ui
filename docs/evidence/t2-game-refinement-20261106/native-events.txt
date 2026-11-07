@@ -1,0 +1,12 @@
+READY disposable refined art fixture; waiting for finite command
+SETUP front id=255 seat0 entered; cargo marker added
+DOORS true
+DOORS false
+AWNING extend via production authority
+AWNING stow via production authority
+GLASS sliding pane removed; guard must remain
+GLASS restored
+EXIT driver
+ENTER native driver seat0
+SETUP rear id=255 seat0 entered; cargo marker added
+READY disposable refined art fixture; waiting for finite command

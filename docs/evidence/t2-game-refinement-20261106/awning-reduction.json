@@ -1,0 +1,18 @@
+{
+  "source_sha256": "21959f7af4fd040bc30cfcf100c60eb4ea8393df68305af380034908c4bb65c9",
+  "original_bones": 62,
+  "native_bones": 55,
+  "merged_stationary_bones": [
+    "T2Cloth_0_0",
+    "T2Cloth_0_1",
+    "T2Cloth_0_2",
+    "T2Cloth_0_3",
+    "T2Cloth_0_4",
+    "T2Awning_69",
+    "T2Awning_74"
+  ],
+  "sampled_frames": 101,
+  "maximum_deformation_change_m": 2.6656007498500226e-07,
+  "fbx_sha256": "0c086daef6fccf8e7045cde6571cb1f889772c76eed7331bb64c1a4601fc49a0",
+  "game_testing": false
+}

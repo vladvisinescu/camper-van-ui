@@ -1,0 +1,309 @@
+{
+  "scope": "Blender-only review; no game, native export or deployment",
+  "input": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-original-refinement-20261106/T2_Original_Refined_REVIEW.blend",
+  "outer_frame_scale": 1.48,
+  "frame_bolts": [
+    {
+      "object": "Window guard | frame bolt",
+      "frame_region": 14251,
+      "translation_m": [
+        -0.0062340921722352505,
+        -0.0010899575427174568,
+        0.0013922532089054585
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.001",
+      "frame_region": 14251,
+      "translation_m": [
+        -0.006360495928674936,
+        0.0003968080854974687,
+        0.001173420692794025
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.002",
+      "frame_region": 14251,
+      "translation_m": [
+        -0.006140463519841433,
+        0.0007295130635611713,
+        0.001937216380611062
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.003",
+      "frame_region": 14251,
+      "translation_m": [
+        -0.0062503209337592125,
+        -0.0003381582209840417,
+        0.0016761327860876918
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.004",
+      "frame_region": 14479,
+      "translation_m": [
+        -0.006255179177969694,
+        -0.0011181525187566876,
+        0.0012700039660558105
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.005",
+      "frame_region": 14479,
+      "translation_m": [
+        -0.006241483613848686,
+        1.6768968862379552e-06,
+        0.0017419314244762063
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.006",
+      "frame_region": 14479,
+      "translation_m": [
+        -0.006271726917475462,
+        0.0011293370043858886,
+        0.0011749389814212918
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.007",
+      "frame_region": 14479,
+      "translation_m": [
+        -0.006367382127791643,
+        -0.00047541261301375926,
+        0.0011049326276406646
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.008",
+      "frame_region": 23383,
+      "translation_m": [
+        0.006234062369912863,
+        -0.0010900467168539762,
+        0.0013923711376264691
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.009",
+      "frame_region": 23383,
+      "translation_m": [
+        0.0063606672920286655,
+        0.0003965863143093884,
+        0.0011726364027708769
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.010",
+      "frame_region": 23383,
+      "translation_m": [
+        0.006140433251857758,
+        0.0007293788949027658,
+        0.0019374018302187324
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.011",
+      "frame_region": 23383,
+      "translation_m": [
+        0.006250291131436825,
+        -0.00033816054929047823,
+        0.00167629006318748
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.012",
+      "frame_region": 25441,
+      "translation_m": [
+        0.006255088374018669,
+        -0.00111829221714288,
+        0.0012702674139291048
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.013",
+      "frame_region": 25441,
+      "translation_m": [
+        0.006241412367671728,
+        1.6769105286584818e-06,
+        0.0017421400407329202
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.014",
+      "frame_region": 25441,
+      "translation_m": [
+        0.0062716142274439335,
+        0.001129621872678399,
+        0.001175200566649437
+      ]
+    },
+    {
+      "object": "Window guard | frame bolt.015",
+      "frame_region": 25441,
+      "translation_m": [
+        0.0063674598932266235,
+        -0.0004752273380290717,
+        0.001104488386772573
+      ]
+    },
+    {
+      "object": "Window 18373 | bracket bolt",
+      "frame_region": 18373,
+      "translation_m": [
+        -0.0017469184240326285,
+        -0.004354939330369234,
+        0.004469114821404219
+      ]
+    },
+    {
+      "object": "Window 18373 | bracket bolt.001",
+      "frame_region": 18373,
+      "translation_m": [
+        0.0009034760878421366,
+        -0.006297308020293713,
+        0.0012320128735154867
+      ]
+    },
+    {
+      "object": "Window 18373 | bracket bolt.002",
+      "frame_region": 18373,
+      "translation_m": [
+        0.0017467214493080974,
+        -0.004354781936854124,
+        0.004469346255064011
+      ]
+    },
+    {
+      "object": "Window 18373 | bracket bolt.003",
+      "frame_region": 18373,
+      "translation_m": [
+        -0.0009033856331370771,
+        -0.006297335494309664,
+        0.0012319376692175865
+      ]
+    },
+    {
+      "object": "Window 16545 | bracket bolt",
+      "frame_region": 16545,
+      "translation_m": [
+        -0.0010654936777427793,
+        0.006379885599017143,
+        0.00039021027623675764
+      ]
+    },
+    {
+      "object": "Window 16545 | bracket bolt.001",
+      "frame_region": 16545,
+      "translation_m": [
+        0.0006870382931083441,
+        0.006305723451077938,
+        0.0013252575881779194
+      ]
+    },
+    {
+      "object": "Window 16545 | bracket bolt.002",
+      "frame_region": 16545,
+      "translation_m": [
+        0.0010654923971742392,
+        0.006379877682775259,
+        0.000390340544981882
+      ]
+    },
+    {
+      "object": "Window 16545 | bracket bolt.003",
+      "frame_region": 16545,
+      "translation_m": [
+        -0.0006871311343275011,
+        0.0063057029619812965,
+        0.001325309043750167
+      ]
+    },
+    {
+      "object": "Window 14301 | bracket bolt",
+      "frame_region": 14301,
+      "translation_m": [
+        -0.006450171582400799,
+        -0.000598460843320936,
+        0.00016568583669140935
+      ]
+    },
+    {
+      "object": "Window 14301 | bracket bolt.001",
+      "frame_region": 14301,
+      "translation_m": [
+        -0.006303531117737293,
+        0.0005151033401489258,
+        0.001410843338817358
+      ]
+    },
+    {
+      "object": "Window 14301 | bracket bolt.002",
+      "frame_region": 14301,
+      "translation_m": [
+        -0.006367823109030724,
+        0.0010238669347018003,
+        0.0006267663557082415
+      ]
+    },
+    {
+      "object": "Window 14301 | bracket bolt.003",
+      "frame_region": 14301,
+      "translation_m": [
+        -0.0062413583509624004,
+        1.2698320688286913e-06,
+        0.0017423431854695082
+      ]
+    },
+    {
+      "object": "Window 22877 | bracket bolt",
+      "frame_region": 22877,
+      "translation_m": [
+        0.006450157146900892,
+        -0.0005985888419672847,
+        0.0001656854583416134
+      ]
+    },
+    {
+      "object": "Window 22877 | bracket bolt.001",
+      "frame_region": 22877,
+      "translation_m": [
+        0.0063035571947693825,
+        0.0005151054938323796,
+        0.0014107166789472103
+      ]
+    },
+    {
+      "object": "Window 22877 | bracket bolt.002",
+      "frame_region": 22877,
+      "translation_m": [
+        0.006367808673530817,
+        0.0010238646063953638,
+        0.0006268959841690958
+      ]
+    },
+    {
+      "object": "Window 22877 | bracket bolt.003",
+      "frame_region": 22877,
+      "translation_m": [
+        0.00624131178483367,
+        1.470352344767889e-06,
+        0.0017425011610612273
+      ]
+    }
+  ],
+  "vent_faces_per_side": {
+    "left": 978,
+    "right": 978
+  },
+  "vent_material": "Refinement | rear vents muted warm grey",
+  "vent_linear_rgb": [
+    0.21,
+    0.215,
+    0.195
+  ],
+  "body_geometry_unchanged": true,
+  "nonvent_material_indices_sha256": "4c1e850418719e5819fb7a9c473319368525350bea1a606fd6c226582a7f785c",
+  "unchanged_mesh_objects": 637,
+  "protected_files": 42
+}

@@ -1,0 +1,1 @@
+id=255 | script=Base.CVUIVWT2 | seat=0 | case=rear | DoorFrontLeft=false | DoorFrontRight=false | DoorMiddleRight=false | DoorRear=false | CVUIT2Awning=false | cargo=160 | cargoMarkers=1

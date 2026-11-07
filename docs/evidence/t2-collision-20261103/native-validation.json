@@ -1,0 +1,719 @@
+{
+  "scope": "File-only installed B42 importer and VehicleScript.Load; not a running game",
+  "game_jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+  "script_loader": {
+    "vehicle_parts_before_camper_mounts": 44,
+    "models": 20,
+    "glass_panes": 8,
+    "passengers": 3,
+    "wheels": 4,
+    "native_vehicle_loader": true,
+    "collision": {
+      "chassis_enabled": true,
+      "custom_shapes": 0,
+      "dimensions_m": [
+        1.85,
+        1.5,
+        4.4
+      ],
+      "center_m": [
+        0,
+        0.75,
+        0
+      ]
+    },
+    "game_testing": false
+  },
+  "models": [
+    {
+      "file": "CVUIT2_Awning_Closing.fbx",
+      "vertices": 2672,
+      "triangles": 3390,
+      "bones": 55,
+      "max_weights": 4,
+      "clip": "Native awning export",
+      "seconds": 1.66666667,
+      "closed_skin_error": 7.4865501e-06,
+      "travel": 16.7392742,
+      "raw_min": [
+        8.14999962,
+        15.9944305,
+        -14.5900002
+      ],
+      "raw_max": [
+        9.31999969,
+        17.1644306,
+        12.5899992
+      ]
+    },
+    {
+      "file": "T2_Body.fbx",
+      "vertices": 53251,
+      "triangles": 65108,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.79149914,
+        -0.233073711,
+        -22.3290138
+      ],
+      "raw_max": [
+        8.79148293,
+        15.9416809,
+        22.6980362
+      ]
+    },
+    {
+      "file": "T2_DoorFrontLeft_Closing.fbx",
+      "vertices": 6316,
+      "triangles": 6529,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontLeft_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354586,
+      "raw_min": [
+        -9.85002995,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        -6.77405453,
+        13.9879665,
+        17.5000019
+      ]
+    },
+    {
+      "file": "T2_DoorFrontRight_Closing.fbx",
+      "vertices": 6427,
+      "triangles": 6604,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_DoorFrontRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.97498491e-06,
+      "travel": 11.0354642,
+      "raw_min": [
+        6.77404499,
+        3.46443009,
+        7.39999962
+      ],
+      "raw_max": [
+        9.85002708,
+        13.9879665,
+        17.5
+      ]
+    },
+    {
+      "file": "T2_ExteriorEquipment.fbx",
+      "vertices": 59390,
+      "triangles": 50075,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -9.84536266,
+        -0.515753508,
+        -22.1344852
+      ],
+      "raw_max": [
+        8.82348156,
+        17.1262569,
+        23.210001
+      ]
+    },
+    {
+      "file": "T2_GlassFrontLeft_Closing.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontLeft_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196362e-06,
+      "travel": 10.3028316,
+      "raw_min": [
+        -8.06493282,
+        9.6001873,
+        8.02181244
+      ],
+      "raw_max": [
+        -7.14795589,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassFrontRight_Closing.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassFrontRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.91196387e-06,
+      "travel": 10.3028349,
+      "raw_min": [
+        7.14795351,
+        9.6001873,
+        8.02181149
+      ],
+      "raw_max": [
+        8.06491375,
+        13.6514893,
+        17.0169106
+      ]
+    },
+    {
+      "file": "T2_GlassMiddleLeft.fbx",
+      "vertices": 36,
+      "triangles": 48,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.04271221,
+        9.60412121,
+        -4.14755774
+      ],
+      "raw_max": [
+        -7.12737083,
+        13.6476307,
+        6.28795099
+      ]
+    },
+    {
+      "file": "T2_GlassMiddleRight_Closing.fbx",
+      "vertices": 36,
+      "triangles": 48,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassMiddleRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 3.92455906e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        7.12735891,
+        9.60412121,
+        -4.14755774
+      ],
+      "raw_max": [
+        8.04269791,
+        13.6476307,
+        6.28795195
+      ]
+    },
+    {
+      "file": "T2_GlassRearHatch_Closing.fbx",
+      "vertices": 104,
+      "triangles": 154,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_GlassRearHatch_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.43893827e-06,
+      "travel": 5.9107066,
+      "raw_min": [
+        -6.37138367,
+        9.59682846,
+        -20.6860638
+      ],
+      "raw_max": [
+        6.37136459,
+        13.1856003,
+        -19.64991
+      ]
+    },
+    {
+      "file": "T2_GlassRearLeft.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -8.04244995,
+        9.60547161,
+        -16.8596992
+      ],
+      "raw_max": [
+        -7.12765694,
+        13.6463032,
+        -5.7445817
+      ]
+    },
+    {
+      "file": "T2_GlassRearRight.fbx",
+      "vertices": 38,
+      "triangles": 51,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        7.12765217,
+        9.60547161,
+        -16.8596992
+      ],
+      "raw_max": [
+        8.04242325,
+        13.6463032,
+        -5.7445817
+      ]
+    },
+    {
+      "file": "T2_GlassWindshield.fbx",
+      "vertices": 221,
+      "triangles": 384,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -7.30812073,
+        9.59819221,
+        16.5955639
+      ],
+      "raw_max": [
+        7.30809689,
+        14.6391525,
+        20.1108551
+      ]
+    },
+    {
+      "file": "T2_RearHatch_Closing.fbx",
+      "vertices": 3397,
+      "triangles": 3380,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_RearHatch_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.56699513e-06,
+      "travel": 7.08367134,
+      "raw_min": [
+        -7.10000038,
+        8.74736881,
+        -21.3292866
+      ],
+      "raw_max": [
+        7.10000038,
+        13.9879665,
+        -18.6930237
+      ]
+    },
+    {
+      "file": "T2_RoofEquipment.fbx",
+      "vertices": 50232,
+      "triangles": 41615,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -6.39400244,
+        14.3403187,
+        -18.1999989
+      ],
+      "raw_max": [
+        8.78999901,
+        23.4444294,
+        12.6800003
+      ]
+    },
+    {
+      "file": "T2_SlidingRight_Closing.fbx",
+      "vertices": 8192,
+      "triangles": 6776,
+      "bones": 2,
+      "max_weights": 1,
+      "clip": "T2_SlidingRight_Closing",
+      "seconds": 1.0,
+      "closed_skin_error": 4.08911712e-06,
+      "travel": 9.44788142,
+      "raw_min": [
+        6.79255104,
+        0.0634243488,
+        -4.95000029
+      ],
+      "raw_max": [
+        8.73154736,
+        13.9879665,
+        7.40284014
+      ]
+    },
+    {
+      "file": "T2_WheelFrontLeft.fbx",
+      "vertices": 987,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.36852837,
+        -3.3685298
+      ],
+      "raw_max": [
+        1.15812302,
+        3.36852837,
+        3.36852908
+      ]
+    },
+    {
+      "file": "T2_WheelFrontRight.fbx",
+      "vertices": 989,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37714672,
+        -3.37714863
+      ],
+      "raw_max": [
+        1.15812302,
+        3.37714672,
+        3.37714791
+      ]
+    },
+    {
+      "file": "T2_WheelRearLeft.fbx",
+      "vertices": 996,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37030911,
+        -3.37030888
+      ],
+      "raw_max": [
+        1.15812302,
+        3.37030935,
+        3.37030935
+      ]
+    },
+    {
+      "file": "T2_WheelRearRight.fbx",
+      "vertices": 999,
+      "triangles": 1196,
+      "bones": 0,
+      "max_weights": 0,
+      "clip": "",
+      "seconds": 0.0,
+      "closed_skin_error": 0.0,
+      "travel": 0.0,
+      "raw_min": [
+        -1.15812302,
+        -3.37621546,
+        -3.3762157
+      ],
+      "raw_max": [
+        1.15812302,
+        3.3762157,
+        3.3762157
+      ]
+    }
+  ],
+  "maximum_bones": 55,
+  "maximum_vertices": 59390,
+  "atlas_alignment": {
+    "mean_channel_error": 0.5340160131454468,
+    "displaced_fraction": 0.0004203319549560547,
+    "reference": "READY-aligned 4K albedo; independent box downsample",
+    "native_render": false
+  },
+  "interior_shell": {
+    "added_triangles": 24,
+    "added_vertices": 8,
+    "native_corners": [
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.11950770876101907,
+        -0.9928332727838504
+      ],
+      [
+        6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.11950770876101911,
+        0.9928332727838505
+      ],
+      [
+        -7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.1195077087610191,
+        -0.9928332727838505
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.1195077087610191,
+        0.9928332727838505
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448796,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448796,
+        0.08304547985373999,
+        -0.0
+      ],
+      [
+        7.4,
+        2.0,
+        18.8,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448795,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448797,
+        0.08304547985374,
+        0.0
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        -0.0,
+        -0.11950770876101907,
+        0.9928332727838504
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.11950770876101911,
+        -0.9928332727838505
+      ],
+      [
+        7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        -0.1195077087610191,
+        0.9928332727838505
+      ],
+      [
+        6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        0.0,
+        0.1195077087610191,
+        -0.9928332727838505
+      ],
+      [
+        -7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448796,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        17.5,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448796,
+        0.08304547985373999,
+        -0.0
+      ],
+      [
+        -7.4,
+        2.0,
+        -19.8,
+        0.000244140625,
+        0.000244140625,
+        0.9965457582448795,
+        -0.08304547985373999,
+        -0.0
+      ],
+      [
+        -6.5,
+        12.8,
+        -18.5,
+        0.000244140625,
+        0.000244140625,
+        -0.9965457582448797,
+        0.08304547985374,
+        -0.0
+      ]
+    ],
+    "native_floor_y_m": 0.2,
+    "source_floor_z_m": 0.5335569202899934,
+    "scope": "Inset visual floor and blackout shell only; no collision, storage or interior map"
+  },
+  "negative_controls": [
+    "wrong seat count",
+    "inherited vanilla skin",
+    "incorrect awning take",
+    "detached sliding glass",
+    "disabled chassis collider",
+    "undersized chassis collider",
+    "inherited half-size vanilla compound collider",
+    "62-bone original awning",
+    "stale optional 2K atlas",
+    "missing visual floor/shell"
+  ],
+  "game_testing": false
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Reviewed T2 exterior derivative; offline staging only",
+  "base_ready_sha256": "fbe82cb1ddab613145620e7cde81904e92a913d35205f3d17c66ce57b4b34c5f",
+  "review_sha256": "6ef211460a542e94163f89e4e3fe61b20158b93689a7431b98828e3c6c18f19c",
+  "ready_sha256": "432ef2db075be3eff3a1b83fb0715ce3c4f657eec158343749f1eba86aba7039",
+  "atlas_sha256": {
+    "T2_Albedo_4k.png": "37c50bba8c37c0f45a91a09568b21ce53d15099a1601f90b29ea07849851196d",
+    "T2_SemanticID_4k.png": "ac80d2c99f6a95b25b09fe6b21ff3d4b507d50cfb288425b51572ba8c631c533"
+  },
+  "changes": [
+    "Priority UV repack for B-like painted bodywork/armor detail in a 2K runtime atlas",
+    "Exact source-region priority for front/rear license plates",
+    "All six source texture channels and native masks rebuilt; geometry and gameplay unchanged"
+  ],
+  "game_testing": false,
+  "uv_repack_config_sha256": "95221c3380b523c19b81a12010b949e931e389e25035037d7da5998740285b88"
+}

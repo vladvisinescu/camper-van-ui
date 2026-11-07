@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-11-03T21:55:07.305960+01:00",
+  "scope": "Explicitly authorized T2 collision fix Deck sync; not in-game acceptance",
+  "script": "scripts/deploy-t2-steamdeck.sh",
+  "exit_code": 0,
+  "game_closed_preflight_passed": true,
+  "checksum_parity": {
+    "common": true,
+    "42": true
+  },
+  "globally_enabled": true,
+  "enabled_lists_modified": false,
+  "saves_modified": false,
+  "game_launched": false,
+  "test_helper_or_fixture_delivered": false,
+  "destination": "/home/deck/.local/share/Steam/steamapps/compatdata/108600/pfx/drive_c/users/steamuser/Zomboid/mods/CamperVanUI_T2Preview",
+  "output": [
+    "[T2 deploy] Verified common/ checksum parity",
+    "[T2 deploy] Verified 42/ checksum parity",
+    "[T2 deploy] Preview already globally enabled.",
+    "[T2 deploy] Payload current; no helper, fixture save or game launch delivered."
+  ]
+}

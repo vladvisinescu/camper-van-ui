@@ -1,0 +1,74 @@
+{
+  "Before": {
+    "path": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-texturecraft-20261103/T2_TextureCraft_Before.tcraft",
+    "sha256": "bd72c1cabedd77cc66a15fd5470bc2b07c45e626c78aa329df636a978de7b628",
+    "mesh_sha256": "ed3744f46111aef10b9be81b3d3869590a777f092b6ee158bcedc40cbec8a758",
+    "layers": {
+      "1": {
+        "name": "Layer 1",
+        "visible": true
+      },
+      "2": {
+        "name": "BEFORE - existing delivered T2 albedo",
+        "visible": true
+      },
+      "3": {
+        "name": "PANEL - chipped petrol-blue paint",
+        "visible": false
+      },
+      "7": {
+        "name": "PANEL - dirt caught at joints",
+        "visible": false
+      },
+      "9": {
+        "name": "ROOF BOX - chipped enamel rim",
+        "visible": false
+      },
+      "13": {
+        "name": "ROOF BOX - dirt in lid seam",
+        "visible": false
+      },
+      "15": {
+        "name": "ROOF BOX - handling scuffs",
+        "visible": false
+      }
+    },
+    "size_bytes": 34927451
+  },
+  "After": {
+    "path": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-texturecraft-20261103/T2_TextureCraft_After.tcraft",
+    "sha256": "022f2033774be9e0ae3319d7b8a230bf6f80a332668dad05016b2e29c5d319d4",
+    "mesh_sha256": "ed3744f46111aef10b9be81b3d3869590a777f092b6ee158bcedc40cbec8a758",
+    "layers": {
+      "1": {
+        "name": "Layer 1",
+        "visible": true
+      },
+      "2": {
+        "name": "BEFORE - existing delivered T2 albedo",
+        "visible": true
+      },
+      "3": {
+        "name": "PANEL - chipped petrol-blue paint",
+        "visible": true
+      },
+      "7": {
+        "name": "PANEL - dirt caught at joints",
+        "visible": true
+      },
+      "9": {
+        "name": "ROOF BOX - chipped enamel rim",
+        "visible": true
+      },
+      "13": {
+        "name": "ROOF BOX - dirt in lid seam",
+        "visible": true
+      },
+      "15": {
+        "name": "ROOF BOX - handling scuffs",
+        "visible": true
+      }
+    },
+    "size_bytes": 34927447
+  }
+}

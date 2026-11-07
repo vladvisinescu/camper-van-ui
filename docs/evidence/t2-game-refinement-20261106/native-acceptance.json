@@ -1,0 +1,52 @@
+{
+  "scope": "B42.21.0 private disposable Mac art acceptance",
+  "approved_original_body_used": true,
+  "model_count": 20,
+  "native_front_and_rear_rendered": true,
+  "doors_and_hatch_open_close_observed": true,
+  "awning_production_authority_extend_stow_observed": true,
+  "sliding_glass_removed_bars_retained": true,
+  "glass_restored": true,
+  "driver_native_enter_exit_readbacks": true,
+  "save_quit_reload": true,
+  "reloaded_vehicle_session_id": "255",
+  "reloaded_t2_count": 1,
+  "reloaded_cargo_capacity": 160,
+  "reloaded_cargo_marker_count": 1,
+  "reloaded_cargo_item": "Base.Bandage",
+  "original_fixture_preserved": true,
+  "screenshots": {
+    "native-after-reload.png": [
+      1280,
+      800
+    ],
+    "native-awning-extended.png": [
+      1280,
+      800
+    ],
+    "native-front-closed.png": [
+      1280,
+      800
+    ],
+    "native-glass-removed.png": [
+      1280,
+      800
+    ],
+    "native-rear-closed.png": [
+      1280,
+      800
+    ],
+    "native-rear-open.png": [
+      1280,
+      800
+    ]
+  },
+  "screenshot_source": "Actual game F10 PNGs triggered through CUA, not Blender renders",
+  "mcp": "Separate temporary connection using frozen a264039 remembered-save/read broker; installed brokers preserved",
+  "fixture_helper": "tests/native/t2_refined_art_fixture.lua; outside delivery",
+  "limits": [
+    "No new physical controller or multiplayer acceptance",
+    "No measured FPS improvement",
+    "Existing Deck save appearance/reload remains for user review"
+  ]
+}

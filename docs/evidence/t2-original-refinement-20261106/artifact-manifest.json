@@ -1,0 +1,16 @@
+{
+  "scope": "Refinement of approved original T2; Blender review only",
+  "source_sha256": "9bbaf540ee7b466c65190dec16308db00083b6a930af6ccc61a38a7d2f720e74",
+  "files": {
+    ".local/t2-original-refinement-20261106/T2_Original_Refined_REVIEW.blend": "9bbaf540ee7b466c65190dec16308db00083b6a930af6ccc61a38a7d2f720e74",
+    "tools/vw-t2/rebuild/inspect-original.py": "f37bb8d1646a44b8d68fd5e8aa5fbb5de5ddf075df3e77cc09285a95755bc842",
+    "tools/vw-t2/rebuild/refine-original.py": "ce2d384311f1620de1c803aaf1967b617442ae112b1c5e254d5a20bc24b00382",
+    "tools/vw-t2/rebuild/verify-original.py": "f264d295d5da1abe96ed1a3e698891a6e76eda23aad6e69daec23d6d88b5d613",
+    "tools/vw-t2/rebuild/render-original.py": "0118d208c48027859a3e894be11f545508614580d13bf77cb728b4ef92c7ac08",
+    "docs/evidence/t2-original-refinement-20261106/front.png": "beaf197192e696a313040d18d089f7916396b581363df3a7305968851bef1466",
+    "docs/evidence/t2-original-refinement-20261106/rear.png": "b13cc5d9a22c6c71d4a0b8ac8d5fcf4ab7ffb7360f1e183e76914bcfb9c2758d",
+    "docs/evidence/t2-original-refinement-20261106/detail.png": "c162effc3b70d480c84f61c04e27b39bb43dd163d26cb34b4a29d527c4024141",
+    "docs/evidence/t2-original-refinement-20261106/shade.png": "0197f0f56300a714287b1b797fa9ffe419b34cd2288aed18b22c70b6f5813ba4"
+  },
+  "validation": "docs/evidence/t2-original-refinement-20261106/validation.json"
+}

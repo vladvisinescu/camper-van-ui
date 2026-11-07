@@ -1,0 +1,13 @@
+{
+  "scope": "flat-loaded-container",
+  "truncated": false,
+  "type": "TruckBed",
+  "items": [
+    {
+      "condition": 10,
+      "fullType": "Base.Bandage"
+    }
+  ],
+  "capacity": 160,
+  "itemCount": 1
+}

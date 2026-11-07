@@ -1,0 +1,47 @@
+{
+  "scope": "Native Mac B42.21.0 disposable singleplayer low-speed T2-to-T2 contact tests",
+  "result": "PASS: no half-body penetration reproduced with corrected collider",
+  "game_jar_sha256": "e1a69eb743ede60b213a0fe7f8b83d4fcab773036d256cc4543a336f3b058a33",
+  "vehicle_script_sha256": "a4103f94de969be3e3c44c0e5f30d0f1fc1d79da24f59de958d49bfd47e97fac",
+  "production_vehicle_script_sha256": "a4103f94de969be3e3c44c0e5f30d0f1fc1d79da24f59de958d49bfd47e97fac",
+  "controls": "Real native keyboard W/throttle and Space/brake through CUA; no vehicle physics setters or noclip",
+  "fixture_preparation": "Native factory/repair/key/driver-seat setup; fixture character god/ghost/invisible; each test starts with two non-overlapping vehicles",
+  "telemetry": "~100 ms samples; 1.85 x 4.40 m body corners transformed with native getWorldPos, signed gap via separating-axis test",
+  "tolerance_m": 0.05,
+  "cases": {
+    "rear": {
+      "samples": 2499,
+      "peak_driver_speed_kmh": 3.5103960037231445,
+      "initial_gap_m": 1.836401492531877,
+      "minimum_gap_m": -0.0060905533591721905,
+      "maximum_overlap_mm": 6.0905533591721905,
+      "final_gap_m": -0.004656188813896733,
+      "driver_distance_from_start_m": 1.8957993500846155
+    },
+    "front": {
+      "samples": 652,
+      "peak_driver_speed_kmh": 6.770781517028809,
+      "initial_gap_m": 1.4534263645491592,
+      "minimum_gap_m": -0.005324669302353868,
+      "maximum_overlap_mm": 5.324669302353868,
+      "final_gap_m": -0.0014487714415736264,
+      "driver_distance_from_start_m": 1.6202605162827983
+    },
+    "side": {
+      "samples": 1366,
+      "peak_driver_speed_kmh": 9.379104614257812,
+      "initial_gap_m": 1.9366851422309992,
+      "minimum_gap_m": -0.013177456423363765,
+      "maximum_overlap_mm": 13.177456423363765,
+      "final_gap_m": 0.0014740461083420087,
+      "driver_distance_from_start_m": 2.2637654006240355
+    }
+  },
+  "normal_quit": true,
+  "limits": [
+    "Fresh test vehicles; pre-existing Deck save and reload behavior not tested",
+    "No wall/high-speed/towing/multiplayer/controller or broad performance acceptance",
+    "No comparison boot with intentionally broken collider; original bug independently confirmed by file loader"
+  ],
+  "earlier_attempts": "Pre-JVM file-access stall, exact disposable marker validation, then two helper telemetry API/file-extension failures; retained separately and not counted as collision results"
+}

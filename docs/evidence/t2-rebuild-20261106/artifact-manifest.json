@@ -1,0 +1,18 @@
+{
+  "scope": "Blender review only; no game export or deployment",
+  "triangles": 64724,
+  "source": ".local/t2-rebuild-20261106/T2_Rebuilt_Review.blend",
+  "files": {
+    ".local/t2-rebuild-20261106/T2_Rebuilt_Review.blend": "0069cccdb90a53c29779f83e7f54a4bdcdae62fd3c27ad1c45074f6c1242c021",
+    "tools/vw-t2/rebuild/inspect-source.py": "a24f783c479a2cf0cca2647a73f1bfcde36ad9594308665af4bfdbb07f2f9086",
+    "tools/vw-t2/rebuild/render-review.py": "370f37463fd5882813b992dffbacc0d23f335baa58754a4acd9a902fef65781c",
+    "tools/vw-t2/rebuild/verify-review.py": "9adae1c03769f76554ec93fe27a3237cb24117a5334736a153a63ff131504272",
+    "tools/vw-t2/rebuild/build-review.py": "f4fab56fc793a4271f32915389c6c5efc6f4e8a6115bf0a3fcbea8720c587d5f",
+    "tools/vw-t2/rebuild/README.md": "947698b8e4855d464f83a365c8cf3cf727ec2abbe47644a7b9f1ab2754bd3c20",
+    "docs/evidence/t2-rebuild-20261106/front-overall.png": "6d9f337e5218da352e1055a2f40dc6d9b08fca25863724c84f7dc6e1243a7795",
+    "docs/evidence/t2-rebuild-20261106/rear-extended.png": "5175026d03c030df5c5e89798895218dde428955b71eba3100f6251c243c1346",
+    "docs/evidence/t2-rebuild-20261106/fastener-detail.png": "ef96358c2562f6265eaa0b6550d1b9dd403ec8c1c9493a6ec9614c546a0a964c",
+    "docs/evidence/t2-rebuild-20261106/front-shade.png": "6ba5204f6c8fde2c8231961da97d0ca7543b7e95c2d7201c92b413ab2c092eba",
+    "docs/evidence/t2-rebuild-20261106/doors-open.png": "353c55eaa556bdae32a12b898a66a291a44c67f331ba441775b90db29311e9dc"
+  }
+}

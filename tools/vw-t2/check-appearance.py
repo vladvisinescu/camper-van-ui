@@ -6,7 +6,7 @@ import hashlib,json,sys
 import numpy as np
 from PIL import Image
 source,old_manifest,before_path,out=map(Path,sys.argv[1:])
-root=Path(__file__).resolve().parents[2];preview=root/'previews/VWT2'
+root=Path(__file__).resolve().parents[2];preview=root/'packages/VolkswagenT2'
 old=json.loads(old_manifest.read_text());new=json.loads((preview/'asset-manifest.json').read_text())
 assert old['models']==new['models'],'Mesh, rig or animation data changed'
 assert old['texture_rgba8_bytes_before_mipmaps']==new['texture_rgba8_bytes_before_mipmaps']

@@ -1,0 +1,70 @@
+{
+  "source_fresh_bake_mean_rgb_error_on_panel": 3.4149278206155746,
+  "old_density_px_per_m": 92.2244568,
+  "four_k_density_px_per_m": 184.4489136,
+  "dense_projected_width_px": 252,
+  "dense_projected_height_px": 295,
+  "dense_width_px_per_m": 341.9274819343747,
+  "dense_other_uv_u_scale": 0.875,
+  "postprocess": "Same existing Armor AO/contrast treatment; no sharpen, new weathering or AI upscale",
+  "variants": {
+    "A": {
+      "path": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-texture-density-20261103/A-current-2k.png",
+      "sha256": "f36e60479fdf299126214dc557beb79d6fa6051c371c4f6ca35b39b4bc52ee4a",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    "B": {
+      "path": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-texture-density-20261103/B-fresh-4k-existing-uv.png",
+      "sha256": "14b0aaea858f263b579829a8b6bbb0219024a6841e6cda77e02f822db8997e41",
+      "size": [
+        4096,
+        4096
+      ]
+    },
+    "C": {
+      "path": "/Users/visinescu/Zomboid/mods/CamperVanUI/.local/t2-texture-density-20261103/C-fresh-2k-dense-uv.png",
+      "sha256": "463f4baffa5b1424487ef75f3648f2df7442d4fda8ad871a648c983e3792eb0c",
+      "size": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "appearance_report": {
+    "Paint": {
+      "pixels": 1328009,
+      "mean_ao": 0.6486347317695618
+    },
+    "Armor": {
+      "pixels": 960028,
+      "mean_ao": 0.5457075834274292
+    },
+    "Metal": {
+      "pixels": 1843181,
+      "mean_ao": 0.8081764578819275
+    },
+    "Rubber": {
+      "pixels": 120581,
+      "mean_ao": 0.657365083694458
+    },
+    "Equipment": {
+      "pixels": 838850,
+      "mean_ao": 0.6185727119445801
+    },
+    "front_rear_graphite": {
+      "pixels": 627655,
+      "mean_rgb": [
+        24.026113510131836,
+        26.01524543762207,
+        27.981935501098633
+      ]
+    },
+    "alpha_unchanged": true,
+    "non_target_pixels_unchanged": true,
+    "mean_rgb_change": 1.8430495460828145,
+    "maximum_rgb_change": 111
+  }
+}

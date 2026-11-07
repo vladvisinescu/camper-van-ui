@@ -1,0 +1,11 @@
+module VWT2
+{
+    item CamperSpace
+    {
+        ItemType = base:normal,
+        DisplayName = Camper space,
+        Icon = Mattress,
+        Weight = 0,
+        ConditionMax = 100,
+    }
+}
